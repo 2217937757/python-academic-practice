@@ -1,0 +1,2152 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Python随堂练 · 江苏学业水平信息技术</title>
+    <meta name="description" content="面向江苏高中学业水平合格性考试信息技术的 Python 随堂练习：85 道真题风格题库、真实运行判分、知识库与错题本，完全静态、离线可用。">
+    <meta name="theme-color" content="#0f2c4d">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐍</text></svg>">
+    <!-- Skulpt 核心库 -->
+    <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+    <!-- SheetJS -->
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+    <style>
+        :root {
+            --primary: #0f4c81; --primary-dark: #0a3359; --accent: #2a9d8f;
+            --bg: #f0f5fb; --card: #ffffff; --ink: #1b2a41; --muted: #64748b;
+        }
+        * { box-sizing: border-box; font-family: system-ui, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif; }
+        body {
+            max-width: 1240px; margin: 0 auto; padding: 24px 20px 60px 320px;
+            background: linear-gradient(135deg, #eaf1fa 0%, #f7fafc 55%, #eef6f5 100%);
+            color: var(--ink); position: relative; min-height: 100vh;
+        }
+        .header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px; }
+        .header h1 {
+            font-size: 2rem; margin:0;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+        }
+        .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+        .intro {
+            background: linear-gradient(120deg, #ffffff, #eef6ff); border:1px solid #dbe7f4;
+            border-radius: 20px; padding: 14px 20px; margin-bottom: 18px; font-size: 0.92rem;
+            line-height: 1.7; color: #33475b; box-shadow: 0 6px 18px rgba(15,76,129,0.05);
+        }
+        .intro p { margin:0; }
+        .site-footer {
+            margin-top: 36px; padding: 20px; text-align:center; color: var(--muted);
+            font-size: 0.85rem; border-top: 1px solid #dbe7f4;
+        }
+        .site-footer p { margin: 4px 0; }
+        /* 知识点悬浮框 */
+        .knowledge-float {
+            position: fixed; left: 22px; top: 24px; width: 280px; background: rgba(255,255,255,0.94);
+            backdrop-filter: blur(16px); border-radius: 24px; padding: 20px 16px; z-index: 100;
+            max-height: calc(100vh - 48px); overflow-y: auto; box-shadow: 0 24px 50px rgba(15,76,129,0.16);
+            border: 1px solid rgba(255,255,255,0.8);
+        }
+        .knowledge-float h3 {
+            margin: 0 0 18px; color: var(--primary); font-size: 1.2rem; border-bottom: 2px solid #a9cce3;
+            padding-bottom: 10px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .knowledge-float ul { margin: 0; padding-left: 8px; list-style: none; }
+        .knowledge-float li {
+            margin-bottom: 16px; line-height: 1.6; font-size: 0.9rem; color: #1e2b3a;
+            padding-left: 6px; border-left: 3px solid transparent;
+            white-space: pre-wrap; word-break: break-word;
+        }
+        .knowledge-float li strong { color: #1e466e; font-weight: 700; }
+        .knowledge-float li code {
+            background: #1e2b3a; color: #e3b341; padding: 2px 8px; border-radius: 16px;
+            font-family: 'JetBrains Mono', monospace; font-size: 0.85em; margin: 0 2px;
+            white-space: nowrap;
+        }
+        .knowledge-float .highlight { background: #fef9e7; border-left-color: #e67e22; padding-left: 10px; border-radius: 0 8px 8px 0; }
+        /* 题目列表 */
+        .ql-item {
+            display: flex; align-items: center; gap: 10px; background: white; border-radius: 14px;
+            padding: 10px 12px; margin-bottom: 8px; border: 1px solid #e2e9f2; cursor: pointer;
+            transition: 0.12s; flex-wrap: wrap;
+        }
+        .ql-item:hover { background: #eef3fa; border-color: #9db8d4; }
+        .ql-item.current { border-color: #1e466e; box-shadow: 0 0 0 2px rgba(30,70,110,0.12); }
+        .ql-num { min-width: 34px; color: #7a94ad; font-variant-numeric: tabular-nums; }
+        .ql-badge { font-size: 0.75rem; padding: 2px 10px; border-radius: 20px; white-space: nowrap; }
+        .ql-badge.t-fill { background: #d4e1f0; color: #1e466e; }
+        .ql-badge.t-modify { background: #f9e0c7; color: #a8591b; }
+        .ql-badge.t-comprehensive { background: #d9f0d9; color: #276b27; }
+        .ql-preview {
+            flex: 1; min-width: 180px; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+            color: #33475b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+        .ql-status { font-size: 1.05rem; }
+        .ql-status.done { color: #2e7d32; }
+        .ql-status.wrong { color: #e67e22; }
+        .ql-status.unsure { color: #9b59b6; }
+        .ql-status.todo { color: #c0ccd8; }
+        .ql-practice { padding: 4px 14px; font-size: 0.82rem; border-radius: 20px; }
+
+        .kb-search {
+            width: 100%; border-radius: 24px; border: 1px solid #c6d8eb; padding: 8px 14px;
+            margin-bottom: 12px; font-size: 0.88rem; outline: none; background: #fff;
+        }
+        .kb-search:focus { border-color: #1e466e; box-shadow: 0 0 0 3px rgba(30,70,110,0.08); }
+        .knowledge-float .kb-group > details { margin-bottom: 6px; }
+        .knowledge-float .kb-group summary {
+            cursor: pointer; font-weight: 700; color: #1e466e; padding: 6px 4px;
+            border-radius: 10px; list-style: none; font-size: 0.92rem;
+        }
+        .knowledge-float .kb-group summary::-webkit-details-marker { display: none; }
+        .knowledge-float .kb-group summary:hover { background: #eef3fa; }
+        .knowledge-float .kb-group summary::before { content: '▸ '; color: #5f7d9c; }
+        .knowledge-float .kb-group details[open] summary::before { content: '▾ '; }
+        .knowledge-float .kb-group ul { padding-left: 12px; border-left: 2px solid #d4e1f0; margin: 4px 0 10px 8px; }
+        .knowledge-float .kb-group li { margin-bottom: 10px; font-size: 0.84rem; }
+        .knowledge-float .edit-kb-btn {
+            background: none; border: none; font-size: 18px; cursor: pointer; padding: 4px 8px;
+            border-radius: 20px; color: #5f7d9c;
+        }
+        .toggle-kb-btn { display: none; position: fixed; left: 20px; top: 24px; z-index: 101; background: white; border-radius: 30px; padding: 8px 16px; cursor: pointer; border: 1px solid #b0c4de; }
+        @media (max-width: 800px) {
+            body { padding-left: 16px; }
+            .knowledge-float { left: 10px; width: 230px; transform: translateX(-240px); transition: 0.25s; }
+            .knowledge-float.visible { transform: translateX(0); }
+            .toggle-kb-btn { display: block; }
+        }
+
+        /* 模态弹窗 */
+        .modal-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(4px); z-index: 200; display: flex; align-items: center; justify-content: center;
+        }
+        .modal-content {
+            background: white; border-radius: 32px; padding: 24px; width: 600px; max-width: 90vw;
+            max-height: 80vh; overflow-y: auto; box-shadow: 0 30px 50px rgba(0,0,0,0.2);
+        }
+        .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .modal-header h3 { margin: 0; color: #1e3a5f; }
+
+        /* 主界面 */
+        .header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+        h1 { font-size: 1.8rem; color: #2c3e50; margin: 0; }
+        .badge { background: #ecf0f1; padding: 6px 14px; border-radius: 30px; }
+        .toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+        button {
+            background: white; border: 1px solid #b0c4de; padding: 10px 18px; border-radius: 36px;
+            font-weight: 600; cursor: pointer; transition: 0.15s; display: inline-flex; align-items: center; gap: 6px;
+        }
+        button.primary {
+            background: linear-gradient(135deg, var(--primary), #1d6fa5); border-color: transparent;
+            color: white; box-shadow: 0 6px 14px rgba(15,76,129,0.22);
+        }
+        button.primary:hover { background: linear-gradient(135deg, var(--primary-dark), #185d8c); }
+        button:hover { background: #e6edf6; }
+        .type-selector { display: flex; gap: 8px; background: white; padding: 6px 10px; border-radius: 40px; border: 1px solid #d4deec; }
+        .type-btn { background: transparent; border: none; padding: 8px 20px; border-radius: 30px; color: #3a5670; }
+        .type-btn.active { background: #1e466e; color: white; }
+        .card {
+            background: var(--card); border-radius: 24px; padding: 26px; margin-top: 18px;
+            box-shadow: 0 16px 40px rgba(15,76,129,0.09); border: 1px solid #e3ecf6;
+        }
+        .question-header { display: flex; justify-content: space-between; margin-bottom: 18px; }
+        .icons { display: flex; gap: 16px; }
+        .icon-btn { font-size: 28px; cursor: pointer; color: #5f7d9c; background: none; border: none; }
+        .icon-btn.triangle.checked { color: #e67e22; }
+        .question-tip {
+            background: #eef3fa; border-radius: 20px; padding: 8px 16px; margin-bottom: 16px;
+            color: #1e3a5f; font-size: 0.9rem; display: inline-block;
+        }
+        .question-content {
+            background: #fafcff; padding: 22px; border-radius: 18px; white-space: pre-wrap;
+            font-family: 'JetBrains Mono', monospace; line-height: 1.6; border: 1px solid #d7e2f0;
+        }
+        .fill-input { background: #fff9e0; border: 1px solid #b0c4de; border-radius: 12px; padding: 4px 12px; }
+        .code-editor {
+            width: 100%; min-height: 200px; font-family: 'JetBrains Mono', monospace; padding: 16px;
+            border-radius: 18px; background: #1e2b3a; color: #e3e9f2; resize: vertical; border: 1px solid #b8cee7;
+        }
+        .run-area { margin-top: 20px; display: flex; gap: 16px; }
+        .output-box {
+            margin-top: 18px; background: #101c2b; color: #b8f0c0; padding: 16px 20px; border-radius: 18px;
+            white-space: pre-wrap; border-left: 6px solid var(--accent); font-family: 'JetBrains Mono', monospace;
+            box-shadow: inset 0 2px 12px rgba(0,0,0,0.25);
+        }
+        .error-box { border-left-color: #e74c3c; color: #f5b7b1; background: #2d1e1e; }
+        .icon-legend {
+            margin-top: 16px; display: flex; gap: 24px; font-size: 0.9rem; color: #3a5670;
+            align-items: center;
+        }
+        .entry-panel { background: #eef3fa; padding: 16px; border-radius: 24px; margin: 20px 0; }
+        .hidden { display: none !important; }
+        .flex-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+        input, textarea, select { padding: 10px 14px; border-radius: 30px; border: 1px solid #b0c4de; }
+        .password-wrapper { display: flex; align-items: center; background: white; border-radius: 30px; padding: 0 4px 0 16px; border: 1px solid #b0c4de; }
+        .password-wrapper input { border: none; padding: 10px 0; outline: none; min-width: 140px; background: transparent; }
+        .small-badge { background: #d4e1f0; padding: 2px 10px; border-radius: 20px; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; }
+        th, td { padding: 12px; border-bottom: 1px solid #e2e9f2; }
+        th { background: #d4e1f0; }
+        .filter-bar { margin-bottom: 12px; display: flex; gap: 8px; }
+        .filter-btn { padding: 4px 16px; border-radius: 20px; background: white; border: 1px solid #b0c4de; cursor: pointer; }
+        .filter-btn.active { background: #1e466e; color: white; }
+        .kb-item-edit { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+        .kb-item-edit textarea { flex: 1; min-height: 60px; border-radius: 16px; padding: 10px; white-space: pre-wrap; }
+        .kb-move-btns { display: flex; flex-direction: column; }
+    </style>
+</head>
+<body>
+
+<!-- 知识点悬浮框 -->
+<aside class="knowledge-float" id="knowledgeFloat">
+    <h3>
+        📌 学业水平 · 知识库
+        <button class="edit-kb-btn" id="showKbEditorBtn" title="编辑知识点（需验证密码）">✎</button>
+    </h3>
+    <input id="kbSearch" class="kb-search" placeholder="🔍 搜索知识点" autocomplete="off">
+    <ul id="knowledgeList"></ul>
+</aside>
+<button class="toggle-kb-btn" id="toggleKbBtn">📘 知识点</button>
+
+<!-- 知识点编辑弹窗 -->
+<div id="kbModalOverlay" class="modal-overlay hidden">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>✏️ 编辑知识点</h3>
+            <button id="closeKbModalBtn" style="background: none; border: none; font-size: 24px; cursor: pointer;">&times;</button>
+        </div>
+        <div id="kbModalEditorList"></div>
+        <div style="margin-top: 16px; display: flex; gap: 12px;">
+            <button id="addKbItemModal">➕ 新增一条</button>
+            <button id="saveKbChangesModal" class="primary">保存修改</button>
+        </div>
+    </div>
+</div>
+
+<header class="header">
+    <div>
+        <h1>🐍 Python 随堂练</h1>
+        <p class="subtitle">江苏省普通高中学业水平合格性考试 · 信息技术 Python 专项练习</p>
+    </div>
+    <span class="badge">⚡ 真实运行 · 85 题 · 静态离线可用</span>
+</header>
+<section class="intro">
+    <p>本练习面向 <strong>江苏信息技术学测</strong>，内置按真题风格整理的 <strong>85 道</strong>填空题 / 改错题 / 综合题，覆盖顺序、分支、循环、字符串、列表、函数与常考算法。所有代码在浏览器中通过 Skulpt <strong>真实运行</strong>，按标准输出判分，做错自动进入错题本。左侧知识库来自《信息技术小高考秘籍》，支持搜索与折叠。</p>
+</section>
+
+<div class="toolbar">
+    <div class="type-selector">
+        <button class="type-btn active" data-type="fill">📝 填空题</button>
+        <button class="type-btn" data-type="modify">✏️ 改错题</button>
+        <button class="type-btn" data-type="comprehensive">🧩 综合题</button>
+    </div>
+    <div style="flex:1"></div>
+    <div class="flex-row">
+        <button id="importBtn">📂 导入Excel</button>
+        <button id="importBackupBtn">📤 导入备份</button>
+        <button id="exportBtn">⬇️ 导出备份</button>
+        <button id="entryBtn">➕ 录入/管理</button>
+        <button id="mistakePoolBtn">📚 错题集</button>
+        <button id="questionListBtn" class="primary">📃 题目列表</button>
+        <input type="file" id="excelUpload" accept=".xlsx, .xls, .csv" class="hidden">
+        <input type="file" id="backupUpload" accept=".json,application/json" class="hidden">
+    </div>
+</div>
+
+<!-- 录入管理面板 -->
+<div id="entryPanel" class="entry-panel hidden">
+    <div class="flex-row">
+        <span>🔐 管理密码：</span>
+        <div class="password-wrapper">
+            <input type="password" id="entryPassword" placeholder="请输入密码">
+            <button type="button" id="togglePasswordBtn" class="toggle-pwd-btn">👁️</button>
+        </div>
+        <button id="verifyEntryBtn">验证</button>
+        <span id="entryAuthStatus" style="margin-left:12px;"></span>
+    </div>
+    <div id="adminArea" class="hidden">
+        <!-- 新增/编辑表单 -->
+        <div style="margin-top:20px;">
+            <h3>✍️ <span id="formTitle">新增题目</span></h3>
+            <input type="hidden" id="editingId">
+            <select id="newType">
+                <option value="fill">填空题</option>
+                <option value="modify">改错题</option>
+                <option value="comprehensive">综合题</option>
+            </select>
+            <textarea id="newQuestionRaw" rows="4" placeholder="题目内容 (填空用____)" style="width:100%; margin-top:12px;"></textarea>
+            <div id="fillAnswerSection">
+                <input type="text" id="fillAnswersInput" placeholder="填空答案(空用|分隔，同空多答案用;)" style="width:70%">
+                <span class="note">例: input;raw_input|price</span>
+            </div>
+            <div id="modifyAnswerSection" class="hidden">
+                <textarea id="modifyCorrectCode" rows="3" placeholder="正确代码"></textarea>
+            </div>
+            <div id="comprehensiveAnswerSection" class="hidden">
+                <input type="text" id="compFillAnswers" placeholder="填空答案(同上规则)">
+                <textarea id="compCorrectCode" rows="4" placeholder="最终正确代码（含填空替换后）"></textarea>
+            </div>
+            <input type="text" id="mockInputs" placeholder="模拟输入值 (多个用,分隔)" style="width:60%; margin-top:12px;">
+            <textarea id="expectedOutputInput" rows="2" placeholder="期望输出（可选；填写后按输出比对判分，留空则只要能运行就算正确）" style="width:100%; margin-top:12px;"></textarea>
+            <span class="note">留空则运行时弹出输入框</span>
+            <div style="margin-top:12px;">
+                <button id="saveNewQuestion" class="primary">💾 保存题目</button>
+                <button id="cancelEditBtn" class="hidden">取消编辑</button>
+            </div>
+        </div>
+
+        <!-- 题库表格 + 筛选 -->
+        <div class="manage-section">
+            <h3>📋 当前题库 (共 <span id="manageTotalCount">0</span> 题)</h3>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="fill">填空</button>
+                <button class="filter-btn" data-filter="modify">改错</button>
+                <button class="filter-btn" data-filter="comprehensive">综合</button>
+            </div>
+            <div style="max-height: 400px; overflow-y: auto;">
+                <table><thead><tr><th>题型</th><th>题目</th><th>模拟输入</th><th>操作</th></tr></thead>
+                <tbody id="tableBody"></tbody></table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 练习卡片 -->
+<div class="card">
+    <div class="question-header">
+        <span id="questionTypeBadge" class="small-badge">填空题</span>
+        <span id="posIndicator" class="small-badge" style="background:#d4e1f0;">　</span>
+        <div class="icons">
+            <span id="triangleIcon" class="icon-btn triangle" title="点击标记/取消标记不确定">△</span>
+            <span id="starIcon" class="icon-btn star" title="错题自动标记">★</span>
+        </div>
+    </div>
+    <div id="questionTip" class="question-tip"></div>
+    <div id="questionDisplay" class="question-content">加载题目...</div>
+    <div class="run-area">
+        <button id="runCodeBtn" class="primary">▶ 运行并验证</button>
+        <button id="prevQuestionBtn">⬅ 上一题</button>
+        <button id="seqNextBtn">➡ 下一题</button>
+        <button id="nextQuestionBtn">🎲 随机练习</button>
+    </div>
+    <div id="outputArea" class="output-box">点击「运行」查看真实输出</div>
+    <div class="icon-legend">
+        <span><span style="font-size:20px; margin-right:6px;">△</span> 点击可标记/取消标记“不确定”题目</span>
+        <span><span style="font-size:20px; margin-right:6px; color:#f1c40f;">★</span> 答错后自动亮起，错题集收录</span>
+    </div>
+</div>
+
+<div style="margin-top:12px; color:#3f5e7a; display:flex; gap:24px;">
+    <span>📊 题库总量: <span id="totalCount">0</span></span>
+    <span>✅ 本次答对: <span id="correctCount">0</span></span>
+    <span>⭐ 错题池: <span id="mistakePoolCount">0</span></span>
+</div>
+
+<!-- 题目列表面板 -->
+<div id="questionListPanel" class="entry-panel hidden">
+    <h3>📃 题目列表 <span id="qlCount" class="small-badge">0</span>
+        <button id="closeQuestionListBtn" style="float:right;">关闭</button></h3>
+    <div class="filter-bar" style="margin-bottom:8px;">
+        <button class="ql-type-btn filter-btn active" data-type="all">全部</button>
+        <button class="ql-type-btn filter-btn" data-type="fill">填空</button>
+        <button class="ql-type-btn filter-btn" data-type="modify">改错</button>
+        <button class="ql-type-btn filter-btn" data-type="comprehensive">综合</button>
+    </div>
+    <div class="filter-bar" style="margin-bottom:10px;">
+        <button class="ql-status-btn filter-btn active" data-status="all">全部状态</button>
+        <button class="ql-status-btn filter-btn" data-status="todo">未做</button>
+        <button class="ql-status-btn filter-btn" data-status="done">已答对</button>
+        <button class="ql-status-btn filter-btn" data-status="wrong">错题</button>
+        <button class="ql-status-btn filter-btn" data-status="unsure">不确定</button>
+    </div>
+    <input id="qlSearch" class="kb-search" placeholder="🔍 搜索题目内容 / 答案 / 期望输出" autocomplete="off" style="margin-bottom:10px;">
+    <div id="qlList" style="max-height: 55vh; overflow-y: auto;"></div>
+</div>
+
+<!-- 错题集浮层 -->
+<div id="mistakePanel" class="entry-panel hidden">
+    <h3>📚 我的错题集 <button id="closeMistakePanel" style="float:right;">关闭</button></h3>
+    <div id="mistakeListContainer" style="max-height: 400px; overflow-y: auto;"></div>
+</div>
+
+<script>
+    (function(){
+        "use strict";
+
+        // ---------- 默认知识点 ----------
+        let 知识点列表 = [
+        "【Python 速记】",
+        "1. 数据类型：整型 int、浮点型 float。区别：int 整数，float 小数。",
+        "2. 输入函数：input()，一般在代码前两行，常与 int()、float() 连用。",
+        "3. 输出函数：print()，一般在最后一行。",
+        "4. 区分 = 和 ==：= 赋值，== 等于（比较）。",
+        "5. 注意区分中英文符号：中文符号较宽 ，。；（） 英文符号较窄 ,.;()",
+        "6. 分支格式：if 条件:\n    执行语句1\nelse:\n    执行语句2",
+        "7. 多分支格式：if 条件1:\n    语句1\nelif 条件2:\n    语句2\nelse:\n    语句3",
+        "8. 算数运算符：求余 %、整除 //、除法 /、乘方 **",
+        "9. for 循环：for i in range(1, 6): 表示 i 取 1~5，不含 6。",
+        "10. while 循环：while 条件: 条件成立时反复执行，注意要有让条件变化的语句。",
+        "11. break 结束整个循环；continue 跳过本次循环，进入下一次。",
+        "12. 列表：a = [1, 2, 3]，用 a[0] 取第一个元素，a.append(4) 追加元素。",
+        "13. 字符串：len(s) 求长度，s[0] 取首字符，s[1:4] 取切片（不含第 4 位）。",
+        "14. 自定义函数：def 函数名(参数): 用 return 返回结果。",
+        "15. 常见算法：求和用累加变量 s = s + i；计数用 cnt = cnt + 1。",
+        "【信息系统基础】",
+        "信息系统组成：人、硬件、软件、数据、通信方式。",
+        "信息系统功能：输入、存储、处理、输出、控制。",
+        "信息系统类型：TPS 事务处理系统（银行 ATM、在线订票）、MIS 管理信息系统（企业 ERP）、DSS 决策支持系统（投资分析、供应链优化）、ES 专家系统（法律咨询、农作物病虫害诊断）。",
+        "信息系统生命周期：问题定义 → 可行性研究与计划 → 需求分析 → 概要设计 → 详细设计 → 编码实现 → 测试 → 使用 → 维护。",
+        "需求分析常用方法：自顶向下。",
+        "可行性分析三方面：技术可行性、经济可行性、社会可行性（含法律与操作环境）。",
+        "开发模型：快速原型模型（快速构建可演示版本，便于明确需求，但可能忽略质量）；瀑布模型（分阶段顺序开发，文档详尽，但灵活性较差）。",
+        "系统安全维度：物理安全、运行安全、数据安全、内容安全。",
+        "【计算机组成与软件】",
+        "计算机组成 = 硬件系统 + 软件系统。",
+        "硬件五大部件：输入设备、运算器、控制器、存储器、输出设备（冯·诺依曼结构）。",
+        "CPU 中央处理器 = 运算器 + 控制器。",
+        "存储器：主存（内存）+ 辅存；RAM 断电后数据丢失，ROM 断电后数据保留。",
+        "软件系统 = 系统软件 + 应用软件；系统软件包括操作系统（如 Unix）、语言处理程序、数据库管理系统（如 MySQL）。",
+        "常见应用软件：Audacity 音频编辑、WPS/Office 办公软件。",
+        "【存储单位与计算公式】",
+        "存储单位：1B = 8bit；1KB = 1024B；1MB = 1024KB；1GB = 1024MB；1TB = 1024GB。最小单位是位 bit，基本单位是字节 Byte。",
+        "声音存储大小（Byte）= 采样频率(Hz) × 量化位数 × 声道数 × 时长(秒) ÷ 8。",
+        "例：5 分钟双声道、16 位、44.1kHz 声音 ≈ 5×60×2×16×44100÷8÷1024÷1024 ≈ 340.66MB。",
+        "位图图像大小（Byte）= 水平像素 × 垂直像素 × 色彩量化位数 ÷ 8。",
+        "例：1920×1080、24 位位图 ≈ 1920×1080×24÷8÷1024÷1024 ≈ 5.9MB。",
+        "点阵汉字大小（Byte）= 行数 × 列数 ÷ 8；如 16×16 点阵汉字占 16×16÷8 = 32 字节。若不除以 8，单位是位 bit。",
+        "带宽单位 bit/s（bps），网速单位常为 B/s；1B = 8bit，所以 B/s = bps ÷ 8。",
+        "传输时间 = 文件大小 ÷ 网速。",
+        "文本编码：ASCII 码中英文字符占 1 字节；汉字通常占 2 字节（GBK）；Unicode 固定 16 位。",
+        "进制函数：bin() 二进制、oct() 八进制、int() 十进制、hex() 十六进制；int(s, 2) 把二进制字符串转成十进制。",
+        "按权展开求和法：把各数位数字与其权值相乘后求和，如 (10110)₂ = 1×16+0×8+1×4+1×2+0×1 = 22。",
+        "【网络与通信】",
+        "网络按覆盖范围：LAN 局域网、MAN 城域网、WAN 广域网。",
+        "无线局域网 WLAN / Wi-Fi；传输介质：光纤（远距离、高速）、双绞线（短距离）。",
+        "网络设备：交换机用于同一网络内设备互联；路由器连接不同网络，负责路径选择。",
+        "TCP/IP 是互联网的基础协议；常见协议：DNS 域名解析、DHCP 自动分配 IP、FTP 文件传输、HTTP / HTTPS 网页访问。",
+        "IPv4 地址 32 位（4 字节），点分十进制表示，每段 0~255；IPv6 地址 128 位（16 字节），十六进制表示，每两个字节用 : 分割。",
+        "IP 地址 = 网络地址 + 主机地址，用子网掩码区分；默认网关是连接外网的出口地址；DNS 完成域名到 IP 的转换。",
+        "IP 分类：A 类 1~126（掩码 255.0.0.0）；B 类 128~191（255.255.0.0）；C 类 192~223（255.255.255.0）。",
+        "私有地址：A 类 10.0.0.0~10.255.255.255；B 类 172.16.0.0~172.31.255.255；C 类 192.168.0.0~192.168.255.255。",
+        "软件体系结构：B/S 浏览器/服务器（如在线办公平台）；C/S 客户机/服务器（如桌面版聊天软件）。",
+        "家用无线路由器通常有 1 个 WAN 口（接外网）和多个 LAN 口（接内网设备）。",
+        "404 表示文件不存在；session 会话用于保存用户（客户端）的状态，数据保存在服务器。",
+        "【物联网与新技术】",
+        "物联网三层体系：感知层、网络层、应用层；相关技术：传感器、RFID。",
+        "RFID 用于智能仓储、产品跟踪；Zigbee 适用于智能家居传感网络；NFC 用于移动支付、门禁卡；超声波传感器用于倒车雷达、液位测量。",
+        "AR 增强现实：在真实场景中叠加虚拟信息；VR 虚拟现实：构建完全沉浸的虚拟环境。",
+        "人工智能：1950 年图灵测试，1956 年正式提出概念；关键技术：神经网络（深度学习算法）、专用芯片（如寒武纪）。",
+        "搜索策略：盲目搜索（无外部信息）、启发式搜索（利用评估函数引导）。",
+        "人工智能应用：智能客服、医学影像分析、个性化推荐、智能家居控制。",
+        "【数据与大数据】",
+        "数据是原始记录；信息是加工后有意义的数据；知识是系统化的信息集合；智慧是运用知识解决实际问题的能力。",
+        "数据获取：直接获取（问卷调查、实地观察、科学实验）；间接获取（网络查询、学术文献检索、公开数据集下载）。",
+        "数据分析方法：对比分析（横向同类比较、纵向时间比较）、平均分析、特征分析（极值、缺失值处理）、关联分析、聚类分析、分类分析。",
+        "大数据 4V 特征：Volume 大量、Variety 多样、Value 低价值密度、Velocity 高速。",
+        "大数据思维：全样本分析、接受近似结果、关注相关性；技术特征：分布式存储与计算（Hadoop、Spark）。",
+        "【算法与流程图】",
+        "计算机解决问题过程：分析问题 → 设计算法 → 编写程序 → 调试运行。",
+        "算法五大特征：有穷性、确切性、输入项、输出项、可行性。",
+        "算法三种基本结构：顺序、分支、循环。",
+        "算法描述方式：自然语言、流程图、伪代码。",
+        "流程图符号：起止框（圆角矩形）、输入/输出（平行四边形）、处理框（矩形）、判断框（菱形）、流程线、连接符。",
+        "常用算法：枚举法（循环+判断）、迭代法（迭代变量、迭代关系表达式、迭代过程控制）、分治策略、二分查找、递归、解析法（数学计算）。",
+        "查找算法：顺序查找、二分查找、分块查找、哈希查找；二分查找要求数据必须有序。",
+        "递归：调用自身的方法，包含递推关系与边界条件；递归三要素：自定义函数、调用自身且参数递减、明确的终止条件。",
+        "编程语言发展：机器语言 → 汇编语言 → 高级语言（Python、Java、C++ 等）。",
+        "【Python 基础语法】",
+        "数据类型：int 整型、float 浮点型、str 字符串、bool 布尔型（True / False）、list 列表、dict 字典。",
+        "类型转换：int()、float()、str()；type() 查看数据类型。",
+        "input() 获取的数据默认是字符串；要做数学计算必须写成 int(input()) 或 float(input())，且通常要赋值给变量。",
+        "变量名规则：以字母或下划线开头，后面可以是字母、数字或下划线；区分大小写；不能用保留字（for、in、continue、break、else、and、not、or 等）。",
+        "变量必须先赋值再有初始值；a, b = b, a 可交换两个变量的值。",
+        "算术运算符：+ - * / // % **；// 整除，% 取余；取余常用于水仙花数、反转三位数、数据拆分、判断整除。",
+        "关系运算符：> >= < <= == !=，结果是 True 或 False；注意 == 是判断相等，= 是赋值。",
+        "逻辑运算符：and（与）、or（或）、not（非）；闰年条件：y%400==0 or (y%4==0 and y%100!=0)。",
+        "分支语句：if 条件: / elif 条件: / else:，注意冒号与缩进。",
+        "循环语句：for 变量 in 序列:（计数循环，次数已知）；while 条件:（条件循环，次数未知）。",
+        "while True 或 while 非 0 数字表示永远成立；while 0 表示条件不成立。",
+        "累加求和常用 s = s + i，同时可兼作计数。",
+        "range(开始, 截止, 步长)：含开始不含截止；开始为 0 可省略，步长为 1 可省略。",
+        "【Python 列表 / 函数 / 模块】",
+        "列表：list1 = ['小明', '小红', '007']；元素可重复、可包含不同数据类型。",
+        "列表索引从左从 0 开始，从右从 -1 开始；list1[0] 是第一个元素，list1[-1] 是最后一个。",
+        "列表操作：append() 末尾追加；insert(索引, 元素) 指定位置插入；del 列表[索引]、remove(元素值)、pop(索引) 删除；列表[索引] = 新值 修改。",
+        "可用 for 变量 in 列表: 逐个处理元素，元素个数决定循环次数。",
+        "break 结束整个循环；continue 跳过本次循环进入下一次；print(内容, end='') 输出后不换行。",
+        "函数分系统函数与自定义函数；定义：def 函数名(形式参数): 函数体 + return 返回值；调用：函数名(实际参数)。",
+        "函数作用：代码复用、模块化、参数传递；函数本质是\"输入参数 → 处理 → 返回返回值\"的黑匣子。",
+        "模块导入三种方式：import 模块名；from 模块名 import 成员；from 模块名 import *。",
+        "常用模块：time 时间、random 随机、math 数学；random.randint(0, 99) 生成 0~99 的随机整数。",
+        "迭代法斐波那契：t1, t2 = 1, 1；每轮更新 t1, t2 = t2, t1 + t2。",
+        "递归法斐波那契：f(n) = f(n-1) + f(n-2)，边界 f(1) = f(2) = 1。",
+        "【办公软件与文件】",
+        "Excel：公式以 = 开头，按书写顺序计算；相对引用 A1、绝对引用 $A$1。",
+        "Excel 分类汇总前需选中数据区域（不含标题行），正确设置分类字段、汇总方式与总项；还可做排序、筛选、图表可视化。",
+        "Word：字号没有选择时，手动填写字号后按 Enter 回车键确认。",
+        "Access：文件扩展名 .mdb 或 .accdb；列称为\"字段\"，行称为\"记录\"；可设置主键。",
+        "Access SQL：select 查询、top 5 前五条、insert into 插入、update 更新、delete 删除。",
+        "Access 操作：创建表、在表设计视图中修改字段、通过\"外部数据\"导入/导出、在\"数据库工具\"中建立表关系、用\"查询设计\"创建查询。",
+        "常见文件格式：文档 .docx、表格 .xlsx、压缩包 .zip/.rar、文本 .txt、Python 程序 .py、数据库 .accdb、音频编辑软件 Audacity。",
+        "计算机病毒是具破坏性的程序代码；防火墙部署于网络边界，用于访问控制与安全隔离。"
+];
+
+        function 格式化知识点(text) {
+            let esc = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            esc = esc.replace(/\b(input|print|float|elif|else|int|if)\b|%|\/\/|\//g,
+                m => `<code>${m}</code>`).replace(/[0-9]+\./g, m => `<strong>${m}</strong>`);
+            return esc;
+        }
+
+        function 渲染知识点悬浮框(关键词) {
+            const ul = document.getElementById('knowledgeList');
+            const kw = (关键词 || '').trim().toLowerCase();
+            let html = '', 组名 = null, 条目 = [];
+            function 输出组() {
+                if (!组名) return;
+                const 命中 = 条目.filter(t => !kw || t.toLowerCase().includes(kw))
+                    .map(t => `<li${kw ? ' class="hit"' : ''}>${格式化知识点(t)}</li>`).join('');
+                if (!kw && !命中) { 组名 = null; 条目 = []; return; }
+                html += `<li class="kb-group"><details${kw ? ' open' : ''}><summary>${组名}（${命中 ? 命中.split('<li').length - 1 : 0}）</summary><ul>${命中 || '<li>无匹配条目</li>'}</ul></details></li>`;
+                组名 = null; 条目 = [];
+            }
+            知识点列表.forEach(text => {
+                const m = text.match(/^【(.+)】$/);
+                if (m) { 输出组(); 组名 = m[1]; }
+                else 条目.push(text);
+            });
+            输出组();
+            ul.innerHTML = html || '<li>没有匹配的知识点</li>';
+        }
+
+        // 全局状态
+        let 题库 = [];
+        let 当前题型 = 'fill';
+        let 当前题目 = null;
+        let 本次已答对ID = new Set();
+        let 错题ID集合 = new Set();
+        let 不确定集合 = new Set();
+        let 录入已验证 = false;
+        const ADMIN_PASS = 'admin123';
+        let 编辑中ID = null;
+        let 当前筛选 = 'all';
+        let 列表题型 = 'all';
+        let 列表状态 = 'all';
+        let 列表关键词 = '';
+        let 浏览列表 = [];
+        let 浏览索引 = -1;
+
+        // DOM 元素
+        const typeBtns = document.querySelectorAll('.type-btn');
+        const questionDisplay = document.getElementById('questionDisplay');
+        const questionTip = document.getElementById('questionTip');
+        const outputArea = document.getElementById('outputArea');
+        const runBtn = document.getElementById('runCodeBtn');
+        const nextBtn = document.getElementById('nextQuestionBtn');
+        const triangleIcon = document.getElementById('triangleIcon');
+        const starIcon = document.getElementById('starIcon');
+        const totalSpan = document.getElementById('totalCount');
+        const correctSpan = document.getElementById('correctCount');
+        const mistakeSpan = document.getElementById('mistakePoolCount');
+        const importBtn = document.getElementById('importBtn');
+        const excelUpload = document.getElementById('excelUpload');
+        const importBackupBtn = document.getElementById('importBackupBtn');
+        const backupUpload = document.getElementById('backupUpload');
+        const entryBtn = document.getElementById('entryBtn');
+        const entryPanel = document.getElementById('entryPanel');
+        const verifyEntryBtn = document.getElementById('verifyEntryBtn');
+        const entryPassword = document.getElementById('entryPassword');
+        const togglePasswordBtn = document.getElementById('togglePasswordBtn');
+        const entryAuthStatus = document.getElementById('entryAuthStatus');
+        const adminArea = document.getElementById('adminArea');
+        const newType = document.getElementById('newType');
+        const newQuestionRaw = document.getElementById('newQuestionRaw');
+        const fillAnswersInput = document.getElementById('fillAnswersInput');
+        const modifyAnswerSection = document.getElementById('modifyAnswerSection');
+        const modifyCorrectCode = document.getElementById('modifyCorrectCode');
+        const comprehensiveAnswerSection = document.getElementById('comprehensiveAnswerSection');
+        const compFillAnswers = document.getElementById('compFillAnswers');
+        const compCorrectCode = document.getElementById('compCorrectCode');
+        const mockInputs = document.getElementById('mockInputs');
+        const expectedOutputInput = document.getElementById('expectedOutputInput');
+        const saveBtn = document.getElementById('saveNewQuestion');
+        const cancelEditBtn = document.getElementById('cancelEditBtn');
+        const fillAnswerSection = document.getElementById('fillAnswerSection');
+        const exportBtn = document.getElementById('exportBtn');
+        const tableBody = document.getElementById('tableBody');
+        const manageTotalSpan = document.getElementById('manageTotalCount');
+        const formTitle = document.getElementById('formTitle');
+        const editingIdInput = document.getElementById('editingId');
+        const toggleKbBtn = document.getElementById('toggleKbBtn');
+        const kbFloat = document.getElementById('knowledgeFloat');
+        const showKbEditorBtn = document.getElementById('showKbEditorBtn');
+        const kbModalOverlay = document.getElementById('kbModalOverlay');
+        const kbModalEditorList = document.getElementById('kbModalEditorList');
+        const addKbItemModal = document.getElementById('addKbItemModal');
+        const saveKbChangesModal = document.getElementById('saveKbChangesModal');
+        const closeKbModalBtn = document.getElementById('closeKbModalBtn');
+        const mistakePoolBtn = document.getElementById('mistakePoolBtn');
+        const mistakePanel = document.getElementById('mistakePanel');
+        const closeMistakePanel = document.getElementById('closeMistakePanel');
+        const mistakeListContainer = document.getElementById('mistakeListContainer');
+        const questionListBtn = document.getElementById('questionListBtn');
+        const questionListPanel = document.getElementById('questionListPanel');
+        const closeQuestionListBtn = document.getElementById('closeQuestionListBtn');
+        const qlTypeBtns = document.querySelectorAll('.ql-type-btn');
+        const qlStatusBtns = document.querySelectorAll('.ql-status-btn');
+        const qlSearch = document.getElementById('qlSearch');
+        const qlList = document.getElementById('qlList');
+        const qlCount = document.getElementById('qlCount');
+        const posIndicator = document.getElementById('posIndicator');
+        const prevBtn = document.getElementById('prevQuestionBtn');
+        const seqNextBtn = document.getElementById('seqNextBtn');
+
+        渲染知识点悬浮框();
+        document.getElementById('kbSearch').addEventListener('input', (e) => 渲染知识点悬浮框(e.target.value));
+        toggleKbBtn.addEventListener('click', () => kbFloat.classList.toggle('visible'));
+
+        // 辅助函数
+        function parseFillAnswers(str) {
+            if (!str.trim()) return [];
+            return str.split('|').map(part => part.split(';').map(s => s.trim()).filter(s => s));
+        }
+        function formatFillAnswers(arr) {
+            return arr.map(group => group.join(';')).join('|');
+        }
+
+        const STORAGE_KEY = 'py_bank_final_v7';
+        const BANK_VER = 'v85';
+        let 默认题库已加载 = false;
+        // 默认题库：静态站点从 data/bank.json 加载；本地直接打开时回退到内联数组
+        async function 加载默认题库() {
+            try {
+                const resp = await fetch('data/bank.json', { cache: 'no-cache' });
+                if (resp.ok) {
+                    const data = await resp.json();
+                    if (data && Array.isArray(data.题库) && data.题库.length) {
+                        题库 = data.题库;
+                        if (data.知识点 && data.知识点.length) 知识点列表 = data.知识点;
+                    }
+                }
+            } catch (e) { /* 本地 file:// 打开时会失败，使用内联默认题库 */ }
+        }
+
+        function 加载题库() {
+            const stored = localStorage.getItem(STORAGE_KEY);
+            const storedVer = localStorage.getItem(STORAGE_KEY + '_ver');
+            // 旧版本缓存一律忽略，强制使用新的 85 题默认题库
+            if(stored && storedVer === BANK_VER) {
+                try {
+                    const data = JSON.parse(stored);
+                    题库 = data.题库 || [];
+                    if (data.知识点) { 知识点列表 = data.知识点; }
+                } catch(e){ 题库 = []; }
+            }
+            if(!题库.length) {
+                题库 = [
+            {
+                        "id": "f1",
+                        "type": "fill",
+                        "raw": "money = int(____(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+                        "answers": [
+                                    [
+                                                "input"
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "输入单价5\n总价: 10"
+            },
+            {
+                        "id": "f2",
+                        "type": "fill",
+                        "raw": "r = int(input(\"请输入边长:\"))\ns = r ____ r\nprint(\"面积:\", s)",
+                        "answers": [
+                                    [
+                                                "*"
+                                    ]
+                        ],
+                        "mockInputs": "4",
+                        "expectedOutput": "请输入边长:4\n面积: 16"
+            },
+            {
+                        "id": "f3",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入一个三位整数:\"))\na = ____ // 100\nb = n // 10 ____ 10\nc = n % ____\nprint(\"各位数字之和:\", a + b + c)",
+                        "answers": [
+                                    [
+                                                "n"
+                                    ],
+                                    [
+                                                "%"
+                                    ],
+                                    [
+                                                "10"
+                                    ]
+                        ],
+                        "mockInputs": "123",
+                        "expectedOutput": "请输入一个三位整数:123\n各位数字之和: 6"
+            },
+            {
+                        "id": "f4",
+                        "type": "fill",
+                        "raw": "a = int(input(\"a:\"))\nb = int(input(\"b:\"))\nprint(\"整除结果:\", a ____ b)",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "17,5",
+                        "expectedOutput": "a:17\nb:5\n整除结果: 3"
+            },
+            {
+                        "id": "f5",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入一个两位整数:\"))\nprint(\"十位:\", n ____ 10)\nprint(\"个位:\", n % 10)",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "37",
+                        "expectedOutput": "请输入一个两位整数:37\n十位: 3\n个位: 7"
+            },
+            {
+                        "id": "f6",
+                        "type": "fill",
+                        "raw": "a = ____(input(\"请输入整数:\"))\nprint(\"2倍:\", a * 2)",
+                        "answers": [
+                                    [
+                                                "int"
+                                    ]
+                        ],
+                        "mockInputs": "6",
+                        "expectedOutput": "请输入整数:6\n2倍: 12"
+            },
+            {
+                        "id": "f7",
+                        "type": "fill",
+                        "raw": "name = input(\"请输入姓名:\")\nprint(\"你好，\" ____ name)",
+                        "answers": [
+                                    [
+                                                "+"
+                                    ]
+                        ],
+                        "mockInputs": "小明",
+                        "expectedOutput": "请输入姓名:小明\n你好，小明"
+            },
+            {
+                        "id": "f8",
+                        "type": "fill",
+                        "raw": "a = 3\nb = 5\nt = a\na = b\nb = ____\nprint(\"交换后:\", a, b)",
+                        "answers": [
+                                    [
+                                                "t"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "交换后: 5 3"
+            },
+            {
+                        "id": "f9",
+                        "type": "fill",
+                        "raw": "x = int(input(\"x=\"))\nif x < 0:\n    x = ____x\nprint(\"绝对值:\", x)",
+                        "answers": [
+                                    [
+                                                "-"
+                                    ]
+                        ],
+                        "mockInputs": "-7",
+                        "expectedOutput": "x=-7\n绝对值: 7"
+            },
+            {
+                        "id": "f10",
+                        "type": "fill",
+                        "raw": "price = int(input(\"单价:\"))\nnum = int(input(\"数量:\"))\nprint(\"总价:\", price ____ num)",
+                        "answers": [
+                                    [
+                                                "*"
+                                    ]
+                        ],
+                        "mockInputs": "2,4",
+                        "expectedOutput": "单价:2\n数量:4\n总价: 8"
+            },
+            {
+                        "id": "f11",
+                        "type": "fill",
+                        "raw": "a = int(input(\"语文:\"))\nb = int(input(\"数学:\"))\nc = int(input(\"英语:\"))\nprint(\"平均分:\", (a + b + c) ____ 3)",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "80,90,100",
+                        "expectedOutput": "语文:80\n数学:90\n英语:100\n平均分: 90"
+            },
+            {
+                        "id": "f12",
+                        "type": "fill",
+                        "raw": "for i in range(3):\n    print(i, end=____)",
+                        "answers": [
+                                    [
+                                                "\"\""
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "012"
+            },
+            {
+                        "id": "f13",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入整数:\"))\nif n % 2 ____ 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+                        "answers": [
+                                    [
+                                                "=="
+                                    ]
+                        ],
+                        "mockInputs": "8",
+                        "expectedOutput": "请输入整数:8\n偶数"
+            },
+            {
+                        "id": "f14",
+                        "type": "fill",
+                        "raw": "a = int(input(\"a:\"))\nb = int(input(\"b:\"))\nif a ____ b:\n    print(\"最大值:\", a)\nelse:\n    print(\"最大值:\", b)",
+                        "answers": [
+                                    [
+                                                ">"
+                                    ]
+                        ],
+                        "mockInputs": "7,3",
+                        "expectedOutput": "a:7\nb:3\n最大值: 7"
+            },
+            {
+                        "id": "f15",
+                        "type": "fill",
+                        "raw": "s = int(input(\"成绩:\"))\nif s >= 90:\n    print(\"A\")\n____ s >= 60:\n    print(\"B\")\nelse:\n    print(\"C\")",
+                        "answers": [
+                                    [
+                                                "elif"
+                                    ]
+                        ],
+                        "mockInputs": "75",
+                        "expectedOutput": "成绩:75\nB"
+            },
+            {
+                        "id": "f16",
+                        "type": "fill",
+                        "raw": "ph = ____(input(\"请输入雨水的PH值:\"))\nif ph < 4.7:\n    print(\"重度酸雨\")\n____ ph <= 5.6:\n    print(\"轻度酸雨\")\nelse:\n    print(\"非酸雨\")",
+                        "answers": [
+                                    [
+                                                "float"
+                                    ],
+                                    [
+                                                "elif"
+                                    ]
+                        ],
+                        "mockInputs": "5.0",
+                        "expectedOutput": "请输入雨水的PH值:5.0\n轻度酸雨"
+            },
+            {
+                        "id": "f17",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入中国码:\"))\nif n == 36 ____ n == 37:\n    print(\"推荐国际码:S\")\nelif n in [38, 39]:\n    print(\"推荐国际码:M\")\nelse:\n    print(\"暂无推荐\")",
+                        "answers": [
+                                    [
+                                                "or"
+                                    ]
+                        ],
+                        "mockInputs": "37",
+                        "expectedOutput": "请输入中国码:37\n推荐国际码:S"
+            },
+            {
+                        "id": "f18",
+                        "type": "fill",
+                        "raw": "t = int(input(\"请输入骑行时间(分钟):\"))\nc = input(\"请输入是否超出停车范围(是/否):\")\nif t % 30 == ____:\n    m = t // 30 * 2\nelse:\n    m = (t // 30 + ____) * 2\nif c == \"是\":\n    m = m + ____\nprint(\"本次骑行应付款为:\", m, \"元。\")",
+                        "answers": [
+                                    [
+                                                "0"
+                                    ],
+                                    [
+                                                "1"
+                                    ],
+                                    [
+                                                "20"
+                                    ]
+                        ],
+                        "mockInputs": "31,是",
+                        "expectedOutput": "请输入骑行时间(分钟):31\n请输入是否超出停车范围(是/否):是\n本次骑行应付款为: 24 元。"
+            },
+            {
+                        "id": "f19",
+                        "type": "fill",
+                        "raw": "y = int(input(\"请输入年份:\"))\nif y % 400 == 0 ____ (y % 4 == 0 and y % 100 != 0):\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+                        "answers": [
+                                    [
+                                                "or"
+                                    ]
+                        ],
+                        "mockInputs": "2024",
+                        "expectedOutput": "请输入年份:2024\n闰年"
+            },
+            {
+                        "id": "f20",
+                        "type": "fill",
+                        "raw": "a = int(input(\"a:\"))\nif a > 0 ____ a < 10:\n    print(\"1到9之间的数\")",
+                        "answers": [
+                                    [
+                                                "and"
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "a:5\n1到9之间的数"
+            },
+            {
+                        "id": "m1",
+                        "type": "modify",
+                        "raw": "money= int(print(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+                        "correctCode": "money= int(input(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+                        "mockInputs": "5",
+                        "expectedOutput": "输入单价5\n总价: 10"
+            },
+            {
+                        "id": "m2",
+                        "type": "modify",
+                        "raw": "x = int(input(\"请输入\"))\nif x = 5:\n    print(\"five\")",
+                        "correctCode": "x = int(input(\"请输入\"))\nif x == 5:\n    print(\"five\")",
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入5\nfive"
+            },
+            {
+                        "id": "m3",
+                        "type": "modify",
+                        "raw": "score = int(input(\"请输入分数:\"))\nif score >= 60:\nprint(\"及格\")\nelse:\n    print(\"不及格\")",
+                        "correctCode": "score = int(input(\"请输入分数:\"))\nif score >= 60:\n    print(\"及格\")\nelse:\n    print(\"不及格\")",
+                        "mockInputs": "75",
+                        "expectedOutput": "请输入分数:75\n及格"
+            },
+            {
+                        "id": "m4",
+                        "type": "modify",
+                        "raw": "x＝int(input(\"请输入\"))\nprint(\"x=\", x)",
+                        "correctCode": "x=int(input(\"请输入\"))\nprint(\"x=\", x)",
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入5\nx= 5"
+            },
+            {
+                        "id": "f21",
+                        "type": "fill",
+                        "raw": "s = 0\nfor i in range(1, ____):\n    s += i\nprint(\"1到100的和:\", s)",
+                        "answers": [
+                                    [
+                                                "101"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "1到100的和: 5050"
+            },
+            {
+                        "id": "f22",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入一个整数:\"))\ncnt = 0\nwhile n > 0:\n    n = n // 10\n    ____ 1\nprint(\"位数:\", cnt)",
+                        "answers": [
+                                    [
+                                                "cnt +=",
+                                                "cnt = cnt +"
+                                    ]
+                        ],
+                        "mockInputs": "1234",
+                        "expectedOutput": "请输入一个整数:1234\n位数: 4"
+            },
+            {
+                        "id": "f23",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入项数:\"))\ns = 0\nfor i in range(1, n + 1):\n    s = s ____ i * 2\nprint(\"和:\", s)",
+                        "answers": [
+                                    [
+                                                "+"
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入项数:5\n和: 30"
+            },
+            {
+                        "id": "f24",
+                        "type": "fill",
+                        "raw": "for n in range(100, 1000):\n    a = n // 100\n    b = n // 10 % 10\n    c = n % 10\n    if a**3 + b**3 + c**3 ____ n:\n        print(n, end=\" \")",
+                        "answers": [
+                                    [
+                                                "=="
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "153 370 371 407"
+            },
+            {
+                        "id": "f25",
+                        "type": "fill",
+                        "raw": "for n in range(2, 101):\n    s = 0\n    for i in range(1, n):\n        if n % i == 0:\n            s = s + i\n    if s ____ n:\n        print(n)",
+                        "answers": [
+                                    [
+                                                "=="
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "6\n28"
+            },
+            {
+                        "id": "f26",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入整数:\"))\nflag = True\nfor i in range(2, int(n ** 0.5) + 1):\n    if n % i == ____:\n        flag = False\n        break\nif flag:\n    print(\"素数\")\nelse:\n    print(\"不是素数\")",
+                        "answers": [
+                                    [
+                                                "0"
+                                    ]
+                        ],
+                        "mockInputs": "17",
+                        "expectedOutput": "请输入整数:17\n素数"
+            },
+            {
+                        "id": "f27",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入整数:\"))\ncnt = 0\nwhile n > 0:\n    if n % 10 == 3:\n        cnt += 1\n    n = n ____ 10\nprint(\"数字3的个数:\", cnt)",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "303173",
+                        "expectedOutput": "请输入整数:303173\n数字3的个数: 3"
+            },
+            {
+                        "id": "c2",
+                        "type": "comprehensive",
+                        "raw": "rate = 5\nmoney = 1000\nfor year in range(1, ____):\n    money = money * (100 + rate) ____ 100\nprint(\"5年后的存款总额为:\", ____, \"元\")",
+                        "fillAnswers": [
+                                    [
+                                                "6"
+                                    ],
+                                    [
+                                                "//"
+                                    ],
+                                    [
+                                                "money"
+                                    ]
+                        ],
+                        "correctCode": "rate = 5\nmoney = 1000\nfor year in range(1, 6):\n    money = money * (100 + rate) // 100\nprint(\"5年后的存款总额为:\", money, \"元\")",
+                        "mockInputs": "",
+                        "expectedOutput": "5年后的存款总额为: 1274 元"
+            },
+            {
+                        "id": "f29",
+                        "type": "fill",
+                        "raw": "s = 0\ni = 1\nwhile i ____ 10:\n    s += i\n    i += 1\nprint(\"1到10的和:\", s)",
+                        "answers": [
+                                    [
+                                                "<="
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "1到10的和: 55"
+            },
+            {
+                        "id": "f30",
+                        "type": "fill",
+                        "raw": "for i in range(1, 10):\n    if i == 5:\n        ____\n    print(i, end=\" \")",
+                        "answers": [
+                                    [
+                                                "break"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "1 2 3 4"
+            },
+            {
+                        "id": "f31",
+                        "type": "fill",
+                        "raw": "s = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        ____\n    s += i\nprint(\"奇数和:\", s)",
+                        "answers": [
+                                    [
+                                                "continue"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "奇数和: 9"
+            },
+            {
+                        "id": "f32",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入行数:\"))\nfor i in range(n):\n    print(\"*\" ____ n)",
+                        "answers": [
+                                    [
+                                                "*"
+                                    ]
+                        ],
+                        "mockInputs": "3",
+                        "expectedOutput": "请输入行数:3\n***\n***\n***"
+            },
+            {
+                        "id": "f33",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入n:\"))\ns = 1\nfor i in range(1, n + 1):\n    s ____ i\nprint(\"阶乘:\", s)",
+                        "answers": [
+                                    [
+                                                "*="
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入n:5\n阶乘: 120"
+            },
+            {
+                        "id": "f34",
+                        "type": "fill",
+                        "raw": "m = int(input(\"m:\"))\nn = int(input(\"n:\"))\nwhile n != 0:\n    t = m ____ n\n    m = n\n    n = t\nprint(\"最大公约数:\", m)",
+                        "answers": [
+                                    [
+                                                "%"
+                                    ]
+                        ],
+                        "mockInputs": "12,18",
+                        "expectedOutput": "m:12\nn:18\n最大公约数: 6"
+            },
+            {
+                        "id": "m5",
+                        "type": "modify",
+                        "raw": "scores = [85, 92, 56, 78]\ns = 0\nfor x in scores:\ns = s + x\nprint(\"总分:\", s)",
+                        "correctCode": "scores = [85, 92, 56, 78]\ns = 0\nfor x in scores:\n    s = s + x\nprint(\"总分:\", s)",
+                        "mockInputs": "",
+                        "expectedOutput": "总分: 311"
+            },
+            {
+                        "id": "f35",
+                        "type": "fill",
+                        "raw": "s = input(\"请输入一串字符:\")\nprint(\"长度:\", ____(s))",
+                        "answers": [
+                                    [
+                                                "len"
+                                    ]
+                        ],
+                        "mockInputs": "hello",
+                        "expectedOutput": "请输入一串字符:hello\n长度: 5"
+            },
+            {
+                        "id": "f36",
+                        "type": "fill",
+                        "raw": "s = \"Python\"\nprint(\"首字母:\", s[____])",
+                        "answers": [
+                                    [
+                                                "0"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "首字母: P"
+            },
+            {
+                        "id": "f37",
+                        "type": "fill",
+                        "raw": "a = [1, 2]\na.____(3)\nprint(a)",
+                        "answers": [
+                                    [
+                                                "append"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "[1, 2, 3]"
+            },
+            {
+                        "id": "c3",
+                        "type": "comprehensive",
+                        "raw": "a = input(\"输入一个字符串:\")\nlist1 = []\nfor i in ____:\n    list1.append(i)\nlist1.reverse()\nopp_a = \"\"\nfor j in ____:\n    opp_a = opp_a ____ j\nprint(____)",
+                        "fillAnswers": [
+                                    [
+                                                "a"
+                                    ],
+                                    [
+                                                "list1"
+                                    ],
+                                    [
+                                                "+"
+                                    ],
+                                    [
+                                                "opp_a"
+                                    ]
+                        ],
+                        "correctCode": "a = input(\"输入一个字符串:\")\nlist1 = []\nfor i in a:\n    list1.append(i)\nlist1.reverse()\nopp_a = \"\"\nfor j in list1:\n    opp_a = opp_a + j\nprint(opp_a)",
+                        "mockInputs": "abc",
+                        "expectedOutput": "输入一个字符串:abc\ncba"
+            },
+            {
+                        "id": "f39",
+                        "type": "fill",
+                        "raw": "s = \"Python\"\nprint(\"切片:\", s[____])",
+                        "answers": [
+                                    [
+                                                "1:4"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "切片: yth"
+            },
+            {
+                        "id": "f40",
+                        "type": "fill",
+                        "raw": "s = input(\"请输入字符串:\")\nch = input(\"请输入字符:\")\nprint(\"出现次数:\", s.____(ch))",
+                        "answers": [
+                                    [
+                                                "count"
+                                    ]
+                        ],
+                        "mockInputs": "banana,a",
+                        "expectedOutput": "请输入字符串:banana\n请输入字符:a\n出现次数: 3"
+            },
+            {
+                        "id": "f41",
+                        "type": "fill",
+                        "raw": "a = [3, 5, 7, 9]\ns = 0\nfor x in a:\n    s ____ x\nprint(\"列表和:\", s)",
+                        "answers": [
+                                    [
+                                                "+="
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "列表和: 24"
+            },
+            {
+                        "id": "f42",
+                        "type": "fill",
+                        "raw": "a = [3, 9, 2, 7]\nprint(\"最大值:\", ____(a))",
+                        "answers": [
+                                    [
+                                                "max"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "最大值: 9"
+            },
+            {
+                        "id": "f43",
+                        "type": "fill",
+                        "raw": "a = [3, 1, 2]\na.____()\nprint(a)",
+                        "answers": [
+                                    [
+                                                "sort"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "[1, 2, 3]"
+            },
+            {
+                        "id": "f44",
+                        "type": "fill",
+                        "raw": "s = \"a,b,c\"\nprint(s.____(\",\"))",
+                        "answers": [
+                                    [
+                                                "split"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "['a', 'b', 'c']"
+            },
+            {
+                        "id": "f45",
+                        "type": "fill",
+                        "raw": "a = [\"a\", \"b\", \"c\"]\nprint(\",\".____(a))",
+                        "answers": [
+                                    [
+                                                "join"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "a,b,c"
+            },
+            {
+                        "id": "f46",
+                        "type": "fill",
+                        "raw": "a = [1, 2, 3]\nif 2 ____ a:\n    print(\"存在\")",
+                        "answers": [
+                                    [
+                                                "in"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "存在"
+            },
+            {
+                        "id": "f52",
+                        "type": "fill",
+                        "raw": "s = \"hello\"\nprint(\"最后一个字符:\", s[____])",
+                        "answers": [
+                                    [
+                                                "-1"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "最后一个字符: o"
+            },
+            {
+                        "id": "f53",
+                        "type": "fill",
+                        "raw": "a = [1, 2, 3, 4, 5, 6]\ns = 0\nfor x in a:\n    if x % 2 == 0:\n        s ____ x\nprint(\"偶数和:\", s)",
+                        "answers": [
+                                    [
+                                                "+="
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "偶数和: 12"
+            },
+            {
+                        "id": "f54",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入整数:\"))\nif n % 2 == ____:\n    print(\"奇数\")\nelse:\n    print(\"偶数\")",
+                        "answers": [
+                                    [
+                                                "1"
+                                    ]
+                        ],
+                        "mockInputs": "7",
+                        "expectedOutput": "请输入整数:7\n奇数"
+            },
+            {
+                        "id": "f55",
+                        "type": "fill",
+                        "raw": "word = input(\"请输入单词:\")\nprint(word.____())",
+                        "answers": [
+                                    [
+                                                "upper"
+                                    ]
+                        ],
+                        "mockInputs": "abc",
+                        "expectedOutput": "请输入单词:abc\nABC"
+            },
+            {
+                        "id": "f56",
+                        "type": "fill",
+                        "raw": "a = [5, 3, 8, 1]\nprint(\"最小值:\", ____(a))",
+                        "answers": [
+                                    [
+                                                "min"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "最小值: 1"
+            },
+            {
+                        "id": "f59",
+                        "type": "fill",
+                        "raw": "a = [10, 20, 30]\nprint(\"元素个数:\", ____(a))",
+                        "answers": [
+                                    [
+                                                "len"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "元素个数: 3"
+            },
+            {
+                        "id": "f60",
+                        "type": "fill",
+                        "raw": "s = \"python\"\nprint(s.____())",
+                        "answers": [
+                                    [
+                                                "capitalize"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "Python"
+            },
+            {
+                        "id": "f47",
+                        "type": "fill",
+                        "raw": "def add(a, b):\n    ____ a + b\nprint(add(3, 4))",
+                        "answers": [
+                                    [
+                                                "return"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "7"
+            },
+            {
+                        "id": "f48",
+                        "type": "fill",
+                        "raw": "def f(n):\n    if n <= 2:\n        return 1\n    return f(n-1) ____ f(n-2)\nprint(\"第7项:\", f(7))",
+                        "answers": [
+                                    [
+                                                "+"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "第7项: 13"
+            },
+            {
+                        "id": "f49",
+                        "type": "fill",
+                        "raw": "def a(x):\n    if x == 1:\n        an = 1\n    elif x == 2:\n        an = 2\n    else:\n        an = a(x-1) + a(____)\n    return an\nn = int(input(\"请输入项数n:\"))\nprint(\"第n项:\", a(n))",
+                        "answers": [
+                                    [
+                                                "x-2"
+                                    ]
+                        ],
+                        "mockInputs": "6",
+                        "expectedOutput": "请输入项数n:6\n第n项: 13"
+            },
+            {
+                        "id": "f50",
+                        "type": "fill",
+                        "raw": "def mx(a, b):\n    if a > b:\n        ____ a\n    else:\n        return b\nprint(\"较大值:\", mx(3, 8))",
+                        "answers": [
+                                    [
+                                                "return"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "较大值: 8"
+            },
+            {
+                        "id": "f51",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入n:\"))\ns = 0\ni = 1\nwhile i ____ n + 1:\n    s += i\n    i += 1\nprint(\"和:\", s)",
+                        "answers": [
+                                    [
+                                                "<="
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入n:5\n和: 21"
+            },
+            {
+                        "id": "f57",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入n:\"))\ns = 1\nwhile n > 1:\n    s ____ n\n    n -= 1\nprint(\"阶乘:\", s)",
+                        "answers": [
+                                    [
+                                                "*="
+                                    ]
+                        ],
+                        "mockInputs": "5",
+                        "expectedOutput": "请输入n:5\n阶乘: 120"
+            },
+            {
+                        "id": "f58",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入一个正整数:\"))\ns = 0\nfor i in range(1, n + 1):\n    s += i\nif s ____ 100:\n    print(\"超过100\")\nelse:\n    print(\"不超过100\")",
+                        "answers": [
+                                    [
+                                                ">"
+                                    ]
+                        ],
+                        "mockInputs": "14",
+                        "expectedOutput": "请输入一个正整数:14\n超过100"
+            },
+            {
+                        "id": "c1",
+                        "type": "comprehensive",
+                        "raw": "scores = [85, 92, 56, 78]\ncnt = 0\nfor s in scores:\n    if s ____ 60:\n        ____ 1\nprint(\"及格人数:\", cnt)",
+                        "fillAnswers": [
+                                    [
+                                                ">="
+                                    ],
+                                    [
+                                                "cnt +="
+                                    ]
+                        ],
+                        "correctCode": "scores = [85, 92, 56, 78]\ncnt = 0\nfor s in scores:\n    if s >= 60:\n        cnt += 1\nprint(\"及格人数:\", cnt)",
+                        "mockInputs": "",
+                        "expectedOutput": "及格人数: 3"
+            },
+            {
+                        "id": "c4",
+                        "type": "comprehensive",
+                        "raw": "n = int(input(\"请输入行数:\"))\nfor i in range(1, ____):\n    for j in range(1, i + 1):\n        print(\"*\", end=\"\")\n    print()",
+                        "fillAnswers": [
+                                    [
+                                                "n + 1"
+                                    ]
+                        ],
+                        "correctCode": "n = int(input(\"请输入行数:\"))\nfor i in range(1, n + 1):\n    for j in range(1, i + 1):\n        print(\"*\", end=\"\")\n    print()",
+                        "mockInputs": "4",
+                        "expectedOutput": "请输入行数:4\n*\n**\n***\n****"
+            },
+            {
+                        "id": "c5",
+                        "type": "comprehensive",
+                        "raw": "def sum_n(n):\n    s = 0\n    for i in range(1, ____):\n        s += i\n    ____ s\nn = int(input(\"请输入n:\"))\nprint(\"1到n的和:\", sum_n(n))",
+                        "fillAnswers": [
+                                    [
+                                                "n + 1"
+                                    ],
+                                    [
+                                                "return"
+                                    ]
+                        ],
+                        "correctCode": "def sum_n(n):\n    s = 0\n    for i in range(1, n + 1):\n        s += i\n    return s\nn = int(input(\"请输入n:\"))\nprint(\"1到n的和:\", sum_n(n))",
+                        "mockInputs": "10",
+                        "expectedOutput": "请输入n:10\n1到n的和: 55"
+            },
+            {
+                        "id": "c6",
+                        "type": "comprehensive",
+                        "raw": "heads = int(input(\"请输入头数:\"))\nlegs = int(input(\"请输入脚数:\"))\nfor x in range(heads + 1):\n    y = heads - x\n    if x * 4 + y * 2 ____ legs:\n        print(\"兔:\", x, \"鸡:\", y)",
+                        "fillAnswers": [
+                                    [
+                                                "=="
+                                    ]
+                        ],
+                        "correctCode": "heads = int(input(\"请输入头数:\"))\nlegs = int(input(\"请输入脚数:\"))\nfor x in range(heads + 1):\n    y = heads - x\n    if x * 4 + y * 2 == legs:\n        print(\"兔:\", x, \"鸡:\", y)",
+                        "mockInputs": "35,94",
+                        "expectedOutput": "请输入头数:35\n请输入脚数:94\n兔: 12 鸡: 23"
+            },
+            {
+                        "id": "f61",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入一个三位数:\"))\na = n // 100\nb = n // 10 ____ 10\nc = n % 10\nprint(\"反转后:\", c * 100 + b * 10 + a)",
+                        "answers": [
+                                    [
+                                                "%"
+                                    ]
+                        ],
+                        "mockInputs": "123",
+                        "expectedOutput": "请输入一个三位数:123\n反转后: 321"
+            },
+            {
+                        "id": "f62",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入整数:\"))\nif n ____ 17 == 0:\n    print(\"能被17整除\")\nelse:\n    print(\"不能被17整除\")",
+                        "answers": [
+                                    [
+                                                "%"
+                                    ]
+                        ],
+                        "mockInputs": "34",
+                        "expectedOutput": "请输入整数:34\n能被17整除"
+            },
+            {
+                        "id": "f63",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入月份数:\"))\na, b = 1, 1\nfor i in range(3, n + 1):\n    a, b = b, a + b\nprint(\"兔子总对数:\", ____)",
+                        "answers": [
+                                    [
+                                                "b"
+                                    ]
+                        ],
+                        "mockInputs": "6",
+                        "expectedOutput": "请输入月份数:6\n兔子总对数: 8"
+            },
+            {
+                        "id": "f64",
+                        "type": "fill",
+                        "raw": "def hanoi(n, a, b, c):\n    if n == ____:\n        print(a, \"->\", c)\n    else:\n        hanoi(n - 1, a, c, b)\n        print(a, \"->\", c)\n        hanoi(n - 1, b, a, c)\nhanoi(2, \"A\", \"B\", \"C\")",
+                        "answers": [
+                                    [
+                                                "1"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "A -> B\nA -> C\nB -> C"
+            },
+            {
+                        "id": "f65",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入n:\"))\ns = 0\ni = 1\nwhile i <= n:\n    s += i\n    ____ += 1\nprint(\"和:\", s)",
+                        "answers": [
+                                    [
+                                                "i"
+                                    ]
+                        ],
+                        "mockInputs": "10",
+                        "expectedOutput": "请输入n:10\n和: 55"
+            },
+            {
+                        "id": "f66",
+                        "type": "fill",
+                        "raw": "nums = [2, 4, 8, 9, 10, 20, 30, 77, 88, 100]\nx = int(input(\"请输入要查找的数:\"))\nlow, high = 0, len(nums) - 1\nwhile low <= high:\n    mid = (low + high) // 2\n    if nums[mid] == x:\n        print(\"位置:\", ____)\n        break\n    elif nums[mid] < x:\n        low = mid + 1\n    else:\n        high = mid - 1",
+                        "answers": [
+                                    [
+                                                "mid"
+                                    ]
+                        ],
+                        "mockInputs": "20",
+                        "expectedOutput": "请输入要查找的数:20\n位置: 5"
+            },
+            {
+                        "id": "f67",
+                        "type": "fill",
+                        "raw": "city = [\"北京\", \"上海\", \"广州\"]\ncity.____(1, \"南京\")\nprint(city)",
+                        "answers": [
+                                    [
+                                                "insert"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "['北京', '南京', '上海', '广州']"
+            },
+            {
+                        "id": "f68",
+                        "type": "fill",
+                        "raw": "city = [\"北京\", \"上海\", \"广州\"]\ncity.____(1)\nprint(city)",
+                        "answers": [
+                                    [
+                                                "pop"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "['北京', '广州']"
+            },
+            {
+                        "id": "f69",
+                        "type": "fill",
+                        "raw": "a = [3, -5, 7, -2, 9]\npos = 0\nneg = 0\nfor x in a:\n    if x > 0:\n        ____ += 1\n    else:\n        neg += 1\nprint(\"正数:\", pos, \"负数:\", neg)",
+                        "answers": [
+                                    [
+                                                "pos"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "正数: 3 负数: 2"
+            },
+            {
+                        "id": "f70",
+                        "type": "fill",
+                        "raw": "for i in range(1, 4):\n    print(i, end=____)",
+                        "answers": [
+                                    [
+                                                "\"\""
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "123"
+            },
+            {
+                        "id": "f71",
+                        "type": "fill",
+                        "raw": "freq = 44100\nbits = 16\nchannels = 2\nseconds = 5\nsize = freq * bits * channels * seconds ____ 8\nprint(\"声音数据量(Byte):\", size)",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "声音数据量(Byte): 882000"
+            },
+            {
+                        "id": "f72",
+                        "type": "fill",
+                        "raw": "w = 1920\nh = 1080\nbits = 24\nsize = w * h * bits // 8 // 1024 // 1024\nprint(\"图像大小(MB):\", ____)",
+                        "answers": [
+                                    [
+                                                "size"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "图像大小(MB): 5"
+            },
+            {
+                        "id": "f73",
+                        "type": "fill",
+                        "raw": "n = 16\nsize = n * n ____ 8\nprint(\"一个16x16点阵汉字占:\", size, \"字节\")",
+                        "answers": [
+                                    [
+                                                "//"
+                                    ]
+                        ],
+                        "mockInputs": "",
+                        "expectedOutput": "一个16x16点阵汉字占: 32 字节"
+            },
+            {
+                        "id": "f74",
+                        "type": "fill",
+                        "raw": "n = int(input(\"请输入十进制数:\"))\nprint(\"二进制:\", ____(n))\nprint(\"八进制:\", oct(n))\nprint(\"十六进制:\", hex(n))",
+                        "answers": [
+                                    [
+                                                "bin"
+                                    ]
+                        ],
+                        "mockInputs": "10",
+                        "expectedOutput": "请输入十进制数:10\n二进制: 0b1010\n八进制: 0o12\n十六进制: 0xa"
+            },
+            {
+                        "id": "f75",
+                        "type": "fill",
+                        "raw": "s = input(\"请输入二进制数:\")\nprint(\"十进制:\", int(s, ____))",
+                        "answers": [
+                                    [
+                                                "2"
+                                    ]
+                        ],
+                        "mockInputs": "10110",
+                        "expectedOutput": "请输入二进制数:10110\n十进制: 22"
+            },
+            {
+                        "id": "c7",
+                        "type": "comprehensive",
+                        "raw": "data = [(\"小明\", 9, 8, 9), (\"小红\", 8, 9, 8)]\nfor item in data:\n    total = item[1] + item[2] + ____[3]\n    print(item[0], \"总分:\", total)",
+                        "fillAnswers": [
+                                    [
+                                                "item"
+                                    ]
+                        ],
+                        "correctCode": "data = [(\"小明\", 9, 8, 9), (\"小红\", 8, 9, 8)]\nfor item in data:\n    total = item[1] + item[2] + item[3]\n    print(item[0], \"总分:\", total)",
+                        "mockInputs": "",
+                        "expectedOutput": "小明 总分: 26\n小红 总分: 25"
+            }
+                ];
+                保存题库();
+            }
+            更新统计();
+            渲染管理表格();
+        }
+
+        function 保存题库() {
+            const data = { 题库, 知识点: 知识点列表 };
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            localStorage.setItem(STORAGE_KEY + '_ver', BANK_VER);
+            更新统计();
+            渲染管理表格();
+        }
+
+        function 更新统计() {
+            totalSpan.textContent = 题库.length;
+            correctSpan.textContent = 本次已答对ID.size;
+            mistakeSpan.textContent = 错题ID集合.size;
+            if(manageTotalSpan) manageTotalSpan.textContent = 题库.length;
+            if (questionListPanel && !questionListPanel.classList.contains('hidden')) 渲染题目列表();
+        }
+
+        function 渲染管理表格() {
+            if (!adminArea || adminArea.classList.contains('hidden')) return;
+            const filtered = 题库.filter(q => 当前筛选 === 'all' || q.type === 当前筛选);
+            let html = '';
+            filtered.forEach(q => {
+                const typeMap = { fill:'填空', modify:'改错', comprehensive:'综合' };
+                html += `<tr><td>${typeMap[q.type]}</td><td>${(q.raw||'').substring(0,20)}…</td><td>${q.mockInputs||'—'}</td>
+                    <td><button class="action-btn edit" data-id="${q.id}">✏️</button><button class="action-btn delete" data-id="${q.id}">🗑️</button></td></tr>`;
+            });
+            tableBody.innerHTML = html || '<tr><td colspan="4">暂无题目</td></tr>';
+            document.querySelectorAll('.edit').forEach(b => b.addEventListener('click', e => 编辑题目(e.target.dataset.id)));
+            document.querySelectorAll('.delete').forEach(b => b.addEventListener('click', e => {
+                if(confirm('确定删除？')) { 题库 = 题库.filter(q => q.id !== e.target.dataset.id); 保存题库(); if(当前题目?.id === e.target.dataset.id) 下一题(); }
+            }));
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', (e) => {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            当前筛选 = btn.dataset.filter;
+            渲染管理表格();
+        }));
+
+        function 编辑题目(id) {
+            const q = 题库.find(q => q.id === id); if(!q) return;
+            编辑中ID = id; formTitle.textContent = '编辑题目'; cancelEditBtn.classList.remove('hidden'); editingIdInput.value = id;
+            newType.value = q.type; newQuestionRaw.value = q.raw; mockInputs.value = q.mockInputs || '';
+            expectedOutputInput.value = q.expectedOutput || '';
+            newType.dispatchEvent(new Event('change'));
+            if(q.type === 'fill') fillAnswersInput.value = formatFillAnswers(q.answers || []);
+            else if(q.type === 'modify') modifyCorrectCode.value = q.correctCode || '';
+            else { compFillAnswers.value = formatFillAnswers(q.fillAnswers || []); compCorrectCode.value = q.correctCode || ''; }
+        }
+
+        function 取消编辑() {
+            编辑中ID = null; formTitle.textContent = '新增题目'; cancelEditBtn.classList.add('hidden'); editingIdInput.value = '';
+            newQuestionRaw.value = ''; fillAnswersInput.value = ''; modifyCorrectCode.value = ''; compFillAnswers.value = ''; compCorrectCode.value = ''; mockInputs.value = ''; expectedOutputInput.value = '';
+            newType.value = 'fill'; newType.dispatchEvent(new Event('change'));
+        }
+
+        function 获取候选题目() { return 题库.filter(q => q.type === 当前题型 && !本次已答对ID.has(q.id)); }
+        function 抽取题目() { const c = 获取候选题目(); return c.length ? c[Math.floor(Math.random()*c.length)] : null; }
+        
+        function 更新题型说明() {
+            const tips = {
+                fill: '📝 填空题：在下划线处填入答案，程序输出与标准答案一致才算正确',
+                modify: '✏️ 改错题：代码中有两处错误，请在编辑器中直接修改，确保程序正确运行',
+                comprehensive: '🧩 综合题：多处填空，在下划线处填入答案，输出正确才算通过'
+            };
+            questionTip.textContent = tips[当前题型] || '';
+        }
+
+        function 渲染题目(q) {
+            if(!q) return;
+            当前题目 = q;
+            if (浏览列表.length) {
+                const bi = 浏览列表.findIndex(x => x.id === q.id);
+                if (bi >= 0) { 浏览索引 = bi; 更新位置指示(); }
+            }
+            document.getElementById('questionTypeBadge').textContent = { fill:'填空题', modify:'改错题', comprehensive:'综合题' }[q.type];
+            starIcon.style.color = 错题ID集合.has(q.id) ? '#f1c40f' : '#b0c4de';
+            triangleIcon.classList.toggle('checked', 不确定集合.has(q.id));
+            triangleIcon.style.color = 不确定集合.has(q.id) ? '#e67e22' : '#5f7d9c';
+            更新题型说明();
+            if(q.type === 'fill' || q.type === 'comprehensive') {
+                let html = q.raw.replace(/____/g, () => `<input class="fill-input" placeholder="答案">`);
+                questionDisplay.innerHTML = `<div style="font-family: monospace; white-space: pre-wrap;">${html}</div>`;
+            } else {
+                questionDisplay.innerHTML = `<textarea id="codeEditor" class="code-editor" spellcheck="false">${q.raw}</textarea>`;
+            }
+            outputArea.textContent = '点击「运行」查看真实输出';
+            outputArea.classList.remove('error-box');
+        }
+
+        function 下一题() { const q = 抽取题目(); q ? 渲染题目(q) : questionDisplay.innerHTML = '<p>✨ 本题型已无新题</p>'; }
+
+        function 题目状态(q) {
+            if (本次已答对ID.has(q.id)) return { icon: '✅', label: '已答对', cls: 'done', key: 'done' };
+            if (错题ID集合.has(q.id)) return { icon: '⭐', label: '错题', cls: 'wrong', key: 'wrong' };
+            if (不确定集合.has(q.id)) return { icon: '△', label: '不确定', cls: 'unsure', key: 'unsure' };
+            return { icon: '⬜', label: '未做', cls: 'todo', key: 'todo' };
+        }
+
+        function 更新位置指示() {
+            posIndicator.textContent = (浏览索引 >= 0 && 浏览索引 < 浏览列表.length)
+                ? `第 ${浏览索引 + 1} / ${浏览列表.length} 题` : '　';
+        }
+
+        function 按索引练习(idx) {
+            if (idx < 0 || idx >= 浏览列表.length) return;
+            浏览索引 = idx;
+            const q = 浏览列表[idx];
+            当前题型 = q.type;
+            typeBtns.forEach(b => b.classList.toggle('active', b.dataset.type === q.type));
+            渲染题目(q);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function escapeHtml(s) {
+            return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+
+        function 渲染题目列表() {
+            const kw = 列表关键词.trim().toLowerCase();
+            const typeMap = { fill: '填空', modify: '改错', comprehensive: '综合' };
+            const filtered = 题库.filter(q => {
+                if (列表题型 !== 'all' && q.type !== 列表题型) return false;
+                if (列表状态 !== 'all' && 题目状态(q).key !== 列表状态) return false;
+                if (kw) {
+                    const hay = [q.raw, q.correctCode, q.expectedOutput,
+                        JSON.stringify(q.answers || []), JSON.stringify(q.fillAnswers || [])].join(' ').toLowerCase();
+                    if (!hay.includes(kw)) return false;
+                }
+                return true;
+            });
+            浏览列表 = filtered;
+            // 保持当前题高亮位置
+            if (当前题目) {
+                const i = filtered.findIndex(x => x.id === 当前题目.id);
+                if (i >= 0) 浏览索引 = i;
+            }
+            更新位置指示();
+            qlCount.textContent = `${filtered.length} / ${题库.length} 题`;
+            let html = '';
+            filtered.forEach((q, i) => {
+                const st = 题目状态(q);
+                const preview = (q.raw || '').replace(/\n/g, ' ⏎ ').substring(0, 72);
+                html += `<div class="ql-item${i === 浏览索引 ? ' current' : ''}" data-i="${i}">
+                    <span class="ql-num">${i + 1}</span>
+                    <span class="ql-badge t-${q.type}">${typeMap[q.type]}</span>
+                    <span class="ql-preview">${escapeHtml(preview)}</span>
+                    <span class="ql-status ${st.cls}" title="${st.label}">${st.icon}</span>
+                    <button class="ql-practice" data-i="${i}">练习</button>
+                </div>`;
+            });
+            qlList.innerHTML = html || '<p style="padding:16px;color:#7a94ad;">没有符合条件的题目</p>';
+            qlList.querySelectorAll('.ql-item').forEach(item => item.addEventListener('click', e => {
+                if (e.target.classList.contains('ql-practice')) return;
+                按索引练习(parseInt(item.dataset.i));
+                questionListPanel.classList.add('hidden');
+            }));
+            qlList.querySelectorAll('.ql-practice').forEach(b => b.addEventListener('click', e => {
+                e.stopPropagation();
+                按索引练习(parseInt(b.dataset.i));
+                questionListPanel.classList.add('hidden');
+            }));
+        }
+
+        function 显示题目列表() { 渲染题目列表(); questionListPanel.classList.remove('hidden'); }
+
+        function 顺序上一题() {
+            if (!浏览列表.length) return 显示题目列表();
+            if (浏览索引 <= 0) return alert('已经是第一题');
+            按索引练习(浏览索引 - 1);
+        }
+        function 顺序下一题() {
+            if (!浏览列表.length) return 显示题目列表();
+            if (浏览索引 >= 浏览列表.length - 1) return alert('已经是最后一题');
+            按索引练习(浏览索引 + 1);
+        }
+        function 切换题型(t) { 当前题型 = t; typeBtns.forEach(b => b.classList.toggle('active', b.dataset.type===t)); 下一题(); }
+        function toggleTriangle() { if(!当前题目) return; const id=当前题目.id; 不确定集合[不确定集合.has(id)?'delete':'add'](id); triangleIcon.classList.toggle('checked'); triangleIcon.style.color = 不确定集合.has(id)?'#e67e22':'#5f7d9c'; }
+
+        // Skulpt
+        function builtinRead(x) {
+            if (Sk.builtinFiles === undefined || Sk.builtinFiles["files"][x] === undefined) {
+                const alt = 'src/' + x;
+                if (Sk.builtinFiles && Sk.builtinFiles["files"][alt]) return Sk.builtinFiles["files"][alt];
+                throw "File not found: '" + x + "'";
+            }
+            return Sk.builtinFiles["files"][x];
+        }
+
+        function 执行Python代码(code, mockInputList) {
+            return new Promise((resolve) => {
+                let output = ''; let inputIndex = 0;
+                function mockInput(p) {
+                    let val = inputIndex < mockInputList.length ? mockInputList[inputIndex++] : window.prompt(p||'请输入:');
+                    if (val === null) val = '';
+                    output += (p||'') + val + '\n';
+                    return val;
+                }
+                Sk.configure({
+                    output: t => output += t,
+                    read: builtinRead,
+                    inputfun: mockInput,
+                    inputfunTakesPrompt: true,
+                    __future__: Sk.python3
+                });
+                Sk.misceval.asyncToPromise(() => Sk.importMainWithBody("<stdin>", false, code, true))
+                    .then(() => resolve({ success: true, output: output.trim() || '(无输出)' }))
+                    .catch(err => resolve({ success: false, error: err.toString() }));
+            });
+        }
+
+        function 规范化输出(s) {
+            return (s || '').replace(/\r\n/g, '\n').replace(/[ \t]+$/gm, '').trim();
+        }
+
+        async function 运行校验() {
+            if(!当前题目) return;
+            const q = 当前题目;
+            let 最终代码 = '';
+
+            if (q.type === 'fill' || q.type === 'comprehensive') {
+                const inputs = questionDisplay.querySelectorAll('.fill-input');
+                const 用户答案 = Array.from(inputs).map(i => i.value.trim());
+                let code = q.raw;
+                用户答案.forEach(ans => { code = code.replace(/____/, ans); });
+                最终代码 = code;
+            } else if (q.type === 'modify') {
+                const editor = document.getElementById('codeEditor');
+                最终代码 = editor.value;
+            } else {
+                const editor = document.getElementById('codeEditor');
+                let code = editor.value;
+                const inputs = questionDisplay.querySelectorAll('.fill-input');
+                const 用户答案 = Array.from(inputs).map(i => i.value.trim());
+                用户答案.forEach(ans => { code = code.replace(/____/, ans); });
+                最终代码 = code;
+            }
+
+            const mockList = (q.mockInputs || '').split(',').map(s => s.trim()).filter(s => s);
+            outputArea.textContent = '⏳ 执行中...';
+            const result = await 执行Python代码(最终代码, mockList);
+            let 判定正确 = result.success;
+            let 提示信息 = '';
+            if (result.success && q.expectedOutput) {
+                判定正确 = 规范化输出(result.output) === 规范化输出(q.expectedOutput);
+                if (!判定正确) 提示信息 = `\n\n【期望输出】\n${q.expectedOutput}`;
+            }
+            if(判定正确) {
+                本次已答对ID.add(q.id);
+                错题ID集合.delete(q.id);
+                outputArea.textContent = `✅ ${q.expectedOutput ? '答案正确' : '运行成功'}\n输出:\n${result.output}`;
+                outputArea.classList.remove('error-box');
+            } else {
+                错题ID集合.add(q.id);
+                outputArea.textContent = result.success ? `❌ 运行结果不正确${提示信息}` : `❌ ${result.error}`;
+                outputArea.classList.add('error-box');
+            }
+            更新统计();
+            starIcon.style.color = 错题ID集合.has(q.id) ? '#f1c40f' : '#b0c4de';
+        }
+
+        function 显示错题集() {
+            const 错题列表 = 题库.filter(q => 错题ID集合.has(q.id));
+            if(错题列表.length === 0) { mistakeListContainer.innerHTML = '<p>暂无错题</p>'; }
+            else {
+                let html = '';
+                错题列表.forEach(q => {
+                    const typeMap = { fill:'填空', modify:'改错', comprehensive:'综合' };
+                    html += `<div style="background:white; border-radius:16px; padding:12px; margin-bottom:10px; border:1px solid #e2e9f2;">
+                        <strong>${typeMap[q.type]}</strong> : ${q.raw.substring(0,40)}...
+                        <button class="action-btn practice-mistake" data-id="${q.id}" style="float:right;">练习此题</button>
+                    </div>`;
+                });
+                mistakeListContainer.innerHTML = html;
+                document.querySelectorAll('.practice-mistake').forEach(b => b.addEventListener('click', e => {
+                    const id = e.target.dataset.id;
+                    const q = 题库.find(q => q.id === id);
+                    if(q) { 当前题型 = q.type; 渲染题目(q); mistakePanel.classList.add('hidden'); }
+                }));
+            }
+            mistakePanel.classList.remove('hidden');
+        }
+
+        // 知识点弹窗编辑器
+        function 渲染知识点弹窗编辑器() {
+            kbModalEditorList.innerHTML = '';
+            知识点列表.forEach((text, index) => {
+                const div = document.createElement('div');
+                div.className = 'kb-item-edit';
+                div.innerHTML = `
+                    <textarea data-index="${index}" style="white-space: pre-wrap;">${text}</textarea>
+                    <div class="kb-move-btns">
+                        <button class="move-up-modal" data-index="${index}" ${index===0?'disabled':''}>↑</button>
+                        <button class="move-down-modal" data-index="${index}" ${index===知识点列表.length-1?'disabled':''}>↓</button>
+                        <button class="delete-kb-modal" data-index="${index}">🗑️</button>
+                    </div>
+                `;
+                kbModalEditorList.appendChild(div);
+            });
+            document.querySelectorAll('.move-up-modal').forEach(b => b.addEventListener('click', e => {
+                const idx = parseInt(e.target.dataset.index);
+                if (idx > 0) { [知识点列表[idx-1], 知识点列表[idx]] = [知识点列表[idx], 知识点列表[idx-1]]; 渲染知识点弹窗编辑器(); }
+            }));
+            document.querySelectorAll('.move-down-modal').forEach(b => b.addEventListener('click', e => {
+                const idx = parseInt(e.target.dataset.index);
+                if (idx < 知识点列表.length-1) { [知识点列表[idx], 知识点列表[idx+1]] = [知识点列表[idx+1], 知识点列表[idx]]; 渲染知识点弹窗编辑器(); }
+            }));
+            document.querySelectorAll('.delete-kb-modal').forEach(b => b.addEventListener('click', e => {
+                const idx = parseInt(e.target.dataset.index);
+                知识点列表.splice(idx, 1);
+                渲染知识点弹窗编辑器();
+            }));
+        }
+
+        showKbEditorBtn.addEventListener('click', () => {
+            if (!录入已验证) {
+                entryPanel.classList.remove('hidden');
+                alert('请先在下方录入管理中验证密码');
+                return;
+            }
+            渲染知识点弹窗编辑器();
+            kbModalOverlay.classList.remove('hidden');
+        });
+
+        addKbItemModal.addEventListener('click', () => {
+            知识点列表.push('新知识点');
+            渲染知识点弹窗编辑器();
+        });
+
+        saveKbChangesModal.addEventListener('click', () => {
+            const textareas = kbModalEditorList.querySelectorAll('textarea');
+            知识点列表 = Array.from(textareas).map(ta => ta.value);
+            渲染知识点悬浮框();
+            kbModalOverlay.classList.add('hidden');
+            alert('知识点已更新');
+            保存题库(); // 自动保存知识点
+        });
+
+        closeKbModalBtn.addEventListener('click', () => kbModalOverlay.classList.add('hidden'));
+        kbModalOverlay.addEventListener('click', (e) => { if (e.target === kbModalOverlay) kbModalOverlay.classList.add('hidden'); });
+
+        // 录入管理
+        togglePasswordBtn.addEventListener('click', ()=> { entryPassword.type = entryPassword.type==='password'?'text':'password'; togglePasswordBtn.textContent = entryPassword.type==='password'?'👁️':'🙈'; });
+        entryBtn.addEventListener('click', ()=> entryPanel.classList.toggle('hidden'));
+        verifyEntryBtn.addEventListener('click', ()=> {
+            if(entryPassword.value===ADMIN_PASS) { 录入已验证=true; entryAuthStatus.innerHTML='✅ 验证成功'; entryAuthStatus.style.color='#2e7d32'; adminArea.classList.remove('hidden'); 渲染管理表格(); }
+            else { entryAuthStatus.innerHTML='❌ 密码错误'; entryAuthStatus.style.color='#c62828'; adminArea.classList.add('hidden'); }
+        });
+        newType.addEventListener('change', e => {
+            const t=e.target.value; fillAnswerSection.classList.toggle('hidden', t!=='fill'); modifyAnswerSection.classList.toggle('hidden', t!=='modify'); comprehensiveAnswerSection.classList.toggle('hidden', t!=='comprehensive');
+        });
+        saveBtn.addEventListener('click', ()=> {
+            if(!录入已验证) return alert('请先验证密码');
+            const type=newType.value, raw=newQuestionRaw.value.trim(); if(!raw) return alert('内容不能为空');
+            let qData = { type, raw, mockInputs: mockInputs.value.trim(), expectedOutput: expectedOutputInput.value.trim() };
+            if(type==='fill') qData.answers = parseFillAnswers(fillAnswersInput.value);
+            else if(type==='modify') qData.correctCode = modifyCorrectCode.value.trim();
+            else { qData.fillAnswers = parseFillAnswers(compFillAnswers.value); qData.correctCode = compCorrectCode.value.trim(); }
+            if(编辑中ID) { const idx=题库.findIndex(q=>q.id===编辑中ID); if(idx!==-1) 题库[idx]={...题库[idx], ...qData}; 取消编辑(); }
+            else 题库.push({ id:'q_'+Date.now()+Math.random().toString(36), ...qData });
+            保存题库(); alert('保存成功'); 取消编辑();
+        });
+        cancelEditBtn.addEventListener('click', 取消编辑);
+
+        importBtn.addEventListener('click', ()=> excelUpload.click());
+        excelUpload.addEventListener('change', e => {
+            const f=e.target.files[0]; if(!f) return; const r=new FileReader();
+            r.onload=ev=>{ const wb=XLSX.read(new Uint8Array(ev.target.result),{type:'array'}); const sheet=wb.Sheets[wb.SheetNames[0]]; const rows=XLSX.utils.sheet_to_json(sheet,{header:1});
+                rows.slice(1).forEach(row=>{ if(!row[0]) return; const type=row[0].toString().trim(); const raw=row[1]?.toString()||''; let q={id:'imp_'+Date.now()+Math.random(), type, raw, mockInputs:row[3]?.toString()||''};
+                    if(type==='fill') q.answers=JSON.parse(row[2]||'[[]]'); else if(type==='modify') q.correctCode=row[2]?.toString(); else { let p=(row[2]||'').split('||'); q.fillAnswers=JSON.parse(p[0]||'[[]]'); q.correctCode=p[1]||''; } 题库.push(q); });
+                保存题库(); alert('导入完成'); excelUpload.value=''; 切换题型(当前题型); }; r.readAsArrayBuffer(f);
+        });
+
+        // 导入备份（含知识点）
+        importBackupBtn.addEventListener('click', ()=> backupUpload.click());
+        backupUpload.addEventListener('change', e => {
+            const file = e.target.files[0]; if(!file) return;
+            const reader = new FileReader();
+            reader.onload = ev => {
+                try {
+                    const imported = JSON.parse(ev.target.result);
+                    let importedQuestions = [];
+                    let importedKnowledge = null;
+                    if (Array.isArray(imported)) {
+                        importedQuestions = imported;
+                    } else if (imported.题库) {
+                        importedQuestions = imported.题库;
+                        if (imported.知识点) importedKnowledge = imported.知识点;
+                    }
+                    if (importedQuestions.length) {
+                        if (confirm(`确定导入 ${importedQuestions.length} 道题目？当前题库将被覆盖。`)) {
+                            题库 = importedQuestions;
+                            if (importedKnowledge) { 知识点列表 = importedKnowledge; 渲染知识点悬浮框(); }
+                            保存题库();
+                            本次已答对ID.clear();
+                            更新统计();
+                            切换题型(当前题型);
+                            alert('导入成功（含知识点）');
+                        }
+                    } else alert('无有效题目');
+                } catch (err) { alert('解析失败'); }
+                backupUpload.value = '';
+            };
+            reader.readAsText(file);
+        });
+
+        // 导出备份（含知识点）
+        exportBtn.addEventListener('click', ()=> {
+            const data = { 题库, 知识点: 知识点列表 };
+            const b = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(b);
+            a.download = `Python随堂练_智能题库_${new Date().toISOString().slice(0,10)}.json`;
+            a.click();
+        });
+
+        mistakePoolBtn.addEventListener('click', 显示错题集);
+        questionListBtn.addEventListener('click', 显示题目列表);
+        closeQuestionListBtn.addEventListener('click', () => questionListPanel.classList.add('hidden'));
+        qlTypeBtns.forEach(b => b.addEventListener('click', () => {
+            qlTypeBtns.forEach(x => x.classList.remove('active')); b.classList.add('active');
+            列表题型 = b.dataset.type; 渲染题目列表();
+        }));
+        qlStatusBtns.forEach(b => b.addEventListener('click', () => {
+            qlStatusBtns.forEach(x => x.classList.remove('active')); b.classList.add('active');
+            列表状态 = b.dataset.status; 渲染题目列表();
+        }));
+        qlSearch.addEventListener('input', e => { 列表关键词 = e.target.value; 渲染题目列表(); });
+        prevBtn.addEventListener('click', 顺序上一题);
+        seqNextBtn.addEventListener('click', 顺序下一题);
+        closeMistakePanel.addEventListener('click', ()=> mistakePanel.classList.add('hidden'));
+
+        typeBtns.forEach(b=>b.addEventListener('click', ()=>切换题型(b.dataset.type)));
+        runBtn.addEventListener('click', 运行校验);
+        nextBtn.addEventListener('click', 下一题);
+        triangleIcon.addEventListener('click', toggleTriangle);
+
+        (async function 初始化(){
+            await 加载默认题库();
+            加载题库();
+            浏览列表 = 题库.slice();
+            切换题型('fill');
+        })();
+        window.addEventListener('beforeunload', 保存题库);
+    })();
+</script>
+<footer class="site-footer">
+    <p>Python随堂练 · 江苏学业水平信息技术 · 静态站点，数据仅保存在本机浏览器</p>
+    <p>题库 85 题 · 知识点 114 条 · 浏览器内运行 Python · 支持导入/导出备份</p>
+</footer>
+</body>
+</html>

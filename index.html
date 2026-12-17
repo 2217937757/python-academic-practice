@@ -53,6 +53,8 @@ button{cursor:pointer}
 .mini-stats b{display:block;font-size:.92rem}
 .mini-stats span{font-size:.62rem;opacity:.85}
 .icon-btn{width:34px;height:34px;flex:0 0 auto;border:none;border-radius:10px;background:rgba(255,255,255,.18);color:#fff;font-size:1rem}
+.apk-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;padding:8px 10px;border-radius:10px;background:#fff;color:#1e3a8a;font-size:.78rem;font-weight:800;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.15);white-space:nowrap}
+.apk-btn:active{transform:scale(.96)}
 
 /* 分类：横向滚动 chips */
 .cats{
@@ -283,8 +285,11 @@ textarea.editor.lg{font-size:17px}
  .drawer-body{max-width:680px;max-height:82vh;border-radius:20px}
 }
 @media(max-width:400px){
- .mini-stats div{padding:3px 6px}
+ .mini-stats div{padding:3px 5px}
+ .mini-stats span{display:none}
  .brand p{display:none}
+ .brand h1{font-size:.9rem}
+ .apk-btn{padding:6px 8px;font-size:.72rem}
 }
 </style>
 </head>
@@ -300,6 +305,7 @@ textarea.editor.lg{font-size:17px}
     <div><b id="sDone">0</b><span>已对</span></div>
     <div><b id="sWrong">0</b><span>错题</span></div>
   </div>
+  <a class="apk-btn" id="apkBtn" href="https://github.com/2217937757/python-academic-practice/raw/main/%E5%AD%A6%E6%B5%8B%E9%80%9A%E5%85%B3.apk" download="学测通关.apk" title="下载安卓版 App">📲 安卓版</a>
   <button class="icon-btn" id="themeBtn" title="切换深色模式">🌙</button>
 </header>
 
@@ -492,6 +498,8 @@ async function fetchWithTimeout(url,ms){
 }
 // 原生持久化桥接：APK 内使用应用私有存储，避免浏览器缓存清空导致数据丢失
 const nativeStore = (window.XuetongNative && window.XuetongNative.isNative) ? window.XuetongNative : null;
+// APK 内不需要再下载自己，隐藏下载按钮
+if(nativeStore){const ab=document.getElementById('apkBtn');if(ab)ab.style.display='none'}
 function 原生读(key){
  if(nativeStore){try{return nativeStore.load(key)}catch(e){return null}}
  return localStorage.getItem(key);

@@ -179,6 +179,48 @@ textarea.editor.lg{font-size:17px}
 .full-editor textarea{flex:1;width:100%;border:none;border-radius:0;padding:16px;background:var(--code-bg);color:var(--code-fg);font-family:'JetBrains Mono',Consolas,monospace;font-size:15px;line-height:1.7;resize:none;tab-size:4}
 
 /* 桌面优化 */
+/* ===== 模拟考试 ===== */
+.exam-bar{
+ position:sticky;top:62px;z-index:28;display:flex;align-items:center;gap:10px;
+ padding:9px 14px;background:linear-gradient(90deg,#0f766e,#0d9488);color:#fff;
+ box-shadow:0 4px 14px rgba(15,118,110,.3);flex-wrap:wrap;
+}
+.exam-bar.hidden{display:none}
+.exam-bar .eb-t{font-weight:800;font-size:1.05rem;font-variant-numeric:tabular-nums;min-width:56px}
+.exam-bar .eb-p{flex:1;font-size:.82rem;opacity:.95;min-width:90px}
+.exam-bar button{padding:7px 13px;border-radius:9px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.16);color:#fff;font-size:.8rem}
+.exam-bar button.submit{background:#fff;color:#0f766e;border-color:#fff;font-weight:700}
+.exam-bar button.danger{background:rgba(220,38,38,.35)}
+.mask{position:fixed;inset:0;z-index:70;background:rgba(8,15,28,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.mask.show{display:flex}
+.panel{background:var(--card);border-radius:20px;padding:20px;width:100%;max-width:520px;max-height:88vh;overflow-y:auto;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.panel h2{font-size:1.15rem;margin-bottom:6px}
+.panel .sub{color:var(--muted);font-size:.83rem;margin-bottom:16px}
+.panel .sec{margin-bottom:16px}
+.panel .sec b{display:block;font-size:.85rem;margin-bottom:8px}
+.opts-row{display:flex;gap:8px;flex-wrap:wrap}
+.opts-row button{flex:1;min-width:64px;padding:10px 6px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:.85rem}
+.opts-row button.on{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:700}
+.panel select,.panel input{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+.panel .go{width:100%;padding:14px;border-radius:12px;background:var(--primary);color:#fff;border:none;font-weight:800;font-size:1rem;margin-top:6px}
+.panel .cancel{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);margin-top:8px}
+.score-box{text-align:center;padding:8px 0 16px}
+.score-num{font-size:3.2rem;font-weight:900;line-height:1;color:var(--primary)}
+.score-num small{font-size:1rem;color:var(--muted);font-weight:600}
+.score-desc{color:var(--muted);font-size:.85rem;margin-top:8px}
+.score-meta{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.score-meta div{background:var(--bg);border-radius:10px;padding:8px 14px;font-size:.8rem}
+.score-meta b{display:block;font-size:1.1rem;color:var(--ink)}
+.rv-item{border:1px solid var(--line);border-radius:11px;margin-bottom:8px;overflow:hidden}
+.rv-item summary{padding:11px 13px;cursor:pointer;font-size:.86rem;display:flex;gap:8px;align-items:center;list-style:none}
+.rv-item summary::-webkit-details-marker{display:none}
+.rv-item .mk{font-weight:800;min-width:20px}
+.rv-item .mk.y{color:var(--ok)}.rv-item .mk.n{color:var(--err)}
+.rv-item .rv-body{padding:12px 14px;background:var(--bg);font-size:.85rem;line-height:1.75}
+.rv-body pre{white-space:pre-wrap;font-family:monospace;font-size:.8rem;background:var(--code-bg);color:var(--code-fg);padding:10px;border-radius:8px;margin:6px 0}
+@media(min-width:861px){.exam-bar{top:84px}}
+@media(max-width:400px){.exam-bar{padding:7px 10px;gap:6px}.exam-bar button{padding:6px 9px}}
+
 @media(min-width:861px){
  body{padding-bottom:18px}
  .topbar{padding:14px 28px}
@@ -220,6 +262,14 @@ textarea.editor.lg{font-size:17px}
     <span class="pos" id="pos"></span>
     <button class="chip-btn" id="randomBtn">🎲 随机</button>
     <button class="chip-btn" id="wrongBtn">⭐ 错题</button>
+    <button class="chip-btn" id="examBtn" style="background:#0d9488;color:#fff;border-color:#0d9488">📝 模拟考试</button>
+  </div>
+  <div class="exam-bar hidden" id="examBar">
+    <span class="eb-t" id="examTimer">00:00</span>
+    <span class="eb-p" id="examProgress">0 / 0</span>
+    <button id="examGridBtn">📋 答题卡</button>
+    <button class="submit" id="examSubmit">✅ 交卷</button>
+    <button class="danger" id="examQuit">退出</button>
   </div>
   <div class="card" id="qArea"></div>
   <div id="result" class="result"></div>
@@ -248,6 +298,54 @@ textarea.editor.lg{font-size:17px}
   </div>
 </div>
 
+<!-- 考试设置 -->
+<div class="mask" id="examSetup">
+ <div class="panel">
+  <h2>📝 模拟考试</h2>
+  <p class="sub">真实考试体验：计时作答、中途不显示对错、交卷后统一判分</p>
+  <div class="sec"><b>试卷规格</b><div class="opts-row" id="presetRow">
+    <button data-p="quick">快速 10题 / 10分</button>
+    <button data-p="std" class="on">标准 25题 / 30分</button>
+    <button data-p="full">强化 50题 / 60分</button>
+  </div></div>
+  <div class="sec"><b>题型范围</b><div class="opts-row" id="scopeRow">
+    <button data-s="all" class="on">全部题型</button>
+    <button data-s="choice">仅选择题</button>
+    <button data-s="code">仅Python编程</button>
+  </div></div>
+  <div class="sec"><b>自定义</b>
+    <div style="display:flex;gap:8px;margin-bottom:8px">
+      <input id="cfgCount" type="number" min="5" max="200" value="25" placeholder="题数" style="width:48%">
+      <input id="cfgMin" type="number" min="1" max="180" value="30" placeholder="分钟" style="width:48%">
+    </div>
+    <select id="cfgScope"><option value="all">全部题型</option><option value="choice">仅选择题</option><option value="code">仅Python编程</option></select>
+  </div>
+  <button class="go" id="examStart">开始考试</button>
+  <button class="cancel" id="examSetupCancel">取消</button>
+ </div>
+</div>
+
+<!-- 考试结果 -->
+<div class="mask" id="examResult">
+ <div class="panel">
+  <h2>📊 考试成绩</h2>
+  <div class="score-box">
+    <div class="score-num" id="scoreNum">0<small> 分</small></div>
+    <div class="score-desc" id="scoreDesc"></div>
+    <div class="score-meta">
+      <div><b id="rsRight">0</b>答对</div>
+      <div><b id="rsWrong">0</b>答错</div>
+      <div><b id="rsTime">0</b>用时(分)</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:8px;margin-bottom:12px">
+    <button onclick="location.reload()" style="flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card)">返回练习</button>
+    <button id="examAgain" class="primary" style="flex:1;padding:11px;border-radius:10px;border:none;background:var(--primary);color:#fff;font-weight:700">再考一次</button>
+  </div>
+  <div id="reviewList"></div>
+ </div>
+</div>
+
 <div class="full-editor" id="fullEditor">
   <div class="fe-bar"><b>全屏代码编辑</b><button id="feFont">字体 A+ </button><button id="feCancel">取消</button><button id="feSave" class="save">保存</button></div>
   <textarea id="feText" spellcheck="false"></textarea>
@@ -259,6 +357,7 @@ textarea.editor.lg{font-size:17px}
 let 题库=[], 当前分类='all', 当前题=null, 列表=[], 索引=-1;
 let 只看错题=false, 随机模式=false;
 let 答对=new Set(), 错题=new Set();
+let 考试=null, 考试模式=false, 考试计时=null;
 const $=id=>document.getElementById(id);
 const qArea=$('qArea'), result=$('result'), solution=$('solution'), solutionBody=$('solutionBody');
 const CATS=[
@@ -317,7 +416,7 @@ function filter(){
 }
 function renderGrid(){
  $('grid').innerHTML=列表.map((q,i)=>{
-  const c=答对.has(q.id)?'done':错题.has(q.id)?'wrong':'';
+  const c=考试模式?(考试&&考试.作答[q.id]?'done':''):(答对.has(q.id)?'done':错题.has(q.id)?'wrong':'');
   return `<button class="${c}${i===索引?' cur':''}" data-i="${i}">${i+1}</button>`;
  }).join('')||'<p style="color:var(--muted);padding:12px">没有符合条件的题目</p>';
  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{show(+b.dataset.i);$('drawer').classList.remove('show')});
@@ -325,8 +424,8 @@ function renderGrid(){
 function show(i){
  if(i<0||i>=列表.length)return;
  索引=i;当前题=列表[i];const q=当前题;
- $('pos').textContent=`第 ${i+1} / ${列表.length} 题`;
- $('badge').textContent=catName(catOf(q));
+ $('pos').textContent=考试模式?`考试第 ${i+1} / ${列表.length} 题`:`第 ${i+1} / ${列表.length} 题`;
+ $('badge').textContent=考试模式?'模拟考试':catName(catOf(q));
  result.className='result';result.textContent='';
  solution.classList.remove('show','open');solutionBody.innerHTML='';
  let h='';
@@ -349,10 +448,10 @@ function show(i){
    document.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));
    o.classList.add('sel');$('actionBtn').textContent='提交答案';
   });
-  $('actionBtn').textContent='提交答案';
-  $('actionBtn').onclick=()=>submitChoice(q);
+  $('actionBtn').textContent=考试模式?'下一题 →':'提交答案';
+  $('actionBtn').onclick=()=>考试模式?examChoiceNext(q):submitChoice(q);
  }else{
-  $('actionBtn').textContent='▶ 运行并验证';
+  $('actionBtn').textContent=考试模式?'▶ 运行并记录':'▶ 运行并验证';
   $('actionBtn').onclick=()=>runCode(q);
   if(q.type==='fill'||q.type==='comprehensive'){
    qArea.querySelectorAll('.fill-input').forEach(inp=>inp.addEventListener('focus',()=>setTimeout(()=>inp.scrollIntoView({block:'center',behavior:'smooth'}),120)));
@@ -400,6 +499,7 @@ function showSolution(q){
  solution.classList.add('show');solution.open=true;
 }
 function record(q,ok){
+ if(考试模式)return;
  if(ok){答对.add(q.id);错题.delete(q.id)}else{错题.add(q.id)}
  save();renderGrid();
 }
@@ -450,6 +550,16 @@ async function runCode(q){
  $('actionBtn').disabled=false;$('actionBtn').textContent='▶ 运行并验证';
  const norm=s=>String(s||'').replace(/\r\n/g,'\n').trim();
  let ok=r.ok;if(ok&&q.expectedOutput)ok=norm(r.out)===norm(q.expectedOutput);
+ if(考试模式){
+   考试.作答[q.id]={ok:ok,code:true,out:r.out};
+   更新考试进度();
+   result.className='result show';
+   result.textContent=r.ok?('已记录本题答案（考试中不显示对错）\n\n程序输出：\n'+r.out):('代码已提交记录（考试中不显示对错）\n\n运行信息：\n'+translateError(r.err));
+   $('actionBtn').textContent='下一题 →';
+   $('actionBtn').onclick=()=>examGo(索引+1);
+   setTimeout(()=>result.scrollIntoView({block:'nearest',behavior:'smooth'}),80);
+   return;
+ }
  record(q,ok);
  result.className='result show '+(ok?'ok':'err');
  if(ok)result.textContent='✅ 运行正确！\n\n输出：\n'+r.out;
@@ -460,6 +570,98 @@ async function runCode(q){
   solutionBody.innerHTML+=`<div class="cmp"><div><b>你的输出</b><pre>${esc(r.out||'(无)')}</pre></div><div><b>标准输出</b><pre>${esc(q.expectedOutput)}</pre></div></div>`;
  }
  setTimeout(()=>result.scrollIntoView({block:'nearest',behavior:'smooth'}),80);
+}
+
+/* ===== 模拟考试逻辑 ===== */
+function examShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function examBuild(n,scope){
+ let pool=题库.slice();
+ if(scope==='choice')pool=pool.filter(q=>!q.type);
+ else if(scope==='code')pool=pool.filter(q=>!!q.type);
+ else {
+   const ch=examShuffle(pool.filter(q=>!q.type)), cd=examShuffle(pool.filter(q=>!!q.type));
+   pool=ch.slice(0,Math.ceil(n*0.7)).concat(cd.slice(0,Math.floor(n*0.3)));
+ }
+ examShuffle(pool);
+ return pool.slice(0,n);
+}
+function 更新考试进度(){
+ if(!考试)return;
+ const done=Object.keys(考试.作答).length;
+ $('examProgress').textContent=`已答 ${done} / ${考试.题目.length}`;
+ renderGrid();
+}
+function examTimerTick(){
+ if(!考试||考试.已提交)return;
+ const left=Math.max(0,Math.floor((考试.截止-Date.now())/1000));
+ const m=String(Math.floor(left/60)).padStart(2,'0'), s=String(left%60).padStart(2,'0');
+ $('examTimer').textContent=m+':'+s;
+ if(left<=0)examSubmit(true);
+}
+function examStart(){
+ const n=Math.max(5,Math.min(200,parseInt($('cfgCount').value)||25));
+ const mins=Math.max(1,Math.min(180,parseInt($('cfgMin').value)||30));
+ const scope=$('cfgScope').value;
+ const qs=examBuild(n,scope);
+ if(!qs.length){alert('题库为空，无法开始考试');return}
+ 考试={题目:qs,作答:{},截止:Date.now()+mins*60000,开始:Date.now(),已提交:false,时长:mins};
+ 考试模式=true;
+ $('examSetup').classList.remove('show');
+ $('examBar').classList.remove('hidden');
+ $('cats').classList.add('hidden');
+ $('examBtn').classList.add('hidden');
+ $('listBtn').textContent='📋 答题卡';
+ 列表=qs; 索引=0; show(0);
+ 更新考试进度();
+ clearInterval(考试计时);
+ 考试计时=setInterval(examTimerTick,1000);
+ examTimerTick();
+}
+function examGo(i){
+ if(!考试||考试.已提交)return;
+ if(i<0||i>=考试.题目.length){examSubmit(false);return}
+ show(i);
+}
+function examChoiceNext(q){
+ const selEls=document.querySelectorAll('.opt');
+ let sel=-1;selEls.forEach((o,i)=>{if(o.classList.contains('sel'))sel=i});
+ if(sel<0){result.className='result show err';result.textContent='请先选择一个答案';return}
+ 考试.作答[q.id]={ok:sel===q.answer,sel:sel};
+ 更新考试进度();
+ examGo(索引+1);
+}
+function examSubmit(auto){
+ if(!考试||考试.已提交)return;
+ if(!auto){
+   const done=Object.keys(考试.作答).length;
+   if(done<考试.题目.length&&!confirm(`还有 ${考试.题目.length-done} 题未作答，确定交卷吗？`))return;
+ }
+ 考试.已提交=true;clearInterval(考试计时);
+ const right=Object.values(考试.作答).filter(x=>x.ok).length;
+ const total=考试.题目.length;
+ const score=Math.round(right/total*100);
+ const used=Math.max(1,Math.round((Date.now()-考试.开始)/60000));
+ $('scoreNum').innerHTML=score+'<small> 分</small>';
+ $('scoreDesc').textContent=score>=90?'🎉 优秀！继续保持':score>=60?'✅ 合格，再接再厉':'💪 继续努力，多刷错题';
+ $('rsRight').textContent=right;$('rsWrong').textContent=total-right;$('rsTime').textContent=used;
+ 考试.题目.forEach(q=>{
+   const a=考试.作答[q.id];
+   if(a&&a.ok){答对.add(q.id);错题.delete(q.id)}else{错题.add(q.id)}
+ });
+ save();
+ let html='';
+ 考试.题目.forEach((q,i)=>{
+   const a=考试.作答[q.id];const ok=a&&a.ok;
+   const content=q.material?`${esc(q.material)}\n\n${esc(q.stem||'')}`:esc(q.stem||q.raw||'');
+   let body=`<pre>${content}</pre>`;
+   if(q.options){body+=`<div>${(q.options||[]).map((o,j)=>`<div>${'ABCD'[j]}. ${esc(o)}${j===q.answer?' ✅正确答案':''}${a&&a.sel===j&&j!==q.answer?' ❌你的选择':''}</div>`).join('')}</div>`}
+   else if(q.correctCode){body+=`<div><b>正确代码：</b></div><pre>${esc(q.correctCode)}</pre>`}
+   if(q.expectedOutput)body+=`<div><b>标准输出：</b></div><pre>${esc(q.expectedOutput)}</pre>`;
+   body+=`<div style="margin-top:6px">${(q.explanation||'').split('\n').map(x=>esc(x)).join('<br>')}</div>`;
+   html+=`<details class="rv-item"><summary><span class="mk ${ok?'y':'n'}">${ok?'✅':'❌'}</span><span>第 ${i+1} 题 · ${catName(catOf(q))}</span></summary><div class="rv-body">${body}</div></details>`;
+ });
+ $('reviewList').innerHTML=html;
+ $('examResult').classList.add('show');
 }
 
 /* 事件 */
@@ -473,6 +675,28 @@ $('filterWrong').onclick=()=>{只看错题=true;$('filterWrong').classList.add('
 $('showAll').onclick=()=>{只看错题=false;$('filterWrong').classList.remove('on');filter();if(列表.length)show(0)};
 $('randomBtn').onclick=()=>{随机模式=!随机模式;$('randomBtn').classList.toggle('on',随机模式);filter();if(列表.length)show(0)};
 $('wrongBtn').onclick=()=>{只看错题=!只看错题;$('wrongBtn').classList.toggle('on',只看错题);filter();if(列表.length)show(0)};
+$('examBtn').onclick=()=>{$('examSetup').classList.add('show')};
+$('examSetupCancel').onclick=()=>$('examSetup').classList.remove('show');
+$('examSetup').onclick=e=>{if(e.target===$('examSetup'))$('examSetup').classList.remove('show')};
+$('presetRow').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ $('presetRow').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ const p={quick:[10,10],std:[25,30],full:[50,60]}[b.dataset.p];
+ $('cfgCount').value=p[0];$('cfgMin').value=p[1];
+});
+$('scopeRow').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ $('scopeRow').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ $('cfgScope').value=b.dataset.s;
+});
+$('cfgScope').onchange=e=>{$('scopeRow').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.s===e.target.value))};
+$('examStart').onclick=examStart;
+$('examSubmit').onclick=()=>examSubmit(false);
+$('examQuit').onclick=()=>{if(confirm('退出将放弃本次考试成绩，确定吗？')){
+ clearInterval(考试计时);考试=null;考试模式=false;
+ $('examBar').classList.add('hidden');$('cats').classList.remove('hidden');$('examBtn').classList.remove('hidden');
+ $('listBtn').textContent='📋 列表';当前分类='all';renderCats();filter();if(列表.length)show(0);
+}};
+$('examGridBtn').onclick=()=>$('drawer').classList.add('show');
+$('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('themeBtn').onclick=()=>{
  const dark=document.documentElement.dataset.theme==='dark';
  document.documentElement.dataset.theme=dark?'light':'dark';

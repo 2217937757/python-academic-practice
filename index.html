@@ -290,8 +290,6 @@ textarea.editor.lg{font-size:17px}
 </head>
 <body>
 
-<div class="offline-tip" id="offlineTip">⚠️ 当前离线，数据保存在本机，题库可正常使用</div>
-
 <header class="topbar">
   <div class="brand">
     <h1>📘 学测通关 · 江苏信息技术</h1>
@@ -954,8 +952,6 @@ $('themeBtn').onclick=()=>{
 };
 /* ===== PWA ===== */
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
-function updateOnline(){ $('offlineTip').classList.toggle('show',!navigator.onLine) }
-window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);updateOnline();
 
 /* ===== 数据持久化管理 ===== */
 function 刷新数据面板(){

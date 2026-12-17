@@ -158,6 +158,7 @@ textarea.editor.lg{font-size:17px}
 /* 题号抽屉 */
 .drawer{position:fixed;inset:0;z-index:50;background:rgba(8,15,28,.5);display:none;align-items:flex-end}
 .drawer.show{display:flex}
+.drawer{transition:bottom .12s ease-out}
 .drawer-body{background:var(--card);width:100%;max-height:82vh;border-radius:20px 20px 0 0;padding:18px calc(18px + env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) calc(18px + env(safe-area-inset-left,0px));overflow-y:auto;display:flex;flex-direction:column;transition:max-height .15s}
 .drawer-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .drawer-head h3{font-size:1rem;flex:1}
@@ -562,7 +563,7 @@ function filter(){
  renderGrid();
 }
 function renderGrid(){
- $('grid').innerHTML=列表.map((q,i)=>{
+ $('grid').innerHTML=(列表.length===1?'<div style="grid-column:1/-1;font-size:.78rem;color:var(--muted);padding:4px 0">找到 1 道题，点下方题号即可练习</div>':'')+列表.map((q,i)=>{
   const c=考试模式?(考试&&考试.作答[q.id]?'done':''):(答对.has(q.id)?'done':错题.has(q.id)?'wrong':'');
   return `<button class="${c}${i===索引?' cur':''}" data-i="${i}">${i+1}</button>`;
  }).join('')||'<p style="color:var(--muted);padding:12px">没有符合条件的题目</p>';
@@ -875,15 +876,33 @@ function 确认搜索(){
 $('searchBox').addEventListener('input',()=>{filter()});
 $('searchBox').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();确认搜索()}});
 $('searchGo').onclick=确认搜索;
-// 软键盘弹起时动态压缩抽屉高度，避免结果被遮挡
+// 软键盘弹起时：把抽屉顶到可视区域上方，并压缩高度，确保结果（哪怕只有1条）不被遮挡
 function 适配键盘(){
- const b=document.querySelector('.drawer-body');
- if(!b||!$('drawer').classList.contains('show'))return;
+ const d=$('drawer'), b=d?d.querySelector('.drawer-body'):null;
+ if(!d||!b)return;
  const vv=window.visualViewport;
- if(vv&&vv.height<window.innerHeight-120){b.style.maxHeight=Math.max(200,vv.height-12)+'px'}
- else{b.style.maxHeight=''}
+ if(!vv){d.style.bottom='0px';b.style.maxHeight='';return}
+ // 键盘高度 = 布局视口高度 - 可视视口高度 - 可视视口偏移
+ const kb=Math.max(0,window.innerHeight-vv.height-vv.offsetTop);
+ if(kb>80 && d.classList.contains('show')){
+   d.style.bottom=Math.round(kb)+'px';
+   b.style.maxHeight=Math.max(160,vv.height-24)+'px';
+ }else{
+   d.style.bottom='0px';
+   b.style.maxHeight='';
+ }
+ // 让搜索框始终在可视区顶部
+ if(kb>80){b.scrollTop=0}
 }
-if(window.visualViewport){visualViewport.addEventListener('resize',适配键盘);visualViewport.addEventListener('scroll',适配键盘)}
+if(window.visualViewport){
+ visualViewport.addEventListener('resize',适配键盘);
+ visualViewport.addEventListener('scroll',适配键盘);
+}
+// 输入框聚焦/失焦时也主动适配一次（部分安卓键盘不触发 resize）
+$('searchBox').addEventListener('focus',()=>setTimeout(适配键盘,150));
+$('searchBox').addEventListener('blur',()=>setTimeout(()=>{$('drawer').style.bottom='0px';const b=$('drawer').querySelector('.drawer-body');if(b)b.style.maxHeight=''},150));
+// 打开抽屉时若在搜索状态，确保适配已生效
+$('listBtn').addEventListener('click',()=>setTimeout(适配键盘,120));
 $('filterWrong').onclick=()=>{只看错题=true;$('filterWrong').classList.add('on');filter();if(列表.length)show(0)};
 $('showAll').onclick=()=>{只看错题=false;$('filterWrong').classList.remove('on');filter();if(列表.length)show(0)};
 $('randomBtn').onclick=()=>{随机模式=!随机模式;$('randomBtn').classList.toggle('on',随机模式);filter();if(列表.length)show(0)};

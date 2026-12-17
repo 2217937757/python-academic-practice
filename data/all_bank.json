@@ -29652,6 +29652,231 @@
    "explanation": "【答案】//\n【思路】鸡兔同笼求鸡兔数后求总头数。\n【考点】鸡兔同笼\n【易错】23+12=35"
   },
   {
+   "id": "pc2_014",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s = s ____ n\n    n -= 1\nprint(s)",
+   "answers": [
+    [
+     "+"
+    ]
+   ],
+   "mockInputs": "4",
+   "expectedOutput": "n=4\n10",
+   "explanation": "【答案】+\n【思路】while循环从n递减到1累加求和。\n【考点】while循环\n【易错】条件为n>0，累加的是当前n"
+  },
+  {
+   "id": "pc2_108",
+   "type": "comprehensive",
+   "raw": "n = int(input(\"n=\"))\ns = n * (n ____ 1) // 2\nprint(s)",
+   "fillAnswers": [
+    [
+     "+"
+    ]
+   ],
+   "correctCode": "n = int(input(\"n=\"))\ns = n * (n + 1) // 2\nprint(s)",
+   "mockInputs": "10",
+   "expectedOutput": "n=10\n55",
+   "explanation": "【答案】+\n【思路】等差数列求和公式：1到n的和为n*(n+1)//2。\n【考点】数学公式求和\n【易错】整除取商"
+  },
+  {
+   "id": "pc2_110",
+   "type": "comprehensive",
+   "raw": "s = input(\"s=\")\nt = \"\"\nfor ch in s:\n    t = t ____ ch\nprint(t)",
+   "fillAnswers": [
+    [
+     "+"
+    ]
+   ],
+   "correctCode": "s = input(\"s=\")\nt = \"\"\nfor ch in s:\n    t = t + ch\nprint(t)",
+   "mockInputs": "hello",
+   "expectedOutput": "s=hello\nhello",
+   "explanation": "【答案】+\n【思路】把每个字符依次接到结果末尾，实现字符串复制。\n【考点】字符串拼接\n【易错】t加ch不是ch加t"
+  },
+  {
+   "id": "pc2_111",
+   "type": "comprehensive",
+   "raw": "s = input(\"s=\")\nprint(s ____ s[::-1])",
+   "fillAnswers": [
+    [
+     "=="
+    ]
+   ],
+   "correctCode": "s = input(\"s=\")\nprint(s == s[::-1])",
+   "mockInputs": "aba",
+   "expectedOutput": "s=aba\nTrue",
+   "explanation": "【答案】==\n【思路】比较原串与反转串是否相同判断回文。\n【考点】回文判断\n【易错】aba是回文，输出True"
+  },
+  {
+   "id": "pc2_113",
+   "type": "comprehensive",
+   "raw": "s = input(\"s=\")\nn = 0\nfor ch in s:\n    n = n * 10 + ____(ch)\nprint(n)",
+   "fillAnswers": [
+    [
+     "ord"
+    ]
+   ],
+   "correctCode": "s = input(\"s=\")\nn = 0\nfor ch in s:\n    n = n * 10 + ord(ch)\nprint(n)",
+   "mockInputs": "5",
+   "expectedOutput": "s=5\n53",
+   "explanation": "【答案】ord\n【思路】ord求字符的Unicode码，字符5的码为53。\n【考点】ord函数\n【易错】int(ch)也能得5，但此处用ord"
+  },
+  {
+   "id": "pc2_115",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 2 == 0 ____ i % 3 == 0:\n        c += 1\nprint(c)",
+   "answers": [
+    [
+     "or"
+    ]
+   ],
+   "mockInputs": "6",
+   "expectedOutput": "n=6\n4",
+   "explanation": "【答案】or\n【思路】统计1到n中能被2或3整除的整数个数。\n【考点】逻辑运算\n【易错】2,3,4,6共4个"
+  },
+  {
+   "id": "pc2_119",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s = s + ____\nprint(s)",
+   "answers": [
+    [
+     "1/i"
+    ]
+   ],
+   "mockInputs": "1",
+   "expectedOutput": "n=1\n1.0",
+   "explanation": "【答案】1/i\n【思路】累加调和级数前n项，i为整数时1/i得浮点数。\n【考点】循环累加\n【易错】n=1时和为1.0"
+  },
+  {
+   "id": "pc2_120",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\nt = 1\nfor i in range(1, n+1):\n    t ____ 2\nprint(t)",
+   "answers": [
+    [
+     "*="
+    ]
+   ],
+   "mockInputs": "5",
+   "expectedOutput": "n=5\n32",
+   "explanation": "【答案】*=\n【思路】循环n次将t乘以2，得到2的n次方。\n【考点】累乘\n【易错】初值为1"
+  },
+  {
+   "id": "pc2_123",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s = s ____ n % 10\n    n //= 10\nprint(s)",
+   "answers": [
+    [
+     "+"
+    ]
+   ],
+   "mockInputs": "456",
+   "expectedOutput": "n=456\n15",
+   "explanation": "【答案】+\n【思路】逐位取出数字累加求和。\n【考点】数位拆分\n【易错】4+5+6=15"
+  },
+  {
+   "id": "pc2_127",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\nif n <= 100:\n    fee = n * 2\n____ n <= 200:\n    fee = 200 + (n - 100) * 3\nelse:\n    fee = 500 + (n - 200) * 5\nprint(fee)",
+   "answers": [
+    [
+     "elif"
+    ]
+   ],
+   "mockInputs": "150",
+   "expectedOutput": "n=150\n350",
+   "explanation": "【答案】elif\n【思路】三段分段计费，中间分支用elif连接。\n【考点】多分支结构\n【易错】200+50*3=350"
+  },
+  {
+   "id": "pc2_128",
+   "type": "fill",
+   "raw": "a = [3, 1, 4, 1, 5]\ns = 0\nfor i in ____(len(a)):\n    s += a[i]\nprint(s)",
+   "answers": [
+    [
+     "range"
+    ]
+   ],
+   "mockInputs": "",
+   "expectedOutput": "14",
+   "explanation": "【答案】range\n【思路】用下标遍历列表并累加所有元素。\n【考点】列表下标遍历\n【易错】3+1+4+1+5=14"
+  },
+  {
+   "id": "pc2_129",
+   "type": "fill",
+   "raw": "s = input(\"s=\")\nc = 0\nfor ch in s:\n    if ch >= \"a\" ____ ch <= \"z\":\n        c += 1\nprint(c)",
+   "answers": [
+    [
+     "and"
+    ]
+   ],
+   "mockInputs": "a1b2c",
+   "expectedOutput": "s=a1b2c\n3",
+   "explanation": "【答案】and\n【思路】统计字符串中小写字母的个数。\n【考点】字符比较\n【易错】a、b、c共3个"
+  },
+  {
+   "id": "pc2_130",
+   "type": "fill",
+   "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nprint((a + b + c) ____ 3)",
+   "answers": [
+    [
+     "/"
+    ]
+   ],
+   "mockInputs": "3,6,9",
+   "expectedOutput": "a=3\nb=6\nc=9\n6.0",
+   "explanation": "【答案】/\n【思路】求三个数的平均值。\n【考点】平均值\n【易错】18/3=6.0"
+  },
+  {
+   "id": "pc2_138",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ns = 1\nfor i in range(1, n):\n    s ____ i\nprint(s)",
+   "answers": [
+    [
+     "*="
+    ]
+   ],
+   "mockInputs": "5",
+   "expectedOutput": "n=5\n24",
+   "explanation": "【答案】*=\n【思路】从1乘到n-1求(n-1)的阶乘。\n【考点】累乘\n【易错】range上界不含n"
+  },
+  {
+   "id": "pc2_141",
+   "type": "fill",
+   "raw": "s = input(\"s=\")\nprint(____(s))",
+   "answers": [
+    [
+     "int"
+    ]
+   ],
+   "mockInputs": "2048",
+   "expectedOutput": "s=2048\n2048",
+   "explanation": "【答案】int\n【思路】int(s)把数字字符串转成整数后输出。\n【考点】int()类型转换\n【易错】若输入含非数字字符，int()会报错"
+  },
+  {
+   "id": "pc2_142",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ng = ____\nfor i in range(1, n+1):\n    g = g * i % 1000000007\nprint(g)",
+   "answers": [
+    [
+     "1"
+    ]
+   ],
+   "mockInputs": "5",
+   "expectedOutput": "n=5\n120",
+   "explanation": "【答案】1\n【思路】累乘初值为1，每步取模防止溢出。\n【考点】阶乘取模\n【易错】初值不能为0"
+  },
+  {
+   "id": "pc2_144",
+   "type": "fill",
+   "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s ____ i * i\nprint(s)",
+   "answers": [
+    [
+     "+="
+    ]
+   ],
+   "mockInputs": "3",
+   "expectedOutput": "n=3\n14",
+   "explanation": "【答案】+=\n【思路】s+=i*i累加1到n的平方，1²+2²+3²=14。\n【考点】for循环与平方累加\n【易错】s初值为0，i*i是i的平方"
+  },
+  {
    "id": "pc2_150",
    "type": "comprehensive",
    "raw": "n = int(input(\"n=\"))\nb = ____(n)[2:]\nprint(len(b))",
@@ -29782,5 +30007,5 @@
   "常见文件格式：文档 .docx、表格 .xlsx、压缩包 .zip/.rar、文本 .txt、Python 程序 .py、数据库 .accdb、音频编辑软件 Audacity。",
   "计算机病毒是具破坏性的程序代码；防火墙部署于网络边界，用于访问控制与安全隔离。"
  ],
- "version": "v2"
+ "version": "v3"
 }

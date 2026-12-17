@@ -1,0 +1,1580 @@
+[
+ {
+  "id": "pc2_001",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nf = 1\nfor i in range(1, n+1):\n    f ____ i\nprint(f)",
+  "answers": [
+   [
+    "*="
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n120",
+  "explanation": "【答案】*=\n【思路】循环求1到n的乘积即阶乘。\n【考点】for循环、累乘\n【易错】f初值必须为1"
+ },
+ {
+  "id": "pc2_002",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(2, n+1, ____):\n    s += i\nprint(s)",
+  "answers": [
+   [
+    "2"
+   ]
+  ],
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n30",
+  "explanation": "【答案】2\n【思路】步长为2取出2,4直到n求和。\n【考点】range步长\n【易错】起始为2不是1"
+ },
+ {
+  "id": "pc2_003",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 ____ 0:\n        c += 1\nprint(c)",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n3",
+  "explanation": "【答案】==\n【思路】统计1到n中能被3整除的个数。\n【考点】取模与计数\n【易错】判断相等用==不是="
+ },
+ {
+  "id": "pc2_004",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n % 2 ____ 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "7",
+  "expectedOutput": "n=7\n奇数",
+  "explanation": "【答案】==\n【思路】能被2整除为偶数否则奇数。\n【考点】分支结构\n【易错】7除以2余1走else"
+ },
+ {
+  "id": "pc2_005",
+  "type": "fill",
+  "raw": "y = int(input(\"y=\"))\nif (y % 4 == 0 and y % 100 != 0) ____ (y % 400 == 0):\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "answers": [
+   [
+    "or"
+   ]
+  ],
+  "mockInputs": "2024",
+  "expectedOutput": "y=2024\n闰年",
+  "explanation": "【答案】or\n【思路】闰年条件为能被4整除且不能被100整除，或能被400整除。\n【考点】逻辑运算\n【易错】and与or不可混用"
+ },
+ {
+  "id": "pc2_006",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\ni = 1\nwhile i ____ n:\n    s += i\n    i += 1\nprint(s)",
+  "answers": [
+   [
+    "<="
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n15",
+  "explanation": "【答案】<=\n【思路】while循环累加1到n。\n【考点】while循环\n【易错】边界要包含n"
+ },
+ {
+  "id": "pc2_007",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a ____ b)",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "3,4",
+  "expectedOutput": "a=3\nb=4\n7",
+  "explanation": "【答案】+\n【思路】输出两数之和。\n【考点】输入与加法\n【易错】input结果是字符串需int"
+ },
+ {
+  "id": "pc2_008",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a ____ b)",
+  "answers": [
+   [
+    "-"
+   ]
+  ],
+  "mockInputs": "10,3",
+  "expectedOutput": "a=10\nb=3\n7",
+  "explanation": "【答案】-\n【思路】输出两数之差。\n【考点】减法运算\n【易错】顺序为a减b"
+ },
+ {
+  "id": "pc2_009",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a ____ b)",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "6,7",
+  "expectedOutput": "a=6\nb=7\n42",
+  "explanation": "【答案】*\n【思路】输出两数之积。\n【考点】乘法运算\n【易错】乘号用星号"
+ },
+ {
+  "id": "pc2_010",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a ____ b)",
+  "answers": [
+   [
+    "//"
+   ]
+  ],
+  "mockInputs": "10,3",
+  "expectedOutput": "a=10\nb=3\n3",
+  "explanation": "【答案】//\n【思路】整除取商。\n【考点】整除运算\n【易错】不是四舍五入"
+ },
+ {
+  "id": "pc2_011",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nif a ____ b:\n    print(a)\nelse:\n    print(b)",
+  "answers": [
+   [
+    ">"
+   ]
+  ],
+  "mockInputs": "3,8",
+  "expectedOutput": "a=3\nb=8\n8",
+  "explanation": "【答案】>\n【思路】a大于b时输出a否则输出b，即求较大数。\n【考点】比较运算\n【易错】注意分支对应的输出"
+ },
+ {
+  "id": "pc2_012",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n < 0:\n    n = ____n\nprint(n)",
+  "answers": [
+   [
+    "-"
+   ]
+  ],
+  "mockInputs": "-5",
+  "expectedOutput": "n=-5\n5",
+  "explanation": "【答案】-\n【思路】负数取相反数得到绝对值。\n【考点】条件与取负\n【易错】只处理负数情况"
+ },
+ {
+  "id": "pc2_013",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s += i ____ i\nprint(s)",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "3",
+  "expectedOutput": "n=3\n14",
+  "explanation": "【答案】*\n【思路】累加1到n每个数的平方。\n【考点】平方求和\n【易错】i乘i不是2乘i"
+ },
+ {
+  "id": "pc2_015",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\ng = 1\nfor i in range(1, min(a,b) ____ 1):\n    if a % i == 0 and b % i == 0:\n        g = i\nprint(g)",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "12,18",
+  "expectedOutput": "a=12\nb=18\n6",
+  "explanation": "【答案】+\n【思路】range(1, min(a,b)+1)遍历1到较小数（含），找出能同时整除a和b的最大数即最大公约数。\n【考点】枚举法求最大公约数\n【易错】range不含结束值，所以要+1才能包含min(a,b)"
+ },
+ {
+  "id": "pc2_016",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nwhile n > 0:\n    c += 1\n    n ____ 10\nprint(c)",
+  "answers": [
+   [
+    "//="
+   ]
+  ],
+  "mockInputs": "12345",
+  "expectedOutput": "n=12345\n5",
+  "explanation": "【答案】//=\n【思路】不断整除10统计数字位数。\n【考点】数位拆分\n【易错】整除不是取余"
+ },
+ {
+  "id": "pc2_017",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s += n ____ 10\n    n //= 10\nprint(s)",
+  "answers": [
+   [
+    "%"
+   ]
+  ],
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n6",
+  "explanation": "【答案】%\n【思路】取个位数字依次求和。\n【考点】取模拆位\n【易错】注意取余与整除的顺序"
+ },
+ {
+  "id": "pc2_018",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = ____, a + b\nprint(a)",
+  "answers": [
+   [
+    "b"
+   ]
+  ],
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n8",
+  "explanation": "【答案】b\n【思路】斐波那契数列迭代求值。\n【考点】多重赋值\n【易错】右边同时用旧值计算"
+ },
+ {
+  "id": "pc2_019",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nf = ____\nfor i in range(2, n):\n    if n % i == 0:\n        f = False\n        break\nif f:\n    print(\"素数\")\nelse:\n    print(\"不是素数\")",
+  "answers": [
+   [
+    "True"
+   ]
+  ],
+  "mockInputs": "7",
+  "expectedOutput": "n=7\n素数",
+  "explanation": "【答案】True\n【思路】先假设是素数，发现因子则改为False。\n【考点】素数判定\n【易错】循环从2开始"
+ },
+ {
+  "id": "pc2_020",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n):\n    if n % i == 0:\n        s += i\nif s ____ n:\n    print(\"完数\")\nelse:\n    print(\"不是完数\")",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n完数",
+  "explanation": "【答案】==\n【思路】真因子之和等于自身即完数。\n【考点】因子求和\n【易错】不含n本身"
+ },
+ {
+  "id": "pc2_021",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nprint(____(s))",
+  "answers": [
+   [
+    "len"
+   ]
+  ],
+  "mockInputs": "hello",
+  "expectedOutput": "s=hello\n5",
+  "explanation": "【答案】len\n【思路】求字符串长度。\n【考点】len函数\n【易错】空格也算字符"
+ },
+ {
+  "id": "pc2_022",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nprint(s[____])",
+  "answers": [
+   [
+    "::-1"
+   ]
+  ],
+  "mockInputs": "abc",
+  "expectedOutput": "s=abc\ncba",
+  "explanation": "【答案】::-1\n【思路】步长为负1反转字符串。\n【考点】切片\n【易错】冒号写法不可少"
+ },
+ {
+  "id": "pc2_023",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nch = input(\"ch=\")\nprint(s.____(ch))",
+  "answers": [
+   [
+    "count"
+   ]
+  ],
+  "mockInputs": "banana,a",
+  "expectedOutput": "s=banana\nch=a\n3",
+  "explanation": "【答案】count\n【思路】统计字符出现次数。\n【考点】字符串方法\n【易错】区分大小写"
+ },
+ {
+  "id": "pc2_024",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nprint(s.____())",
+  "answers": [
+   [
+    "upper"
+   ]
+  ],
+  "mockInputs": "abc",
+  "expectedOutput": "s=abc\nABC",
+  "explanation": "【答案】upper\n【思路】把小写字母转成大写。\n【考点】字符串方法\n【易错】upper不改动原串"
+ },
+ {
+  "id": "pc2_025",
+  "type": "fill",
+  "raw": "a = [3, 1, 9, 5]\nprint(____(a))",
+  "answers": [
+   [
+    "max"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "9",
+  "explanation": "【答案】max\n【思路】求列表中的最大值。\n【考点】max函数\n【易错】返回元素是数字"
+ },
+ {
+  "id": "pc2_026",
+  "type": "fill",
+  "raw": "a = [3, 1, 9, 5]\nprint(____(a))",
+  "answers": [
+   [
+    "min"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "1",
+  "explanation": "【答案】min\n【思路】求列表中的最小值。\n【考点】min函数\n【易错】与max区分"
+ },
+ {
+  "id": "pc2_027",
+  "type": "fill",
+  "raw": "a = [1, 2, 3, 4]\nprint(____(a))",
+  "answers": [
+   [
+    "sum"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "10",
+  "explanation": "【答案】sum\n【思路】求列表所有元素之和。\n【考点】sum函数\n【易错】元素都是整数"
+ },
+ {
+  "id": "pc2_028",
+  "type": "fill",
+  "raw": "a = [1, 2, 3, 4]\nprint(sum(a) / ____(a))",
+  "answers": [
+   [
+    "len"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "2.5",
+  "explanation": "【答案】len\n【思路】总和除以个数得到平均值。\n【考点】平均值\n【易错】除法返回浮点数"
+ },
+ {
+  "id": "pc2_029",
+  "type": "fill",
+  "raw": "a = [1, 2, 3, 4, 5, 6]\ns = 0\nfor x in a:\n    if x % 2 ____ 0:\n        s += x\nprint(s)",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "12",
+  "explanation": "【答案】==\n【思路】x%2==0表示偶数，把列表中的偶数2+4+6累加得12。\n【考点】取余判断偶数与列表遍历\n【易错】=是赋值，判断相等必须用=="
+ },
+ {
+  "id": "pc2_030",
+  "type": "fill",
+  "raw": "def f(x):\n    return x ____ x\nprint(f(5))",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "25",
+  "explanation": "【答案】*\n【思路】自定义函数返回x的平方。\n【考点】自定义函数\n【易错】函数体要缩进"
+ },
+ {
+  "id": "pc2_031",
+  "type": "fill",
+  "raw": "def add(a, b):\n    return a ____ b\nprint(add(3, 4))",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "7",
+  "explanation": "【答案】+\n【思路】函数返回两个参数的和。\n【考点】函数参数\n【易错】别忘了return"
+ },
+ {
+  "id": "pc2_032",
+  "type": "fill",
+  "raw": "h = int(input(\"h=\"))\nl = int(input(\"l=\"))\nc = (4 * h - l) ____ 2\nr = h - c\nprint(c, r)",
+  "answers": [
+   [
+    "//"
+   ]
+  ],
+  "mockInputs": "35,94",
+  "expectedOutput": "h=35\nl=94\n23 12",
+  "explanation": "【答案】//\n【思路】鸡兔同笼，假设全是兔求鸡数再求兔数。\n【考点】数学推导\n【易错】整除取商"
+ },
+ {
+  "id": "pc2_033",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nn = 0\nfor ch in s:\n    n = n * ____ + int(ch)\nprint(n)",
+  "answers": [
+   [
+    "2"
+   ]
+  ],
+  "mockInputs": "101",
+  "expectedOutput": "s=101\n5",
+  "explanation": "【答案】2\n【思路】二进制转十进制按权展开。\n【考点】进制转换\n【易错】权为2不是10"
+ },
+ {
+  "id": "pc2_034",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nprint(____(n)[2:])",
+  "answers": [
+   [
+    "bin"
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n101",
+  "explanation": "【答案】bin\n【思路】bin转二进制并去掉0b前缀。\n【考点】进制转换\n【易错】切片从下标2开始"
+ },
+ {
+  "id": "pc2_035",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\na = n // 100\nb = n // 10 % 10\nc = n % 10\nif a**3 + b**3 + c**3 ____ n:\n    print(\"水仙花\")\nelse:\n    print(\"不是水仙花\")",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "153",
+  "expectedOutput": "n=153\n水仙花",
+  "explanation": "【答案】==\n【思路】三位数各位数字立方和等于自身即水仙花数。\n【考点】数位拆分\n【易错】立方不是平方"
+ },
+ {
+  "id": "pc2_036",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n ____ 10:\n    fee = n * 2\nelse:\n    fee = 20 + (n - 10) * 3\nprint(fee)",
+  "answers": [
+   [
+    "<="
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n10",
+  "explanation": "【答案】<=\n【思路】n不超过10时按每单位2元计费，n=5时fee=5*2=10。\n【考点】分支结构与分段计费\n【易错】“不超过10”包含10，要用<=而不是<"
+ },
+ {
+  "id": "pc2_037",
+  "type": "fill",
+  "raw": "d = int(input(\"d=\"))\nif d <= 3:\n    fee = 10\nelse:\n    fee = 10 + (d - 3) * ____\nprint(fee)",
+  "answers": [
+   [
+    "2"
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "d=5\n14",
+  "explanation": "【答案】2\n【思路】出租车3公里内10元，超出部分每公里2元。\n【考点】分段计费\n【易错】只算超出部分"
+ },
+ {
+  "id": "pc2_038",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n ____ 0:\n    s += n\n    n -= 1\nprint(s)",
+  "answers": [
+   [
+    ">"
+   ]
+  ],
+  "mockInputs": "3",
+  "expectedOutput": "n=3\n6",
+  "explanation": "【答案】>\n【思路】while从n递减累加到1。\n【考点】while循环\n【易错】条件为大于0"
+ },
+ {
+  "id": "pc2_039",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nc = 0\nfor ch in s:\n    c ____ 1\nprint(c)",
+  "answers": [
+   [
+    "+="
+   ]
+  ],
+  "mockInputs": "abcd",
+  "expectedOutput": "s=abcd\n4",
+  "explanation": "【答案】+=\n【思路】遍历字符串逐个字符计数。\n【考点】for遍历\n【易错】初值为0"
+ },
+ {
+  "id": "pc2_040",
+  "type": "fill",
+  "raw": "i = int(input(\"i=\"))\nj = int(input(\"j=\"))\nprint(i ____ j)",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "7,8",
+  "expectedOutput": "i=7\nj=8\n56",
+  "explanation": "【答案】*\n【思路】输出乘法表中某格两个因数的乘积。\n【考点】乘法运算\n【易错】两数相乘"
+ },
+ {
+  "id": "pc2_041",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nprint(a + b ____ c)",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "1,2,3",
+  "expectedOutput": "a=1\nb=2\nc=3\n6",
+  "explanation": "【答案】+\n【思路】求三个数的和。\n【考点】多个输入\n【易错】输入用逗号分隔"
+ },
+ {
+  "id": "pc2_042",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint((a + b) ____ 2)",
+  "answers": [
+   [
+    "/"
+   ]
+  ],
+  "mockInputs": "4,6",
+  "expectedOutput": "a=4\nb=6\n5.0",
+  "explanation": "【答案】/\n【思路】求两个数的平均值。\n【考点】除法运算\n【易错】斜杠返回浮点数"
+ },
+ {
+  "id": "pc2_043",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nm = ____(a, b, c)\nprint(m)",
+  "answers": [
+   [
+    "max"
+   ]
+  ],
+  "mockInputs": "3,9,5",
+  "expectedOutput": "a=3\nb=9\nc=5\n9",
+  "explanation": "【答案】max\n【思路】求三个数中的最大值。\n【考点】max函数\n【易错】可传多个参数"
+ },
+ {
+  "id": "pc2_044",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n % ____ == 0:\n    print(\"是\")\nelse:\n    print(\"否\")",
+  "answers": [
+   [
+    "5"
+   ]
+  ],
+  "mockInputs": "20",
+  "expectedOutput": "n=20\n是",
+  "explanation": "【答案】5\n【思路】判断能否被5整除。\n【考点】取模运算\n【易错】余数为0表示整除"
+ },
+ {
+  "id": "pc2_045",
+  "type": "fill",
+  "raw": "y = int(input(\"y=\"))\nif y % 400 == 0:\n    print(\"闰年\")\nelif y % 4 == 0 and y % 100 ____ 0:\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "answers": [
+   [
+    "!="
+   ]
+  ],
+  "mockInputs": "2024",
+  "expectedOutput": "y=2024\n闰年",
+  "explanation": "【答案】!=\n【思路】能被4整除但不能被100整除也是闰年。\n【考点】逻辑判断\n【易错】不是等于0"
+ },
+ {
+  "id": "pc2_046",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1, ____):\n    s += i\nprint(s)",
+  "answers": [
+   [
+    "2"
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n9",
+  "explanation": "【答案】2\n【思路】步长为2累加奇数1到n。\n【考点】range步长\n【易错】起始值为1"
+ },
+ {
+  "id": "pc2_047",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nf = 1\nfor i in range(1, ____+1):\n    f *= i\nprint(f)",
+  "answers": [
+   [
+    "n"
+   ]
+  ],
+  "mockInputs": "4",
+  "expectedOutput": "n=4\n24",
+  "explanation": "【答案】n\n【思路】循环到n求阶乘。\n【考点】range上界\n【易错】加1才能包含n"
+ },
+ {
+  "id": "pc2_048",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\na, b = ____, 1\nfor i in range(n):\n    a, b = b, a + b\nprint(a)",
+  "answers": [
+   [
+    "0"
+   ]
+  ],
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n5",
+  "explanation": "【答案】0\n【思路】斐波那契数列从0和1开始迭代。\n【考点】初始值\n【易错】注意第n项的定义"
+ },
+ {
+  "id": "pc2_049",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nr = 0\nwhile n > 0:\n    r = r * 10 ____ n % 10\n    n //= 10\nprint(r)",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n321",
+  "explanation": "【答案】+\n【思路】逐位取出拼成逆序数。\n【考点】数位逆序\n【易错】先乘10再加个位"
+ },
+ {
+  "id": "pc2_050",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nfor i in range(a, a*b+1):\n    if i % a == 0 ____ i % b == 0:\n        print(i)\n        break",
+  "answers": [
+   [
+    "and"
+   ]
+  ],
+  "mockInputs": "4,6",
+  "expectedOutput": "a=4\nb=6\n12",
+  "explanation": "【答案】and\n【思路】找同时被a和b整除的最小数即最小公倍数。\n【考点】逻辑与\n【易错】不能用or"
+ },
+ {
+  "id": "pc2_051",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\ni = 2\nwhile i <= n:\n    s += i\n    i ____ 2\nprint(s)",
+  "answers": [
+   [
+    "+="
+   ]
+  ],
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n30",
+  "explanation": "【答案】+=\n【思路】循环累加2到n之间的偶数。\n【考点】while循环\n【易错】步长是2"
+ },
+ {
+  "id": "pc2_052",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 2 ____ 1:\n        c += 1\nprint(c)",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n5",
+  "explanation": "【答案】==\n【思路】统计1到n中奇数的个数。\n【考点】取模判断\n【易错】奇数除以2余1"
+ },
+ {
+  "id": "pc2_053",
+  "type": "fill",
+  "raw": "i = int(input(\"i=\"))\nj = int(input(\"j=\"))\nprint(\"{}*{}={}\".format(i, j, i ____ j))",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "3,4",
+  "expectedOutput": "i=3\nj=4\n3*4=12",
+  "explanation": "【答案】*\n【思路】输出乘法表中某格两个数的乘积。\n【考点】format格式化\n【易错】不用f-string"
+ },
+ {
+  "id": "pc2_054",
+  "type": "fill",
+  "raw": "s = input(\"s=\")\nr = \"\"\nfor ch in s:\n    r = ch ____ r\nprint(r)",
+  "answers": [
+   [
+    "+"
+   ]
+  ],
+  "mockInputs": "abc",
+  "expectedOutput": "s=abc\ncba",
+  "explanation": "【答案】+\n【思路】把每个新字符接到已有结果前面实现反转。\n【考点】字符串拼接\n【易错】顺序是ch加r"
+ },
+ {
+  "id": "pc2_055",
+  "type": "fill",
+  "raw": "a = [4, 2, 8, 1]\nm = a[0]\nfor x in a:\n    if x ____ m:\n        m = x\nprint(m)",
+  "answers": [
+   [
+    ">"
+   ]
+  ],
+  "mockInputs": "",
+  "expectedOutput": "8",
+  "explanation": "【答案】>\n【思路】遍历列表用打擂台法求最大值。\n【考点】列表遍历\n【易错】初值取第一个元素"
+ },
+ {
+  "id": "pc2_056",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n % 3 == 0 ____ n % 5 == 0:\n    print(\"是\")\nelse:\n    print(\"否\")",
+  "answers": [
+   [
+    "or"
+   ]
+  ],
+  "mockInputs": "9",
+  "expectedOutput": "n=9\n是",
+  "explanation": "【答案】or\n【思路】判断能否被3或5整除。\n【考点】逻辑或\n【易错】不是同时满足"
+ },
+ {
+  "id": "pc2_057",
+  "type": "fill",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nwhile b != 0:\n    a, b = b, a ____ b\nprint(a)",
+  "answers": [
+   [
+    "%"
+   ]
+  ],
+  "mockInputs": "12,18",
+  "expectedOutput": "a=12\nb=18\n6",
+  "explanation": "【答案】%\n【思路】辗转相除法求最大公约数。\n【考点】多重赋值\n【易错】取余不是整除"
+ },
+ {
+  "id": "pc2_058",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    d = n % 10\n    if d % 2 ____ 0:\n        s += d\n    n //= 10\nprint(s)",
+  "answers": [
+   [
+    "=="
+   ]
+  ],
+  "mockInputs": "1234",
+  "expectedOutput": "n=1234\n6",
+  "explanation": "【答案】==\n【思路】取各位数字中的偶数相加。\n【考点】数位拆分\n【易错】2加4等于6"
+ },
+ {
+  "id": "pc2_059",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\nif n <= 100:\n    fee = n\nelse:\n    fee = 100 + (n - 100) * ____\nprint(fee)",
+  "answers": [
+   [
+    "2"
+   ]
+  ],
+  "mockInputs": "150",
+  "expectedOutput": "n=150\n200",
+  "explanation": "【答案】2\n【思路】分段计费，超过100的部分每吨2元。\n【考点】分段函数\n【易错】只计算超出部分"
+ },
+ {
+  "id": "pc2_060",
+  "type": "fill",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    f = 1\n    for j in range(1, i+1):\n        f = f ____ j\n    s += f\nprint(s)",
+  "answers": [
+   [
+    "*"
+   ]
+  ],
+  "mockInputs": "3",
+  "expectedOutput": "n=3\n9",
+  "explanation": "【答案】*\n【思路】内层求i的阶乘，外层累加1到n的阶乘。\n【考点】嵌套循环\n【易错】1!+2!+3!=9"
+ },
+ {
+  "id": "pc2_061",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n):\n    s += i\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s += i\nprint(s)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n15",
+  "explanation": "【错误】range上界少了1，未累加到n。\n【修改】改为range(1, n+1)。\n【考点】for循环边界\n【易错】上界不包含自身"
+ },
+ {
+  "id": "pc2_062",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nf = 0\nfor i in range(1, n+1):\n    f *= i\nprint(f)",
+  "correctCode": "n = int(input(\"n=\"))\nf = 1\nfor i in range(1, n+1):\n    f *= i\nprint(f)",
+  "mockInputs": "4",
+  "expectedOutput": "n=4\n24",
+  "explanation": "【错误】累乘初值不能为0。\n【修改】改为f=1。\n【考点】阶乘\n【易错】0乘任何数都是0"
+ },
+ {
+  "id": "pc2_063",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nif n % 2 == 0:\n    print(\"奇数\")\nelse:\n    print(\"偶数\")",
+  "correctCode": "n = int(input(\"n=\"))\nif n % 2 == 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+  "mockInputs": "7",
+  "expectedOutput": "n=7\n奇数",
+  "explanation": "【错误】奇偶判断输出写反。\n【修改】能被2整除输出偶数，否则输出奇数。\n【考点】分支结构\n【易错】注意分支对应"
+ },
+ {
+  "id": "pc2_064",
+  "type": "modify",
+  "raw": "a = [3, 1, 9, 5]\nm = a[0]\nfor x in a:\n    if x < m:\n        m = x\nprint(m)",
+  "correctCode": "a = [3, 1, 9, 5]\nm = a[0]\nfor x in a:\n    if x > m:\n        m = x\nprint(m)",
+  "mockInputs": "",
+  "expectedOutput": "9",
+  "explanation": "【错误】比较符号方向错，求成了最小值。\n【修改】改为x>m。\n【考点】打擂台求最值\n【易错】大于号方向"
+ },
+ {
+  "id": "pc2_065",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 == 0:\n        c = 1\nprint(c)",
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n3",
+  "explanation": "【错误】计数写成了赋值。\n【修改】改为c+=1。\n【考点】计数统计\n【易错】每次加1不是置1"
+ },
+ {
+  "id": "pc2_066",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\ni = 1\nwhile i < n:\n    s += i\n    i += 1\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\ni = 1\nwhile i <= n:\n    s += i\n    i += 1\nprint(s)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n15",
+  "explanation": "【错误】while条件少等号，未累加n。\n【修改】改为i<=n。\n【考点】while循环\n【易错】包含边界"
+ },
+ {
+  "id": "pc2_067",
+  "type": "modify",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nwhile b != 0:\n    a, b = b, a // b\nprint(a)",
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nwhile b != 0:\n    a, b = b, a % b\nprint(a)",
+  "mockInputs": "12,18",
+  "expectedOutput": "a=12\nb=18\n6",
+  "explanation": "【错误】辗转相除法用了整除。\n【修改】改为取余a%b。\n【考点】最大公约数\n【易错】整除与取余区别"
+ },
+ {
+  "id": "pc2_068",
+  "type": "modify",
+  "raw": "s = input(\"s=\")\nn = 0\nfor ch in s:\n    n = n * 10 + int(ch)\nprint(n)",
+  "correctCode": "s = input(\"s=\")\nn = 0\nfor ch in s:\n    n = n * 2 + int(ch)\nprint(n)",
+  "mockInputs": "101",
+  "expectedOutput": "s=101\n5",
+  "explanation": "【错误】二进制转十进制权应为2。\n【修改】改为n*2。\n【考点】进制转换\n【易错】不是十进制权10"
+ },
+ {
+  "id": "pc2_069",
+  "type": "modify",
+  "raw": "s = input(\"s=\")\nprint(s[1:])",
+  "correctCode": "s = input(\"s=\")\nprint(s[::-1])",
+  "mockInputs": "abc",
+  "expectedOutput": "s=abc\ncba",
+  "explanation": "【错误】切片只是去掉首字符。\n【修改】改为s[::-1]。\n【考点】字符串反转\n【易错】步长为负1"
+ },
+ {
+  "id": "pc2_070",
+  "type": "modify",
+  "raw": "s = input(\"s=\")\nprint(len(s) - 1)",
+  "correctCode": "s = input(\"s=\")\nprint(len(s))",
+  "mockInputs": "hello",
+  "expectedOutput": "s=hello\n5",
+  "explanation": "【错误】长度多减了1。\n【修改】去掉减1。\n【考点】len函数\n【易错】长度不需要减"
+ },
+ {
+  "id": "pc2_071",
+  "type": "modify",
+  "raw": "a = [1, 2, 3, 4]\nprint(sum(a) // len(a))",
+  "correctCode": "a = [1, 2, 3, 4]\nprint(sum(a) / len(a))",
+  "mockInputs": "",
+  "expectedOutput": "2.5",
+  "explanation": "【错误】整除丢了小数部分。\n【修改】改为普通除法。\n【考点】平均值\n【易错】平均值可能是小数"
+ },
+ {
+  "id": "pc2_072",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nf = 1\nfor i in range(2, n):\n    f *= i\nprint(f)",
+  "correctCode": "n = int(input(\"n=\"))\nf = 1\nfor i in range(2, n+1):\n    f *= i\nprint(f)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n120",
+  "explanation": "【错误】range上界少1，未乘到n。\n【修改】改为range(2,n+1)。\n【考点】阶乘\n【易错】上界不含自身"
+ },
+ {
+  "id": "pc2_073",
+  "type": "modify",
+  "raw": "y = int(input(\"y=\"))\nif y % 4 == 0 or y % 100 != 0:\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "correctCode": "y = int(input(\"y=\"))\nif y % 4 == 0 and y % 100 != 0:\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "mockInputs": "1900",
+  "expectedOutput": "y=1900\n平年",
+  "explanation": "【错误】两个条件应用and连接。\n【修改】改为and。\n【考点】闰年判定\n【易错】1900能被100整除是平年"
+ },
+ {
+  "id": "pc2_074",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nprint(n // 100)",
+  "correctCode": "n = int(input(\"n=\"))\nprint(n // 10 % 10)",
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n2",
+  "explanation": "【错误】求的是百位而不是十位。\n【修改】改为n//10%10。\n【考点】数位拆分\n【易错】十位要先整除10再取余10"
+ },
+ {
+  "id": "pc2_075",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s *= n % 10\n    n //= 10\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s += n % 10\n    n //= 10\nprint(s)",
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n6",
+  "explanation": "【错误】各位数字求和应用加法。\n【修改】改为s+=n%10。\n【考点】数位求和\n【易错】不是相乘"
+ },
+ {
+  "id": "pc2_076",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = a + b, b\nprint(a)",
+  "correctCode": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = b, a + b\nprint(a)",
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n8",
+  "explanation": "【错误】斐波那契迭代顺序写反。\n【修改】改为a,b=b,a+b。\n【考点】斐波那契\n【易错】右边用旧值同时计算"
+ },
+ {
+  "id": "pc2_077",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nf = True\nfor i in range(1, n):\n    if n % i == 0:\n        f = False\n        break\nif f:\n    print(\"素数\")\nelse:\n    print(\"不是素数\")",
+  "correctCode": "n = int(input(\"n=\"))\nf = True\nfor i in range(2, n):\n    if n % i == 0:\n        f = False\n        break\nif f:\n    print(\"素数\")\nelse:\n    print(\"不是素数\")",
+  "mockInputs": "7",
+  "expectedOutput": "n=7\n素数",
+  "explanation": "【错误】循环从1开始，1整除任何数。\n【修改】改为range(2,n)。\n【考点】素数判定\n【易错】从2开始检查"
+ },
+ {
+  "id": "pc2_078",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    if n % i == 0:\n        s += i\nif s == n:\n    print(\"完数\")\nelse:\n    print(\"不是完数\")",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n):\n    if n % i == 0:\n        s += i\nif s == n:\n    print(\"完数\")\nelse:\n    print(\"不是完数\")",
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n完数",
+  "explanation": "【错误】真因子不包含n本身。\n【修改】改为range(1,n)。\n【考点】完数判定\n【易错】不能包含自身"
+ },
+ {
+  "id": "pc2_079",
+  "type": "modify",
+  "raw": "h = int(input(\"h=\"))\nl = int(input(\"l=\"))\nc = (l - 2 * h) // 2\nr = h - c\nprint(c, r)",
+  "correctCode": "h = int(input(\"h=\"))\nl = int(input(\"l=\"))\nc = (4 * h - l) // 2\nr = h - c\nprint(c, r)",
+  "mockInputs": "35,94",
+  "expectedOutput": "h=35\nl=94\n23 12",
+  "explanation": "【错误】鸡数公式应为(4h-l)/2。\n【修改】改为(4*h-l)//2。\n【考点】鸡兔同笼\n【易错】假设全是兔来推导"
+ },
+ {
+  "id": "pc2_080",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nif n <= 10:\n    fee = n * 3\nelse:\n    fee = 30 + (n - 10) * 2\nprint(fee)",
+  "correctCode": "n = int(input(\"n=\"))\nif n <= 10:\n    fee = n * 2\nelse:\n    fee = 20 + (n - 10) * 3\nprint(fee)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n10",
+  "explanation": "【错误】分段计费单价写错。\n【修改】10吨内每吨2元，超出每吨3元。\n【考点】分段函数\n【易错】注意基础费用20元"
+ },
+ {
+  "id": "pc2_081",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 2 == 0:\n        c += 1\nprint(c)",
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n3",
+  "explanation": "【错误】判断的是偶数而非3的倍数。\n【修改】改为i%3==0。\n【考点】倍数判断\n【易错】余数为0表示整除"
+ },
+ {
+  "id": "pc2_082",
+  "type": "modify",
+  "raw": "a = [4, 2, 8, 1]\nm = a[0]\nfor x in a:\n    if x > m:\n        m = x\nprint(m)",
+  "correctCode": "a = [4, 2, 8, 1]\nm = a[0]\nfor x in a:\n    if x < m:\n        m = x\nprint(m)",
+  "mockInputs": "",
+  "expectedOutput": "1",
+  "explanation": "【错误】符号方向错，求成了最大值。\n【修改】改为x<m求最小值。\n【考点】打擂台求最值\n【易错】小于号方向"
+ },
+ {
+  "id": "pc2_083",
+  "type": "modify",
+  "raw": "i = int(input(\"i=\"))\nj = int(input(\"j=\"))\nprint(\"{}*{}={}\".format(i, j, i + j))",
+  "correctCode": "i = int(input(\"i=\"))\nj = int(input(\"j=\"))\nprint(\"{}*{}={}\".format(i, j, i * j))",
+  "mockInputs": "3,4",
+  "expectedOutput": "i=3\nj=4\n3*4=12",
+  "explanation": "【错误】输出的是和而不是积。\n【修改】改为i*j。\n【考点】format格式化\n【易错】不用f-string"
+ },
+ {
+  "id": "pc2_084",
+  "type": "modify",
+  "raw": "a = input(\"a=\")\nb = input(\"b=\")\nprint(a + b)",
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a + b)",
+  "mockInputs": "3,4",
+  "expectedOutput": "a=3\nb=4\n7",
+  "explanation": "【错误】input得到字符串，相加变成拼接。\n【修改】用int转换。\n【考点】输入类型转换\n【易错】字符串相加是拼接"
+ },
+ {
+  "id": "pc2_085",
+  "type": "modify",
+  "raw": "i = int(input(\"i=\"))\nfor j in range(1, i):\n    print(i * j)",
+  "correctCode": "i = int(input(\"i=\"))\nfor j in range(1, i+1):\n    print(i * j)",
+  "mockInputs": "3",
+  "expectedOutput": "i=3\n3\n6\n9",
+  "explanation": "【错误】range上界少1，少打印一行。\n【修改】改为range(1,i+1)。\n【考点】乘法表\n【易错】上界不含自身"
+ },
+ {
+  "id": "pc2_086",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\ni = 1\nwhile i <= n:\n    s += i\n    i += 2\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\ni = 1\nwhile i <= n:\n    s += i\n    i += 1\nprint(s)",
+  "mockInputs": "4",
+  "expectedOutput": "n=4\n10",
+  "explanation": "【错误】步长为2只累加了奇数。\n【修改】改为i+=1累加所有数。\n【考点】while循环\n【易错】步长设置"
+ },
+ {
+  "id": "pc2_087",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nr = 0\nwhile n > 0:\n    r = n % 10\n    n //= 10\nprint(r)",
+  "correctCode": "n = int(input(\"n=\"))\nr = 0\nwhile n > 0:\n    r = r * 10 + n % 10\n    n //= 10\nprint(r)",
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n321",
+  "explanation": "【错误】只保留最后取出的个位，未拼接。\n【修改】改为r=r*10+n%10。\n【考点】数位逆序\n【易错】要逐位拼接"
+ },
+ {
+  "id": "pc2_088",
+  "type": "modify",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a / b)",
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a // b)",
+  "mockInputs": "10,3",
+  "expectedOutput": "a=10\nb=3\n3",
+  "explanation": "【错误】普通除法得到小数不是整除商。\n【修改】改为a//b。\n【考点】整除运算\n【易错】双斜杠取整"
+ },
+ {
+  "id": "pc2_089",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\na = n // 100\nb = n // 10 % 10\nc = n % 10\nif a*a + b*b + c*c == n:\n    print(\"水仙花\")\nelse:\n    print(\"不是水仙花\")",
+  "correctCode": "n = int(input(\"n=\"))\na = n // 100\nb = n // 10 % 10\nc = n % 10\nif a**3 + b**3 + c**3 == n:\n    print(\"水仙花\")\nelse:\n    print(\"不是水仙花\")",
+  "mockInputs": "153",
+  "expectedOutput": "n=153\n水仙花",
+  "explanation": "【错误】水仙花数是各位数字立方和。\n【修改】改为a**3+b**3+c**3。\n【考点】水仙花数\n【易错】立方不是平方"
+ },
+ {
+  "id": "pc2_090",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = b, a + b\nprint(b)",
+  "correctCode": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = b, a + b\nprint(a)",
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n8",
+  "explanation": "【错误】输出了下一项b而不是第n项a。\n【修改】改为print(a)。\n【考点】斐波那契\n【易错】注意要输出哪一项"
+ },
+ {
+  "id": "pc2_091",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    f = 0\n    for j in range(1, i+1):\n        f *= j\n    s += f\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    f = 1\n    for j in range(1, i+1):\n        f *= j\n    s += f\nprint(s)",
+  "mockInputs": "3",
+  "expectedOutput": "n=3\n9",
+  "explanation": "【错误】内层累乘初值f为0导致阶乘全为0。\n【修改】改为f=1。\n【考点】嵌套循环求阶乘和\n【易错】1!+2!+3!=9"
+ },
+ {
+  "id": "pc2_092",
+  "type": "modify",
+  "raw": "s = input(\"s=\")\nch = input(\"ch=\")\nprint(s.index(ch))",
+  "correctCode": "s = input(\"s=\")\nch = input(\"ch=\")\nprint(s.count(ch))",
+  "mockInputs": "banana,a",
+  "expectedOutput": "s=banana\nch=a\n3",
+  "explanation": "【错误】index返回首次位置不是次数。\n【修改】改为s.count(ch)。\n【考点】字符串方法\n【易错】count统计总次数"
+ },
+ {
+  "id": "pc2_093",
+  "type": "modify",
+  "raw": "s = input(\"s=\")\nprint(s.lower())",
+  "correctCode": "s = input(\"s=\")\nprint(s.upper())",
+  "mockInputs": "abc",
+  "expectedOutput": "s=abc\nABC",
+  "explanation": "【错误】lower转成小写不是大写。\n【修改】改为s.upper()。\n【考点】字符串大小写\n【易错】大小写方法别混"
+ },
+ {
+  "id": "pc2_094",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nif n % 5 == 0:\n    print(\"否\")\nelse:\n    print(\"是\")",
+  "correctCode": "n = int(input(\"n=\"))\nif n % 5 == 0:\n    print(\"是\")\nelse:\n    print(\"否\")",
+  "mockInputs": "20",
+  "expectedOutput": "n=20\n是",
+  "explanation": "【错误】能被5整除的输出写反。\n【修改】交换分支输出。\n【考点】分支结构\n【易错】注意判断对应"
+ },
+ {
+  "id": "pc2_095",
+  "type": "modify",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(max(a, b))",
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(min(a, b))",
+  "mockInputs": "6,9",
+  "expectedOutput": "a=6\nb=9\n6",
+  "explanation": "【错误】求成了最大值而非最小值。\n【修改】改为min(a,b)。\n【考点】最值函数\n【易错】min与max区别"
+ },
+ {
+  "id": "pc2_096",
+  "type": "modify",
+  "raw": "d = int(input(\"d=\"))\nif d <= 3:\n    fee = 10\nelse:\n    fee = 10 + (d - 3) * 3\nprint(fee)",
+  "correctCode": "d = int(input(\"d=\"))\nif d <= 3:\n    fee = 10\nelse:\n    fee = 10 + (d - 3) * 2\nprint(fee)",
+  "mockInputs": "5",
+  "expectedOutput": "d=5\n14",
+  "explanation": "【错误】超出部分单价应为2元。\n【修改】改为乘2。\n【考点】分段计费\n【易错】10+2*2=14"
+ },
+ {
+  "id": "pc2_097",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 1\nfor i in range(1, n+1):\n    s += i\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s += i\nprint(s)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n15",
+  "explanation": "【错误】累加初值应为0。\n【修改】改为s=0。\n【考点】累加\n【易错】初值多加了1"
+ },
+ {
+  "id": "pc2_098",
+  "type": "modify",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nm = min(a, b, c)\nprint(m)",
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nm = max(a, b, c)\nprint(m)",
+  "mockInputs": "3,9,5",
+  "expectedOutput": "a=3\nb=9\nc=5\n9",
+  "explanation": "【错误】求成了最小值而非最大值。\n【修改】改为max(a,b,c)。\n【考点】最值函数\n【易错】min与max区别"
+ },
+ {
+  "id": "pc2_099",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 == 0 and i % 5 == 0:\n        c += 1\nprint(c)",
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 3 == 0 or i % 5 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n5",
+  "explanation": "【错误】同时整除应为或整除。\n【修改】改为or。\n【考点】逻辑运算\n【易错】1到10中3或5的倍数有3,5,6,9,10共5个"
+ },
+ {
+  "id": "pc2_100",
+  "type": "modify",
+  "raw": "y = int(input(\"y=\"))\nif y % 400 == 0:\n    print(\"闰年\")\nelif y % 4 == 0 and y % 100 == 0:\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "correctCode": "y = int(input(\"y=\"))\nif y % 400 == 0:\n    print(\"闰年\")\nelif y % 4 == 0 and y % 100 != 0:\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+  "mockInputs": "2024",
+  "expectedOutput": "y=2024\n闰年",
+  "explanation": "【错误】第二个条件中100应为不等于0。\n【修改】改为y%100!=0。\n【考点】闰年判定\n【易错】不能被100整除"
+ },
+ {
+  "id": "pc2_101",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s += n % 10\n    n %= 10\nprint(s)",
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    s += n % 10\n    n //= 10\nprint(s)",
+  "mockInputs": "123",
+  "expectedOutput": "n=123\n6",
+  "explanation": "【错误】n%=10无法去掉个位会死循环。\n【修改】改为n//=10。\n【考点】数位拆分\n【易错】整除去掉个位"
+ },
+ {
+  "id": "pc2_102",
+  "type": "modify",
+  "raw": "n = int(input(\"n=\"))\nf = 1\nfor i in range(1, n):\n    if n % i == 0:\n        f = i\nprint(f)",
+  "correctCode": "n = int(input(\"n=\"))\nf = 1\nfor i in range(1, n+1):\n    if n % i == 0:\n        f = i\nprint(f)",
+  "mockInputs": "6",
+  "expectedOutput": "n=6\n6",
+  "explanation": "【错误】range上界少1，未检查到n本身。\n【修改】改为range(1,n+1)。\n【考点】枚举因子\n【易错】最大因子是自身"
+ },
+ {
+  "id": "pc2_103",
+  "type": "modify",
+  "raw": "a = [1, 2, 3, 4]\nprint(sum(a))",
+  "correctCode": "a = [1, 2, 3, 4]\nprint(sum(a) / len(a))",
+  "mockInputs": "",
+  "expectedOutput": "2.5",
+  "explanation": "【错误】求的是和而非平均值。\n【修改】改为sum(a)/len(a)。\n【考点】平均值\n【易错】要除以元素个数"
+ },
+ {
+  "id": "pc2_104",
+  "type": "modify",
+  "raw": "i = int(input(\"i=\"))\nfor j in range(1, i+1):\n    print(i + j, end=\" \")\nprint()",
+  "correctCode": "i = int(input(\"i=\"))\nfor j in range(1, i+1):\n    print(i * j, end=\" \")\nprint()",
+  "mockInputs": "3",
+  "expectedOutput": "i=3\n3 6 9 ",
+  "explanation": "【错误】乘法表应输出乘积。\n【修改】改为i*j。\n【考点】乘法表\n【易错】end保留空格"
+ },
+ {
+  "id": "pc2_105",
+  "type": "modify",
+  "raw": "def f(x):\n    return x + x\nprint(f(5))",
+  "correctCode": "def f(x):\n    return x * x\nprint(f(5))",
+  "mockInputs": "",
+  "expectedOutput": "25",
+  "explanation": "【错误】返回的是两倍而非平方。\n【修改】改为x*x。\n【考点】自定义函数\n【易错】平方是乘不是加"
+ },
+ {
+  "id": "pc2_106",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, ____+1):\n    s += i\nprint(s)",
+  "fillAnswers": [
+   [
+    "n"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    s += i\nprint(s)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n55",
+  "explanation": "【答案】n\n【思路】循环1到n累加求和。\n【考点】for循环\n【易错】上界加1"
+ },
+ {
+  "id": "pc2_107",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 2 ____ 0:\n        c += 1\nprint(c)",
+  "fillAnswers": [
+   [
+    "=="
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 2 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n5",
+  "explanation": "【答案】==\n【思路】统计1到n中偶数个数。\n【考点】取模判断\n【易错】余0为偶"
+ },
+ {
+  "id": "pc2_109",
+  "type": "comprehensive",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\ng = 1\nfor i in range(1, min(a,b)+1):\n    if a % i == 0 and b % i == 0:\n        g = ____\nprint(g)",
+  "fillAnswers": [
+   [
+    "i"
+   ]
+  ],
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\ng = 1\nfor i in range(1, min(a,b)+1):\n    if a % i == 0 and b % i == 0:\n        g = i\nprint(g)",
+  "mockInputs": "12,18",
+  "expectedOutput": "a=12\nb=18\n6",
+  "explanation": "【答案】i\n【思路】枚举公因数取最大者为最大公约数。\n【考点】枚举法\n【易错】循环上界取较小数"
+ },
+ {
+  "id": "pc2_112",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nf = True\nfor i in range(2, ____):\n    if n % i == 0:\n        f = False\n        break\nif f:\n    print(\"素数\")\nelse:\n    print(\"合数\")",
+  "fillAnswers": [
+   [
+    "n"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nf = True\nfor i in range(2, n):\n    if n % i == 0:\n        f = False\n        break\nif f:\n    print(\"素数\")\nelse:\n    print(\"合数\")",
+  "mockInputs": "9",
+  "expectedOutput": "n=9\n合数",
+  "explanation": "【答案】n\n【思路】检查2到n-1有无因子判断素数。\n【考点】素数判定\n【易错】range上界不含n"
+ },
+ {
+  "id": "pc2_114",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nif n <= 10:\n    fee = n * 2\nelse:\n    fee = 20 + (n - 10) * ____\nprint(fee)",
+  "fillAnswers": [
+   [
+    "3"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nif n <= 10:\n    fee = n * 2\nelse:\n    fee = 20 + (n - 10) * 3\nprint(fee)",
+  "mockInputs": "12",
+  "expectedOutput": "n=12\n26",
+  "explanation": "【答案】3\n【思路】超过10吨部分每吨3元。\n【考点】分段计费\n【易错】20+2*3=26"
+ },
+ {
+  "id": "pc2_116",
+  "type": "comprehensive",
+  "raw": "i = int(input(\"i=\"))\nfor j in range(1, i+1):\n    print(i ____ j)",
+  "fillAnswers": [
+   [
+    "*"
+   ]
+  ],
+  "correctCode": "i = int(input(\"i=\"))\nfor j in range(1, i+1):\n    print(i * j)",
+  "mockInputs": "3",
+  "expectedOutput": "i=3\n3\n6\n9",
+  "explanation": "【答案】*\n【思路】输出乘法表第i行乘积。\n【考点】for循环\n【易错】每行一个结果"
+ },
+ {
+  "id": "pc2_117",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\na = n // 100\nb = n // 10 % 10\nc = n % 10\nif a**3 + b**3 + c**3 ____ n:\n    print(\"水仙花\")\nelse:\n    print(\"不是\")",
+  "fillAnswers": [
+   [
+    "=="
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\na = n // 100\nb = n // 10 % 10\nc = n % 10\nif a**3 + b**3 + c**3 == n:\n    print(\"水仙花\")\nelse:\n    print(\"不是\")",
+  "mockInputs": "153",
+  "expectedOutput": "n=153\n水仙花",
+  "explanation": "【答案】==\n【思路】三位数各位立方和等于自身。\n【考点】水仙花数\n【易错】1+125+27=153"
+ },
+ {
+  "id": "pc2_118",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, ____):\n    if n % i == 0:\n        s += i\nif s == n:\n    print(\"完数\")\nelse:\n    print(\"不是\")",
+  "fillAnswers": [
+   [
+    "n"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n):\n    if n % i == 0:\n        s += i\nif s == n:\n    print(\"完数\")\nelse:\n    print(\"不是\")",
+  "mockInputs": "28",
+  "expectedOutput": "n=28\n完数",
+  "explanation": "【答案】n\n【思路】真因子和等于自身即完数。\n【考点】完数\n【易错】1+2+4+7+14=28"
+ },
+ {
+  "id": "pc2_121",
+  "type": "comprehensive",
+  "raw": "a = [3, 7, 2, 9]\nm = a[0]\nfor x in a:\n    if x ____ m:\n        m = x\nprint(m)",
+  "fillAnswers": [
+   [
+    ">"
+   ]
+  ],
+  "correctCode": "a = [3, 7, 2, 9]\nm = a[0]\nfor x in a:\n    if x > m:\n        m = x\nprint(m)",
+  "mockInputs": "",
+  "expectedOutput": "9",
+  "explanation": "【答案】>\n【思路】打擂台法求列表最大值。\n【考点】列表遍历\n【易错】大于号方向"
+ },
+ {
+  "id": "pc2_122",
+  "type": "comprehensive",
+  "raw": "a = [2, 4, 6, 8]\nprint(sum(a) / ____(a))",
+  "fillAnswers": [
+   [
+    "len"
+   ]
+  ],
+  "correctCode": "a = [2, 4, 6, 8]\nprint(sum(a) / len(a))",
+  "mockInputs": "",
+  "expectedOutput": "5.0",
+  "explanation": "【答案】len\n【思路】总和除以个数得平均值。\n【考点】平均值\n【易错】20/4=5.0"
+ },
+ {
+  "id": "pc2_124",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1, 2):\n    s ____ i\nprint(s)",
+  "fillAnswers": [
+   [
+    "+="
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1, 2):\n    s += i\nprint(s)",
+  "mockInputs": "5",
+  "expectedOutput": "n=5\n9",
+  "explanation": "【答案】+=\n【思路】步长为2累加奇数。\n【考点】range步长\n【易错】1+3+5=9"
+ },
+ {
+  "id": "pc2_125",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 4 ____ 0:\n        c += 1\nprint(c)",
+  "fillAnswers": [
+   [
+    "=="
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 4 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "20",
+  "expectedOutput": "n=20\n5",
+  "explanation": "【答案】==\n【思路】统计4的倍数个数。\n【考点】倍数判断\n【易错】4,8,12,16,20共5个"
+ },
+ {
+  "id": "pc2_126",
+  "type": "comprehensive",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nprint(____(a, b, c))",
+  "fillAnswers": [
+   [
+    "min"
+   ]
+  ],
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nc = int(input(\"c=\"))\nprint(min(a, b, c))",
+  "mockInputs": "7,3,9",
+  "expectedOutput": "a=7\nb=3\nc=9\n3",
+  "explanation": "【答案】min\n【思路】求三个数中的最小值。\n【考点】min函数\n【易错】可传多个参数"
+ },
+ {
+  "id": "pc2_131",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile s < n:\n    s += ____\nprint(s)",
+  "fillAnswers": [
+   [
+    "2"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nwhile s < n:\n    s += 2\nprint(s)",
+  "mockInputs": "7",
+  "expectedOutput": "n=7\n8",
+  "explanation": "【答案】2\n【思路】s不断加2直到不小于n，输出最小的不小于n的偶数。\n【考点】while循环\n【易错】7时输出8不是7"
+ },
+ {
+  "id": "pc2_132",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, ____+1):\n    if n % i == 0:\n        s += 1\nprint(s)",
+  "fillAnswers": [
+   [
+    "n"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nfor i in range(1, n+1):\n    if n % i == 0:\n        s += 1\nprint(s)",
+  "mockInputs": "12",
+  "expectedOutput": "n=12\n6",
+  "explanation": "【答案】n\n【思路】统计1到n中n的因子个数。\n【考点】因子统计\n【易错】因子有1,2,3,4,6,12共6个"
+ },
+ {
+  "id": "pc2_133",
+  "type": "comprehensive",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\ng = 1\nfor i in range(1, min(a,b)+1):\n    if a % i == 0 ____ b % i == 0:\n        g = i\nprint(g)",
+  "fillAnswers": [
+   [
+    "and"
+   ]
+  ],
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\ng = 1\nfor i in range(1, min(a,b)+1):\n    if a % i == 0 and b % i == 0:\n        g = i\nprint(g)",
+  "mockInputs": "24,36",
+  "expectedOutput": "a=24\nb=36\n12",
+  "explanation": "【答案】and\n【思路】同时被两数整除的公因数取最大。\n【考点】最大公约数\n【易错】24与36最大公约数为12"
+ },
+ {
+  "id": "pc2_134",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nprint(____(n)[2:])",
+  "fillAnswers": [
+   [
+    "oct"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nprint(oct(n)[2:])",
+  "mockInputs": "8",
+  "expectedOutput": "n=8\n10",
+  "explanation": "【答案】oct\n【思路】oct转八进制并去掉0o前缀。\n【考点】进制转换\n【易错】8的八进制是10"
+ },
+ {
+  "id": "pc2_135",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    d = n % 10\n    if d % 2 ____ 1:\n        s += d\n    n //= 10\nprint(s)",
+  "fillAnswers": [
+   [
+    "=="
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\ns = 0\nwhile n > 0:\n    d = n % 10\n    if d % 2 == 1:\n        s += d\n    n //= 10\nprint(s)",
+  "mockInputs": "1234",
+  "expectedOutput": "n=1234\n4",
+  "explanation": "【答案】==\n【思路】累加各位数字中的奇数。\n【考点】数位拆分\n【易错】只有1和3是奇数，和为4"
+ },
+ {
+  "id": "pc2_136",
+  "type": "comprehensive",
+  "raw": "a = [5, 3, 8, 1]\nm = a[____]\nfor x in a:\n    if x < m:\n        m = x\nprint(m)",
+  "fillAnswers": [
+   [
+    "0"
+   ]
+  ],
+  "correctCode": "a = [5, 3, 8, 1]\nm = a[0]\nfor x in a:\n    if x < m:\n        m = x\nprint(m)",
+  "mockInputs": "",
+  "expectedOutput": "1",
+  "explanation": "【答案】0\n【思路】打擂台法求列表最小值，初值取第一个元素。\n【考点】列表遍历\n【易错】最小值为1"
+ },
+ {
+  "id": "pc2_137",
+  "type": "comprehensive",
+  "raw": "def sum2(a, b):\n    return a ____ b\nprint(sum2(8, 9))",
+  "fillAnswers": [
+   [
+    "+"
+   ]
+  ],
+  "correctCode": "def sum2(a, b):\n    return a + b\nprint(sum2(8, 9))",
+  "mockInputs": "",
+  "expectedOutput": "17",
+  "explanation": "【答案】+\n【思路】自定义函数返回两数之和。\n【考点】自定义函数\n【易错】不要漏return"
+ },
+ {
+  "id": "pc2_139",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nif n % ____ == 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+  "fillAnswers": [
+   [
+    "2"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nif n % 2 == 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+  "mockInputs": "11",
+  "expectedOutput": "n=11\n奇数",
+  "explanation": "【答案】2\n【思路】判断能否被2整除输出奇偶。\n【考点】分支结构\n【易错】11是奇数"
+ },
+ {
+  "id": "pc2_140",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\na, b = 0, ____\nfor i in range(n):\n    a, b = b, a + b\nprint(a)",
+  "fillAnswers": [
+   [
+    "1"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\na, b = 0, 1\nfor i in range(n):\n    a, b = b, a + b\nprint(a)",
+  "mockInputs": "10",
+  "expectedOutput": "n=10\n55",
+  "explanation": "【答案】1\n【思路】斐波那契数列初始为0和1。\n【考点】斐波那契\n【易错】0,1,1,2,3,5,8,13,21,34,55第10项为55"
+ },
+ {
+  "id": "pc2_143",
+  "type": "comprehensive",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a ____ b)",
+  "fillAnswers": [
+   [
+    "%"
+   ]
+  ],
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(a % b)",
+  "mockInputs": "17,5",
+  "expectedOutput": "a=17\nb=5\n2",
+  "explanation": "【答案】%\n【思路】求a除以b的余数。\n【考点】取模运算\n【易错】17除以5余2"
+ },
+ {
+  "id": "pc2_145",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\na = n // 10\nb = n ____ 10\nprint(a + b)",
+  "fillAnswers": [
+   [
+    "%"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\na = n // 10\nb = n % 10\nprint(a + b)",
+  "mockInputs": "56",
+  "expectedOutput": "n=56\n11",
+  "explanation": "【答案】%\n【思路】十位是n//10，个位是n%10。\n【考点】数位拆分\n【易错】5+6=11"
+ },
+ {
+  "id": "pc2_146",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % ____ == 0:\n        c += 1\nprint(c)",
+  "fillAnswers": [
+   [
+    "7"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nc = 0\nfor i in range(1, n+1):\n    if i % 7 == 0:\n        c += 1\nprint(c)",
+  "mockInputs": "21",
+  "expectedOutput": "n=21\n3",
+  "explanation": "【答案】7\n【思路】统计7的倍数个数。\n【考点】倍数统计\n【易错】7,14,21共3个"
+ },
+ {
+  "id": "pc2_147",
+  "type": "comprehensive",
+  "raw": "s = input(\"s=\")\nprint(s[::____])",
+  "fillAnswers": [
+   [
+    "-1"
+   ]
+  ],
+  "correctCode": "s = input(\"s=\")\nprint(s[::-1])",
+  "mockInputs": "abcde",
+  "expectedOutput": "s=abcde\nedcba",
+  "explanation": "【答案】-1\n【思路】切片步长为负1反转字符串。\n【考点】字符串切片\n【易错】负号不可少"
+ },
+ {
+  "id": "pc2_148",
+  "type": "comprehensive",
+  "raw": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(____(a, b) - min(a, b))",
+  "fillAnswers": [
+   [
+    "max"
+   ]
+  ],
+  "correctCode": "a = int(input(\"a=\"))\nb = int(input(\"b=\"))\nprint(max(a, b) - min(a, b))",
+  "mockInputs": "3,9",
+  "expectedOutput": "a=3\nb=9\n6",
+  "explanation": "【答案】max\n【思路】大数减小数求两数之差。\n【考点】最值函数\n【易错】9-3=6"
+ },
+ {
+  "id": "pc2_149",
+  "type": "comprehensive",
+  "raw": "h = int(input(\"h=\"))\nl = int(input(\"l=\"))\nc = (4 * h - l) ____ 2\nr = h - c\nprint(c + r)",
+  "fillAnswers": [
+   [
+    "//"
+   ]
+  ],
+  "correctCode": "h = int(input(\"h=\"))\nl = int(input(\"l=\"))\nc = (4 * h - l) // 2\nr = h - c\nprint(c + r)",
+  "mockInputs": "35,94",
+  "expectedOutput": "h=35\nl=94\n35",
+  "explanation": "【答案】//\n【思路】鸡兔同笼求鸡兔数后求总头数。\n【考点】鸡兔同笼\n【易错】23+12=35"
+ },
+ {
+  "id": "pc2_150",
+  "type": "comprehensive",
+  "raw": "n = int(input(\"n=\"))\nb = ____(n)[2:]\nprint(len(b))",
+  "fillAnswers": [
+   [
+    "bin"
+   ]
+  ],
+  "correctCode": "n = int(input(\"n=\"))\nb = bin(n)[2:]\nprint(len(b))",
+  "mockInputs": "8",
+  "expectedOutput": "n=8\n4",
+  "explanation": "【答案】bin\n【思路】bin转二进制并去掉0b前缀后求位数。\n【考点】进制转换\n【易错】8的二进制是1000，共4位"
+ }
+]

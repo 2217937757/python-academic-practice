@@ -243,6 +243,23 @@ textarea.editor.lg{font-size:17px}
 .load-error b{display:block;font-size:1rem;margin-bottom:8px}
 .load-error p{color:var(--muted);font-size:.82rem;margin-bottom:14px;line-height:1.7}
 .load-error button{padding:11px 24px;border-radius:11px;border:none;background:var(--primary);color:#fff;font-weight:700}
+/* 安装引导增强 */
+.inapp-banner{display:none;position:fixed;top:0;left:0;right:0;z-index:70;
+ background:linear-gradient(120deg,#b91c1c,#dc2626);color:#fff;padding:12px 14px;
+ font-size:.86rem;line-height:1.6;box-shadow:0 6px 20px rgba(185,28,28,.4)}
+.inapp-banner.show{display:block}
+.inapp-banner b{display:block;font-size:.95rem;margin-bottom:4px}
+.inapp-banner .ib-close{position:absolute;top:8px;right:12px;background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:8px;padding:3px 10px;font-size:.75rem}
+.guide-step{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
+.guide-step:last-child{border-bottom:none}
+.guide-step .gs-num{flex:0 0 26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--primary);color:#fff;font-weight:800;font-size:.82rem}
+.guide-step .gs-txt{flex:1;font-size:.86rem;line-height:1.6}
+.guide-step .gs-txt b{color:var(--primary)}
+.copy-url{display:flex;gap:8px;margin-top:12px}
+.copy-url input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);font-size:.78rem;color:var(--muted)}
+.copy-url button{padding:10px 14px;border-radius:9px;border:none;background:var(--primary);color:#fff;font-weight:700;white-space:nowrap;font-size:.82rem}
+.guide-warn{background:#fef3c7;border:1px solid #fbbf24;border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.6;color:#92400e;margin-bottom:10px}
+[data-theme="dark"] .guide-warn{background:#3a2f14;color:#fde68a}
 /* 安装引导 */
 .install-guide{background:var(--bg);border-radius:11px;padding:12px 14px;margin-bottom:10px;font-size:.84rem;line-height:1.8}
 .install-guide b{color:var(--primary)}
@@ -302,6 +319,11 @@ textarea.editor.lg{font-size:17px}
 </head>
 <body>
 
+<div class="inapp-banner" id="inappBanner">
+ <button class="ib-close" id="inappClose">✕</button>
+ <b>⚠️ 请在浏览器中打开以安装 App</b>
+ 当前在微信/QQ 内置浏览器中，无法安装到桌面。点击右上角「···」→「在浏览器中打开」。
+</div>
 <div class="offline-tip" id="offlineTip">⚠️ 当前离线，数据保存在本机，题库可正常使用</div>
 
 <header class="topbar">
@@ -943,19 +965,66 @@ $('examGridBtn').onclick=()=>$('drawer').classList.add('show');
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;
 function 是独立模式(){return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true}
-function 刷新安装入口(){const b=$('installNavBtn');if(b)b.style.display=是独立模式()?'none':''}
-function 显示安装引导(){
+function 刷新安装入口(){const b=$('installNavBtn');if(b)b.style.display=是独立模式()?'none':'';检测内置浏览器()}
+function 检测内置浏览器(){
+ const ua=navigator.userAgent.toLowerCase();
+ const inapp=/micromessenger|qq\/|weibo|douyin|toutiao|alipay|baiduboxapp/.test(ua);
+ if(是独立模式()){$('inappBanner').classList.remove('show');return}
+ if(inapp){$('inappBanner').classList.add('show')}
+ else{$('inappBanner').classList.remove('show')}
+}
+function 环境信息(){
  const ua=navigator.userAgent;
- const ios=/iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
- $('installGuideBody').innerHTML=ios
-  ? '<b>🍎 iPhone / iPad（Safari）</b><br><span class="step">1. 点击屏幕底部中间的「分享」按钮（方框+向上箭头）</span><span class="step">2. 向下滑动，选择「添加到主屏幕」</span><span class="step">3. 点击「添加」，桌面就会出现App图标</span>'
-  : '<b>🤖 安卓（Chrome / Edge）</b><br><span class="step">1. 点击浏览器右上角「⋮」菜单</span><span class="step">2. 选择「安装应用」或「添加到主屏幕」</span><span class="step">3. 确认后桌面就会出现App图标</span><br><br>如果在微信里打开，请先点右上角「⋯」→「在浏览器中打开」';
- $('installTryBtn').style.display=deferredPrompt?'':'none';
+ return {
+  ios:/iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),
+  wechat:/micromessenger/i.test(ua),
+  qq:/QQ\//i.test(ua),
+  safari:/Safari/i.test(ua)&&!/Chrome|CriOS|Edg/i.test(ua),
+  chrome:/Chrome|CriOS|Edg/i.test(ua),
+  inapp:/micromessenger|qq\/|weibo|douyin|toutiao|alipay|baiduboxapp/i.test(ua)
+ };
+}
+function step(num,html){return `<div class="guide-step"><div class="gs-num">${num}</div><div class="gs-txt">${html}</div></div>`}
+function 显示安装引导(){
+ const e=环境信息();
+ let body='';
+ if(e.inapp){
+   body='<div class="guide-warn">⚠️ 你正在'+(e.wechat?'微信':e.qq?'QQ':'内置浏览器')+'中打开，这里<b>无法安装 App</b>。请按下面步骤到系统浏览器中打开：</div>'+
+        step(1,'点击屏幕<b>右上角的「···」</b>（三个点）菜单')+
+        step(2,'选择 <b>「在浏览器中打开」</b> / 「Open in Browser」')+
+        step(3,'在浏览器中再次点击页面上的 <b>「📱 安装」</b> 按钮，按提示添加')+
+        '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>'+
+        '<p style="font-size:.76rem;color:var(--muted);margin-top:8px">如果打不开，可复制上面的网址，粘贴到系统浏览器地址栏访问。</p>';
+ }else if(e.ios){
+   body=deferredPrompt
+     ? step(1,'点击下面的 <b>「立即安装」</b> 按钮')+step(2,'在弹出的确认框点「添加」即可')
+     : '<div class="guide-warn">🍎 iPhone 需要用 <b>Safari 浏览器</b>安装。如果你用的是 Chrome / Edge，请先复制到 Safari 打开。</div>'+
+       step(1,'点击 Safari <b>底部中间的「分享」按钮</b>（方框带向上箭头 ⬆️）')+
+       step(2,'在弹出菜单里向下滑，找到并点击 <b>「添加到主屏幕」</b>')+
+       step(3,'右上角点 <b>「添加」</b>，桌面就会出现 App 图标')+
+       '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>';
+ }else{
+   body=deferredPrompt
+     ? step(1,'点击下面的 <b>「立即安装」</b> 按钮')+step(2,'确认后桌面就会出现 App 图标')
+     : step(1,'点击浏览器<b>右上角的「⋮」菜单</b>（三个竖点）')+
+       step(2,'选择 <b>「安装应用」</b> 或 <b>「添加到主屏幕」</b>')+
+       step(3,'确认后桌面就会出现 App 图标')+
+       '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>';
+ }
+ $('installGuideBody').innerHTML=body;
+ $('installTryBtn').style.display=(deferredPrompt&&!e.inapp)?'':'none';
+ const cb=$('copyUrlBtn');
+ if(cb)cb.onclick=async()=>{
+   const inp=$('copyUrlInput');
+   try{await navigator.clipboard.writeText(inp.value);cb.textContent='已复制 ✓'}
+   catch(x){inp.select();document.execCommand('copy');cb.textContent='已复制 ✓'}
+ };
  $('installGuide').classList.add('show');
 }
 async function 执行安装(){
  if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installGuide').classList.remove('show');$('installBar').classList.remove('show')}
 }
+$('inappClose').onclick=()=>$('inappBanner').classList.remove('show');
 $('installNavBtn').onclick=显示安装引导;
 $('installBtn').onclick=显示安装引导;
 $('installTryBtn').onclick=执行安装;

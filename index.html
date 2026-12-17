@@ -226,6 +226,19 @@ textarea.editor.lg{font-size:17px}
 @media(min-width:861px){.exam-bar{top:84px}}
 @media(max-width:400px){.exam-bar{padding:7px 10px;gap:6px}.exam-bar button{padding:6px 9px}}
 
+/* 加载骨架屏 */
+.skeleton{padding:6px 0}
+.sk-line{height:14px;border-radius:7px;background:linear-gradient(90deg,#e8eef6 25%,#f4f8fd 50%,#e8eef6 75%);background-size:200% 100%;animation:sk 1.3s infinite;margin-bottom:12px}
+.sk-line.w60{width:60%}.sk-line.w40{width:40%}.sk-line.w80{width:80%}
+.sk-card{height:56px;border-radius:12px;background:linear-gradient(90deg,#e8eef6 25%,#f4f8fd 50%,#e8eef6 75%);background-size:200% 100%;animation:sk 1.3s infinite;margin-bottom:10px}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.load-status{text-align:center;padding:10px 0;color:var(--muted);font-size:.84rem}
+.load-status .spin{display:inline-block;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.load-error{text-align:center;padding:24px 16px;color:var(--err)}
+.load-error b{display:block;font-size:1rem;margin-bottom:8px}
+.load-error p{color:var(--muted);font-size:.82rem;margin-bottom:14px;line-height:1.7}
+.load-error button{padding:11px 24px;border-radius:11px;border:none;background:var(--primary);color:#fff;font-weight:700}
 /* PWA */
 .install-bar{display:none;position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:40;
  background:linear-gradient(120deg,#0f766e,#0d9488);color:#fff;border-radius:14px;padding:11px 14px;
@@ -316,7 +329,13 @@ textarea.editor.lg{font-size:17px}
     <button class="submit" id="examSubmit">✅ 交卷</button>
     <button class="danger" id="examQuit">退出</button>
   </div>
-  <div class="card" id="qArea"></div>
+  <div class="card" id="qArea">
+  <div class="skeleton" id="skeleton">
+   <div class="sk-line w40"></div><div class="sk-line w80"></div>
+   <div class="sk-card"></div><div class="sk-card"></div><div class="sk-card"></div><div class="sk-card"></div>
+   <div class="load-status"><span class="spin">⏳</span> 正在加载题库（2148 题）…</div>
+  </div>
+</div>
   <div id="result" class="result"></div>
   <details id="solution" class="solution">
     <summary>💡 查看答案与解析</summary>
@@ -463,16 +482,36 @@ function catOf(q){
 }
 function catName(c){const x=CATS.find(a=>a[0]===c);return x?x[1]:c}
 
+function 显示加载错误(msg){
+ const el=document.getElementById('qArea');
+ el.innerHTML=`<div class="load-error"><b>⚠️ 题库加载失败</b><p>${esc(msg||'网络不稳定或题库文件暂时无法访问')}<br>请检查网络后重试；如果已装成 App，可稍后再试（题库会自动缓存）。</p><button onclick="location.reload()">🔄 重新加载</button></div>`;
+}
+async function fetchWithTimeout(url,ms){
+ const ctl=new AbortController();
+ const t=setTimeout(()=>ctl.abort(),ms);
+ try{const r=await fetch(url,{signal:ctl.signal,cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}
+ finally{clearTimeout(t)}
+}
 async function init(){
- try{
-   let d;
-   try{const r=await fetch('data/all_bank.json',{cache:'no-cache'});d=await r.json()}
-   catch(e){const r=await fetch('data/bank.json');d=await r.json()}
-   题库=d.题库||[];
- }catch(e){题库=[]}
- try{const k=await fetch('data/knowledge.json');if(k.ok){const kd=await k.json();知识库=kd.知识点||[]}}catch(e){}
+ renderCats();
+ // 先恢复本地进度，让顶部统计立即有值
  try{const s=JSON.parse(localStorage.getItem('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[]);连对次数=s.streak||{}}catch(e){}
  try{if(localStorage.getItem('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}catch(e){}
+ $('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
+ // 加载题库：主源超时/失败则回退备用源
+ let d=null;
+ try{d=await fetchWithTimeout('data/all_bank.json',20000)}
+ catch(e){
+   const st=document.querySelector('.load-status');
+   if(st)st.innerHTML='主题库加载较慢，正在尝试备用题库…';
+   try{d=await fetchWithTimeout('data/bank.json',12000)}catch(e2){}
+ }
+ if(!d||!d.题库||!d.题库.length){显示加载错误();return}
+ 题库=d.题库;
+ const st=document.querySelector('.load-status');
+ if(st)st.innerHTML=`题库已加载 ${题库.length} 题，正在准备知识库…`;
+ // 知识库异步加载，不阻塞题目显示
+ fetch('data/knowledge.json').then(r=>r.ok?r.json():null).then(kd=>{if(kd&&kd.知识点)知识库=kd.知识点}).catch(()=>{});
  renderCats();filter();if(列表.length)show(0);
 }
 function save(){

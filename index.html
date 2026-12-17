@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1e3a8a">
-<meta name="description" content="江苏学业水平合格性考试信息技术练习平台：1100题，全题型覆盖，含答案解析。">
+<meta name="description" content="江苏学业水平合格性考试信息技术练习平台：2148题，全题型覆盖，含答案解析。">
 <title>学测通关 · 江苏信息技术练习平台</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
-<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js" onerror="this.onerror=null;this.src='vendor/skulpt.min.js'"></script>
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js" onerror="this.onerror=null;this.src='vendor/skulpt-stdlib.js'"></script>
 <style>
 :root{
  --bg:#eef2f8; --card:#fff; --ink:#17243d; --muted:#67748c; --line:#dbe4f0;
@@ -221,6 +221,27 @@ textarea.editor.lg{font-size:17px}
 @media(min-width:861px){.exam-bar{top:84px}}
 @media(max-width:400px){.exam-bar{padding:7px 10px;gap:6px}.exam-bar button{padding:6px 9px}}
 
+/* 增强 */
+.enh-btn{padding:9px 11px;font-size:.8rem}
+.enh-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.badge-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--err);margin-left:3px}
+.enh-list{display:grid;gap:8px;max-height:52vh;overflow-y:auto}
+.enh-row{display:flex;align-items:center;gap:10px;padding:12px 13px;border:1px solid var(--line);border-radius:11px;background:var(--bg)}
+.enh-row .er-main{flex:1;min-width:0}.enh-row .er-main b{display:block;font-size:.86rem;margin-bottom:4px}.enh-row .er-main span{font-size:.76rem;color:var(--muted)}
+.enh-empty{text-align:center;color:var(--muted);padding:28px 10px;font-size:.86rem}
+.trend{display:flex;align-items:flex-end;gap:6px;height:110px;padding:18px 4px 8px;margin:6px 0 14px;border-bottom:2px solid var(--line)}
+.trend .bar{flex:1;max-width:40px;background:linear-gradient(180deg,var(--primary),var(--accent));border-radius:6px 6px 0 0;min-height:4px;position:relative}
+.trend .bar span{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:.68rem;color:var(--primary);font-weight:700}
+.hist-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:7px;font-size:.82rem}
+.hist-item .hi-score{font-size:1.1rem;font-weight:800;color:var(--primary);min-width:48px}
+.hist-item .hi-info{flex:1;color:var(--muted)}.hist-item .hi-date{color:var(--muted);font-size:.74rem}
+.kb-group{margin-bottom:10px}
+.kb-group summary{padding:10px 13px;cursor:pointer;font-weight:700;color:var(--primary);background:var(--bg);border-radius:9px;font-size:.86rem;list-style:none}
+.kb-group summary::-webkit-details-marker{display:none}
+.kb-group ul{padding:8px 12px 8px 26px}.kb-group li{font-size:.82rem;line-height:1.7;margin-bottom:7px;white-space:pre-wrap}
+.kb-group li code{background:var(--code-bg);color:#fbbf24;padding:1px 6px;border-radius:5px;font-size:.9em}
+.kb-search{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;margin-bottom:12px}
+.checkbox-row{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-top:10px}.checkbox-row input{width:auto}
 @media(min-width:861px){
  body{padding-bottom:18px}
  .topbar{padding:14px 28px}
@@ -244,7 +265,7 @@ textarea.editor.lg{font-size:17px}
 <header class="topbar">
   <div class="brand">
     <h1>📘 学测通关 · 江苏信息技术</h1>
-    <p>合格性考试 · 1100 题 · 全题型 · 含解析</p>
+    <p>合格性考试 · 2148 题 · 全题型 · 含解析</p>
   </div>
   <div class="mini-stats">
     <div><b id="sTotal">0</b><span>总题</span></div>
@@ -263,6 +284,9 @@ textarea.editor.lg{font-size:17px}
     <button class="chip-btn" id="randomBtn">🎲 随机</button>
     <button class="chip-btn" id="wrongBtn">⭐ 错题</button>
     <button class="chip-btn" id="examBtn" style="background:#0d9488;color:#fff;border-color:#0d9488">📝 模拟考试</button>
+    <button class="chip-btn enh-btn" id="wrongPracticeBtn">🔁 错题重练</button>
+    <button class="chip-btn enh-btn" id="historyBtn">📈 考试记录</button>
+    <button class="chip-btn enh-btn" id="kbBtn">📚 知识库</button>
   </div>
   <div class="exam-bar hidden" id="examBar">
     <span class="eb-t" id="examTimer">00:00</span>
@@ -298,6 +322,25 @@ textarea.editor.lg{font-size:17px}
   </div>
 </div>
 
+<!-- 错题重练设置 -->
+<div class="mask" id="wrongSetup"><div class="panel">
+ <h2>🔁 错题重练</h2><p class="sub">重新练习做错过的题，连续答对 2 次自动移出错题本</p>
+ <div class="enh-list" id="wrongPreview"></div>
+ <label class="checkbox-row"><input type="checkbox" id="wrongAll" checked> 重练全部错题（取消则只练最近 20 题）</label>
+ <button class="go" id="wrongStart">开始重练</button><button class="cancel" id="wrongSetupCancel">取消</button>
+</div></div>
+<!-- 考试历史 -->
+<div class="mask" id="historyPanel"><div class="panel">
+ <h2>📈 考试记录</h2><p class="sub">最近 20 次模拟考试成绩与趋势（保存在本机浏览器）</p>
+ <div class="trend" id="scoreTrend"></div><div class="enh-list" id="historyList"></div>
+ <button class="cancel" id="historyClear">清空考试记录</button><button class="cancel" id="historyClose">关闭</button>
+</div></div>
+<!-- 知识库 -->
+<div class="mask" id="kbPanel"><div class="panel" style="max-width:640px">
+ <h2>📚 学业水平知识库</h2><p class="sub">来自《信息技术小高考秘籍》，共 114 条 · 点分类展开</p>
+ <input class="kb-search" id="kbSearch" placeholder="🔍 搜索知识点，如：闰年、二分、声音、insert">
+ <div id="kbList"></div><button class="cancel" id="kbClose">关闭</button>
+</div></div>
 <!-- 考试设置 -->
 <div class="mask" id="examSetup">
  <div class="panel">
@@ -358,6 +401,7 @@ let 题库=[], 当前分类='all', 当前题=null, 列表=[], 索引=-1;
 let 只看错题=false, 随机模式=false;
 let 答对=new Set(), 错题=new Set();
 let 考试=null, 考试模式=false, 考试计时=null;
+let 重练模式=false, 知识库=[], 连对次数={};
 const $=id=>document.getElementById(id);
 const qArea=$('qArea'), result=$('result'), solution=$('solution'), solutionBody=$('solutionBody');
 const CATS=[
@@ -384,12 +428,13 @@ async function init(){
    catch(e){const r=await fetch('data/bank.json');d=await r.json()}
    题库=d.题库||[];
  }catch(e){题库=[]}
- try{const s=JSON.parse(localStorage.getItem('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[])}catch(e){}
+ try{const k=await fetch('data/knowledge.json');if(k.ok){const kd=await k.json();知识库=kd.知识点||[]}}catch(e){}
+ try{const s=JSON.parse(localStorage.getItem('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[]);连对次数=s.streak||{}}catch(e){}
  try{if(localStorage.getItem('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}catch(e){}
  renderCats();filter();if(列表.length)show(0);
 }
 function save(){
- try{localStorage.setItem('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题]}))}catch(e){}
+ try{localStorage.setItem('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题],streak:连对次数}))}catch(e){}
  $('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
 }
 function renderCats(){
@@ -425,7 +470,7 @@ function show(i){
  if(i<0||i>=列表.length)return;
  索引=i;当前题=列表[i];const q=当前题;
  $('pos').textContent=考试模式?`考试第 ${i+1} / ${列表.length} 题`:`第 ${i+1} / ${列表.length} 题`;
- $('badge').textContent=考试模式?'模拟考试':catName(catOf(q));
+ $('badge').textContent=考试模式?'模拟考试':(重练模式?'错题重练':catName(catOf(q)));
  result.className='result';result.textContent='';
  solution.classList.remove('show','open');solutionBody.innerHTML='';
  let h='';
@@ -476,6 +521,7 @@ function show(i){
 function updateNav(){
  $('prevBtn').disabled=索引<=0;
  $('nextBtn').disabled=索引>=列表.length-1;
+ $('nextBtn').textContent=(重练模式&&索引>=列表.length-1)?'完成重练 ✓':'下题 →';
 }
 function submitChoice(q){
  const selEls=document.querySelectorAll('.opt');
@@ -485,7 +531,7 @@ function submitChoice(q){
  selEls.forEach((o,i)=>{if(i===q.answer)o.classList.add('correct');else if(i===sel)o.classList.add('wrong')});
  record(q,ok);
  result.className='result show '+(ok?'ok':'err');
- result.textContent=(ok?'✅ 回答正确！':'❌ 回答错误。')+'\n\n'+(q.explanation||'');
+  result.textContent=(ok?'✅ 回答正确！':'❌ 回答错误。')+(ok&&连对次数[q.id]===1?'\n🎯 错题连对 1/2 次，再答对一次即可移出错题本':'')+'\n\n'+(q.explanation||'');
  showSolution(q);
  setTimeout(()=>result.scrollIntoView({block:'nearest',behavior:'smooth'}),80);
 }
@@ -500,7 +546,10 @@ function showSolution(q){
 }
 function record(q,ok){
  if(考试模式)return;
- if(ok){答对.add(q.id);错题.delete(q.id)}else{错题.add(q.id)}
+ if(ok){
+   答对.add(q.id);
+   if(错题.has(q.id)){连对次数[q.id]=(连对次数[q.id]||0)+1;if(连对次数[q.id]>=2){错题.delete(q.id);delete 连对次数[q.id]}}
+ }else{错题.add(q.id);连对次数[q.id]=0}
  save();renderGrid();
 }
 function translateError(s){
@@ -562,7 +611,7 @@ async function runCode(q){
  }
  record(q,ok);
  result.className='result show '+(ok?'ok':'err');
- if(ok)result.textContent='✅ 运行正确！\n\n输出：\n'+r.out;
+ if(ok)result.textContent='✅ 运行正确！'+(连对次数[q.id]===1?'\n🎯 错题连对 1/2 次，再答对一次即可移出错题本':'')+'\n\n输出：\n'+r.out;
  else if(!r.ok)result.textContent='❌ 程序出错：\n\n'+translateError(r.err);
  else result.textContent='❌ 输出与标准答案不一致。\n\n你的输出：\n'+r.out+'\n\n标准输出：\n'+q.expectedOutput;
  showSolution(q);
@@ -649,8 +698,13 @@ function examSubmit(auto){
    if(a&&a.ok){答对.add(q.id);错题.delete(q.id)}else{错题.add(q.id)}
  });
  save();
- let html='';
- 考试.题目.forEach((q,i)=>{
+  try{
+    const hist=JSON.parse(localStorage.getItem('xt_history')||'[]');
+    hist.unshift({date:Date.now(),score:score,right:right,total:total,used:used,scope:$('cfgScope').value});
+    localStorage.setItem('xt_history',JSON.stringify(hist.slice(0,20)));
+  }catch(e){}
+  let html='';
+  考试.题目.forEach((q,i)=>{
    const a=考试.作答[q.id];const ok=a&&a.ok;
    const content=q.material?`${esc(q.material)}\n\n${esc(q.stem||'')}`:esc(q.stem||q.raw||'');
    let body=`<pre>${content}</pre>`;
@@ -664,9 +718,49 @@ function examSubmit(auto){
  $('examResult').classList.add('show');
 }
 
+/* ===== 增强功能 ===== */
+function 打开错题设置(){
+ const ws=题库.filter(q=>错题.has(q.id));
+ $('wrongPreview').innerHTML=ws.length?ws.slice(0,50).map(q=>{
+   const txt=(q.stem||q.raw||'').replace(/\n/g,' ').slice(0,60);
+   const st=连对次数[q.id]||0;
+   return `<div class="enh-row"><div class="er-main"><b>${esc(txt)}</b><span>${catName(catOf(q))}${st?` · 连对 ${st}/2`:''}</span></div></div>`;
+ }).join('')+(ws.length>50?`<div class="enh-empty">仅显示前 50 题，共 ${ws.length} 题</div>`:''):'<div class="enh-empty">🎉 错题本是空的，继续加油！</div>';
+ $('wrongStart').disabled=!ws.length;$('wrongSetup').classList.add('show');
+}
+function 开始错题重练(){
+ let ws=题库.filter(q=>错题.has(q.id));
+ if(!$('wrongAll').checked)ws=ws.slice(0,20);
+ if(!ws.length){alert('没有可重练的错题');return}
+ examShuffle(ws);重练模式=true;$('wrongSetup').classList.remove('show');
+ 列表=ws;索引=0;show(0);
+}
+function 结束重练(){重练模式=false;当前分类='all';renderCats();filter();if(列表.length)show(0)}
+function renderHistory(){
+ let hist=[];try{hist=JSON.parse(localStorage.getItem('xt_history')||'[]')}catch(e){}
+ if(!hist.length){$('scoreTrend').innerHTML='';$('historyList').innerHTML='<div class="enh-empty">还没有考试记录，先去模拟考试吧</div>';return}
+ $('scoreTrend').innerHTML=hist.slice(0,10).reverse().map(x=>`<div class="bar" style="height:${Math.max(4,x.score)}%" title="${x.score}分"><span>${x.score}</span></div>`).join('');
+ $('historyList').innerHTML=hist.map(x=>{
+   const d=new Date(x.date);
+   const ds=`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+   return `<div class="hist-item"><div class="hi-score">${x.score>=90?'🎉':x.score>=60?'✅':'💪'} ${x.score}</div><div class="hi-info">答对 ${x.right}/${x.total} · 用时 ${x.used} 分 · ${x.scope==='choice'?'选择题':x.scope==='code'?'编程题':'混合'}</div><div class="hi-date">${ds}</div></div>`;
+ }).join('');
+}
+function 格式化知识点(text){
+ let s=esc(text).replace(/\b(input|print|float|int|elif|else|if|bin|oct|hex|len|append|insert|split|join|return|def|for|while|break|continue)\b|%|\/\/|\//g,m=>`<code>${m}</code>`);
+ return s.replace(/^(\d+)\.\s*/,'<b>$1.</b> ');
+}
+function renderKB(kw){
+ kw=(kw||'').trim().toLowerCase();let html='',group=null,items=[];
+ function flush(){if(!group)return;const hit=items.filter(t=>!kw||t.toLowerCase().includes(kw));
+   if(hit.length)html+=`<details class="kb-group" ${kw?'open':''}><summary>${esc(group)}（${hit.length}）</summary><ul>${hit.map(t=>`<li>${格式化知识点(t)}</li>`).join('')}</ul></details>`;group=null;items=[]}
+ 知识库.forEach(t=>{const m=t.match(/^【(.+)】$/);if(m){flush();group=m[1]}else if(group)items.push(t)});flush();
+ $('kbList').innerHTML=html||'<div class="enh-empty">没有匹配的知识点</div>';
+}
+
 /* 事件 */
 $('prevBtn').onclick=()=>{if(索引>0)show(索引-1)};
-$('nextBtn').onclick=()=>{if(索引<列表.length-1)show(索引+1)};
+$('nextBtn').onclick=()=>{if(重练模式&&索引>=列表.length-1){alert('重练完成！连对2次的题已移出错题本');结束重练();return}if(索引<列表.length-1)show(索引+1)};
 $('listBtn').onclick=()=>{$('drawer').classList.add('show');renderGrid()};
 $('drawerClose').onclick=()=>$('drawer').classList.remove('show');
 $('drawer').onclick=e=>{if(e.target===$('drawer'))$('drawer').classList.remove('show')};
@@ -676,6 +770,18 @@ $('showAll').onclick=()=>{只看错题=false;$('filterWrong').classList.remove('
 $('randomBtn').onclick=()=>{随机模式=!随机模式;$('randomBtn').classList.toggle('on',随机模式);filter();if(列表.length)show(0)};
 $('wrongBtn').onclick=()=>{只看错题=!只看错题;$('wrongBtn').classList.toggle('on',只看错题);filter();if(列表.length)show(0)};
 $('examBtn').onclick=()=>{$('examSetup').classList.add('show')};
+$('wrongPracticeBtn').onclick=打开错题设置;
+$('wrongSetupCancel').onclick=()=>$('wrongSetup').classList.remove('show');
+$('wrongSetup').onclick=e=>{if(e.target===$('wrongSetup'))$('wrongSetup').classList.remove('show')};
+$('wrongStart').onclick=开始错题重练;
+$('historyBtn').onclick=()=>{renderHistory();$('historyPanel').classList.add('show')};
+$('historyClose').onclick=()=>$('historyPanel').classList.remove('show');
+$('historyPanel').onclick=e=>{if(e.target===$('historyPanel'))$('historyPanel').classList.remove('show')};
+$('historyClear').onclick=()=>{if(confirm('确定清空所有考试记录吗？')){localStorage.removeItem('xt_history');renderHistory()}};
+$('kbBtn').onclick=()=>{renderKB('');$('kbPanel').classList.add('show')};
+$('kbClose').onclick=()=>$('kbPanel').classList.remove('show');
+$('kbPanel').onclick=e=>{if(e.target===$('kbPanel'))$('kbPanel').classList.remove('show')};
+$('kbSearch').addEventListener('input',e=>renderKB(e.target.value));
 $('examSetupCancel').onclick=()=>$('examSetup').classList.remove('show');
 $('examSetup').onclick=e=>{if(e.target===$('examSetup'))$('examSetup').classList.remove('show')};
 $('presetRow').querySelectorAll('button').forEach(b=>b.onclick=()=>{
@@ -697,6 +803,7 @@ $('examQuit').onclick=()=>{if(confirm('退出将放弃本次考试成绩，确�
 }};
 $('examGridBtn').onclick=()=>$('drawer').classList.add('show');
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
+$('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;
 $('themeBtn').onclick=()=>{
  const dark=document.documentElement.dataset.theme==='dark';
  document.documentElement.dataset.theme=dark?'light':'dark';

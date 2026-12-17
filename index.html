@@ -76,6 +76,13 @@ button{cursor:pointer}
 .paper-score{font-weight:800;font-size:1rem}
 .diff-star{color:#f59e0b;font-size:.7rem;letter-spacing:-1px}
 .score-tag{background:#fef3c7;color:#92400e;border-radius:10px;padding:2px 9px;font-size:.72rem;font-weight:700;margin-left:6px}
+/* exam isolation */
+.exam-mode .cats,.exam-mode .chapter-bar,.exam-mode .sort-bar,
+.exam-mode .qmeta .chip-btn,
+.exam-mode .bottombar #prevBtn,.exam-mode .bottombar #listBtn,.exam-mode .bottombar #nextBtn,
+.exam-mode .apk-btn{display:none!important}
+.exam-mode .bottombar #actionBtn{flex:1}
+.exam-mode .exam-bar{display:flex!important}
 /* 分类：横向滚动 chips */
 .cats{
  position:sticky;top:0;z-index:29;display:flex;gap:7px;overflow-x:auto;
@@ -361,7 +368,7 @@ textarea.editor.lg{font-size:17px}
     <span class="eb-p" id="examProgress">0 / 0</span>
     <button id="examGridBtn">📋 答题卡</button>
     <button class="submit" id="examSubmit">✅ 交卷</button>
-    <button class="danger" id="examQuit">退出</button>
+    <button class="danger" id="examQuit">🚪 退出考试</button>
   </div>
   <div class="card" id="qArea">
   <div class="skeleton" id="skeleton">
@@ -807,10 +814,11 @@ function examStart(){
  if(!qs.length){alert('题库为空，无法开始考试');return}
  考试={题目:qs,作答:{},截止:Date.now()+mins*60000,开始:Date.now(),已提交:false,时长:mins};
  考试模式=true;
+ document.body.classList.add('exam-mode');
  $('examSetup').classList.remove('show');
  $('examBar').classList.remove('hidden');
  $('cats').classList.add('hidden');
- $('examBtn').classList.add('hidden');
+ $('examBtn').style.display='none';
  $('listBtn').textContent='📋 答题卡';
  列表=qs; 索引=0; show(0);
  更新考试进度();
@@ -837,7 +845,7 @@ function examSubmit(auto){
    const done=Object.keys(考试.作答).length;
    if(done<考试.题目.length&&!confirm(`还有 ${考试.题目.length-done} 题未作答，确定交卷吗？`))return;
  }
- 考试.已提交=true;clearInterval(考试计时);
+ 考试.已提交=true;clearInterval(考试计时);document.body.classList.remove('exam-mode');
  const right=Object.values(考试.作答).filter(x=>x.ok).length;
  const total=考试.题目.length;
  const score=Math.round(right/total*100);
@@ -1028,11 +1036,18 @@ $('scopeRow').querySelectorAll('button').forEach(b=>b.onclick=()=>{
 $('cfgScope').onchange=e=>{$('scopeRow').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.s===e.target.value))};
 $('examStart').onclick=examStart;
 $('examSubmit').onclick=()=>examSubmit(false);
-$('examQuit').onclick=()=>{if(confirm('退出将放弃本次考试成绩，确定吗？')){
- clearInterval(考试计时);考试=null;考试模式=false;
- $('examBar').classList.add('hidden');$('cats').classList.remove('hidden');$('examBtn').classList.remove('hidden');
- $('listBtn').textContent='📋 列表';当前分类='all';renderCats();filter();if(列表.length)show(0);
-}};
+function 退出考试(){
+ if(!confirm('确定退出考试吗？本次作答将不会保存。'))return;
+ clearInterval(考试计时);
+ 考试=null;考试模式=false;
+ document.body.classList.remove('exam-mode');
+ $('examBar').classList.add('hidden');
+ $('cats').classList.remove('hidden');
+ $('examBtn').style.display='';
+ $('listBtn').textContent='📋 列表';
+ 列表=题库.slice();索引=0;renderCats();renderChapters();filter();if(列表.length)show(0);
+}
+$('examQuit').onclick=退出考试;
 $('examGridBtn').onclick=()=>$('drawer').classList.add('show');
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;

@@ -1,5 +1,5 @@
 /* 学测通关 Service Worker：静态资源 + 题库 + 知识库离线缓存 */
-const CACHE = 'xuetong-v1';
+const CACHE = 'xuetong-v2';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './data/all_bank.json', './data/knowledge.json', './data/bank.json',
@@ -9,11 +9,16 @@ const CORE = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE).catch(() => {})).then(() => self.skipWaiting()));
+  // 首屏只缓存小而关键的页面资源；题库/知识库/Skulpt 等大文件交给 activate 后台预缓存，避免抢占首次加载带宽
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./','./index.html','./manifest.webmanifest']).catch(()=>{})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()).then(() => {
+    // 后台逐项预缓存大文件，失败不影响已缓存内容
+    const BIG = ['./data/all_bank.json','./data/knowledge.json','./data/bank.json','./vendor/skulpt.min.js','./vendor/skulpt-stdlib.js','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-192.png','./icons/icon-maskable-512.png'];
+    caches.open(CACHE).then(c => Promise.allSettled(BIG.map(u => c.add(u))));
+  }));
 });
 
 self.addEventListener('fetch', e => {

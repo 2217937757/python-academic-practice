@@ -2,6 +2,14 @@
 
 面向**江苏省普通高中学业水平合格性考试（信息技术）**的全题型练习静态网站。基于 GitHub Pages 部署，无需后端，打开即用。
 
+## 📥 下载 Android App（APK）
+
+**[点击这里直接下载 APK 安装包](https://github.com/2217937757/python-academic-practice/raw/main/%E5%AD%A6%E6%B5%8B%E9%80%9A%E5%85%B3.apk)**（约 0.5 MB）
+
+下载到安卓手机后点击安装（需允许"安装未知来源应用"）。APK 内置全部 2148 题和 Python 运行环境，完全离线可用，数据持久化在手机本机。
+
+> 也可直接访问在线网页版：**https://2217937757.github.io/python-academic-practice/**
+
 ## ✨ 功能特性
 
 - **2100+ 道题，覆盖全部题型**：

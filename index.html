@@ -752,27 +752,53 @@ function builtinRead(x){
  }
  return Sk.builtinFiles['files'][x];
 }
-function runSkulpt(code,mocks){
- return new Promise(res=>{
-  let out='',idx=0;
-  function inp(p){const v=idx<mocks.length?mocks[idx++]:'';out+=(p||'')+v+'\n';return v}
-  Sk.configure({output:t=>out+=t,read:builtinRead,inputfun:inp,inputfunTakesPrompt:true,__future__:Sk.python3});
-  Sk.misceval.asyncToPromise(()=>Sk.importMainWithBody('<stdin>',false,code,true))
-   .then(()=>res({ok:true,out:out.trim()||'(无输出)'}))
-   .catch(e=>res({ok:false,err:String(e)}));
+// 等待 Skulpt 就绪（CDN 慢/失败时明确提示，避免卡死）
+function ensureSkulpt(){
+ if(window.Sk&&Sk.misceval&&Sk.importMainWithBody)return Promise.resolve(true);
+ if(window.__skulptFailed)return Promise.reject(new Error('Python 运行环境未加载，请检查网络后刷新页面重试'));
+ return new Promise((resolve,reject)=>{
+   let n=0;
+   const t=setInterval(()=>{
+     if(window.Sk&&Sk.misceval&&Sk.importMainWithBody){clearInterval(t);clearTimeout(to);resolve(true)}
+     else if(++n>60){clearInterval(t);clearTimeout(to);window.__skulptFailed=true;reject(new Error('Python 运行环境加载超时，请刷新页面重试'))}
+   },200);
+   const to=setTimeout(()=>{clearInterval(t);window.__skulptFailed=true;reject(new Error('Python 运行环境加载超时，请刷新页面重试'))},13000);
  });
+}
+function runSkulpt(code,mocks){
+  return ensureSkulpt().then(()=>new Promise(res=>{
+   let out='',idx=0,done=false;
+   function finish(v){if(!done){done=true;clearTimeout(to);res(v)}}
+   function inp(p){const v=idx<mocks.length?mocks[idx++]:'';out+=(p||'')+v+'\n';return v}
+   const to=setTimeout(()=>finish({ok:false,err:'TimeoutError: 程序运行超时（可能死循环）'}),15000);
+   try{
+     Sk.configure({output:t=>out+=t,read:builtinRead,inputfun:inp,inputfunTakesPrompt:true,__future__:Sk.python3});
+     const p=Sk.misceval.asyncToPromise(()=>Sk.importMainWithBody('<stdin>',false,code,true));
+     Promise.resolve(p).then(()=>finish({ok:true,out:out.trim()||'(无输出)'}))
+       .catch(e=>finish({ok:false,err:String(e&&e.message||e)}));
+   }catch(e){finish({ok:false,err:String(e&&e.message||e)})}
+  })).catch(e=>({ok:false,err:String(e&&e.message||e)}));
 }
 async function runCode(q){
  let code,inputs=[];
  if(q.type==='modify'){code=$('editor').value}
  else{
   inputs=Array.from(qArea.querySelectorAll('.fill-input')).map(i=>i.value.trim());
+   if(inputs.some(a=>a==='')){
+     result.className='result show err';
+     result.textContent='⚠️ 还有空格没有填写，请填完所有下划线后再运行。';
+     setTimeout(()=>result.scrollIntoView({block:'nearest',behavior:'smooth'}),80);
+     return;
+   }
   code=q.raw;inputs.forEach(a=>{code=code.replace('____',a)});
  }
  const mocks=(q.mockInputs||'').split(',').map(s=>s.trim()).filter(s=>s);
+  if(!code||!code.trim()){result.className='result show err';result.textContent='⚠️ 代码为空，请先作答再运行。';return}
  $('actionBtn').disabled=true;$('actionBtn').textContent='⏳ 运行中…';
- const r=await runSkulpt(code,mocks);
- $('actionBtn').disabled=false;$('actionBtn').textContent='▶ 运行并验证';
+  let r;
+  try{r=await runSkulpt(code,mocks)}
+  catch(e){r={ok:false,err:String(e&&e.message||e)}}
+  finally{$('actionBtn').disabled=false;$('actionBtn').textContent='▶ 运行并验证'}
  const norm=s=>String(s||'').replace(/\r\n/g,'\n').trim();
  let ok=r.ok;if(ok&&q.expectedOutput)ok=norm(r.out)===norm(q.expectedOutput);
  if(考试模式){

@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1e3a8a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="学测通关">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="description" content="江苏学业水平合格性考试信息技术练习平台：2148题，全题型覆盖，含答案解析。">
 <title>学测通关 · 江苏信息技术练习平台</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
@@ -221,6 +226,19 @@ textarea.editor.lg{font-size:17px}
 @media(min-width:861px){.exam-bar{top:84px}}
 @media(max-width:400px){.exam-bar{padding:7px 10px;gap:6px}.exam-bar button{padding:6px 9px}}
 
+/* PWA */
+.install-bar{display:none;position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:40;
+ background:linear-gradient(120deg,#0f766e,#0d9488);color:#fff;border-radius:14px;padding:11px 14px;
+ align-items:center;gap:10px;box-shadow:0 8px 24px rgba(15,118,110,.4)}
+.install-bar.show{display:flex}
+.install-bar b{flex:1;font-size:.86rem}
+.install-bar button{padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.18);color:#fff;font-size:.8rem}
+.install-bar button.install{background:#fff;color:#0f766e;border-color:#fff;font-weight:700}
+.offline-tip{display:none;position:fixed;top:0;left:0;right:0;z-index:60;background:#dc2626;color:#fff;text-align:center;padding:6px;font-size:.8rem}
+.offline-tip.show{display:block}
+.data-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.data-row button{flex:1;min-width:110px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:.82rem}
+@media(min-width:861px){.install-bar{left:auto;right:20px;bottom:20px;width:400px}}
 /* 增强 */
 .enh-btn{padding:9px 11px;font-size:.8rem}
 .enh-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
@@ -262,6 +280,8 @@ textarea.editor.lg{font-size:17px}
 </head>
 <body>
 
+<div class="offline-tip" id="offlineTip">⚠️ 当前离线，数据保存在本机，题库可正常使用</div>
+
 <header class="topbar">
   <div class="brand">
     <h1>📘 学测通关 · 江苏信息技术</h1>
@@ -287,6 +307,7 @@ textarea.editor.lg{font-size:17px}
     <button class="chip-btn enh-btn" id="wrongPracticeBtn">🔁 错题重练</button>
     <button class="chip-btn enh-btn" id="historyBtn">📈 考试记录</button>
     <button class="chip-btn enh-btn" id="kbBtn">📚 知识库</button>
+    <button class="chip-btn enh-btn" id="dataBtn">💾 数据</button>
   </div>
   <div class="exam-bar hidden" id="examBar">
     <span class="eb-t" id="examTimer">00:00</span>
@@ -302,6 +323,12 @@ textarea.editor.lg{font-size:17px}
     <div class="body" id="solutionBody"></div>
   </details>
 </main>
+
+<div class="install-bar" id="installBar">
+ <b>📱 添加到主屏幕</b>
+ <button id="installBtn" class="install">安装</button>
+ <button id="installClose">关闭</button>
+</div>
 
 <div class="bottombar">
   <button id="prevBtn" title="上一题">← 上题</button>
@@ -335,6 +362,21 @@ textarea.editor.lg{font-size:17px}
  <div class="trend" id="scoreTrend"></div><div class="enh-list" id="historyList"></div>
  <button class="cancel" id="historyClear">清空考试记录</button><button class="cancel" id="historyClose">关闭</button>
 </div></div>
+<!-- 数据管理 -->
+<div class="mask" id="dataPanel"><div class="panel">
+ <h2>💾 数据管理</h2>
+ <p class="sub">你的答题进度、考试记录、错题本都保存在本机浏览器。建议定期导出备份，换手机时可导入恢复。</p>
+ <div class="enh-row"><div class="er-main"><b>答题进度</b><span id="dataProgress">-</span></div></div>
+ <div class="enh-row"><div class="er-main"><b>考试记录</b><span id="dataHistory">-</span></div></div>
+ <div class="enh-row"><div class="er-main"><b>错题本 / 连对</b><span id="dataWrong">-</span></div></div>
+ <div class="data-row">
+   <button id="exportData">⬇️ 导出备份</button>
+   <button id="importData">⬆️ 导入备份</button>
+ </div>
+ <input type="file" id="importFile" accept=".json" class="hidden">
+ <button class="cancel" id="dataClose">关闭</button>
+</div></div>
+
 <!-- 知识库 -->
 <div class="mask" id="kbPanel"><div class="panel" style="max-width:640px">
  <h2>📚 学业水平知识库</h2><p class="sub">来自《信息技术小高考秘籍》，共 114 条 · 点分类展开</p>
@@ -804,12 +846,70 @@ $('examQuit').onclick=()=>{if(confirm('退出将放弃本次考试成绩，确�
 $('examGridBtn').onclick=()=>$('drawer').classList.add('show');
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;
+$('installBtn').onclick=async()=>{
+ if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installBar').classList.remove('show')}
+ else alert('安装方式：浏览器菜单 → 添加到主屏幕 / 安装应用');
+};
+$('installClose').onclick=()=>{$('installBar').classList.remove('show');localStorage.setItem('xt_installed','1')};
+$('dataBtn').onclick=()=>{刷新数据面板();$('dataPanel').classList.add('show')};
+$('dataClose').onclick=()=>$('dataPanel').classList.remove('show');
+$('dataPanel').onclick=e=>{if(e.target===$('dataPanel'))$('dataPanel').classList.remove('show')};
+$('exportData').onclick=导出数据;
+$('importData').onclick=()=>$('importFile').click();
+$('importFile').onchange=e=>{if(e.target.files[0])导入数据(e.target.files[0])};
 $('themeBtn').onclick=()=>{
  const dark=document.documentElement.dataset.theme==='dark';
  document.documentElement.dataset.theme=dark?'light':'dark';
  $('themeBtn').textContent=dark?'🌙':'☀️';
  try{localStorage.setItem('xt_theme',dark?'light':'dark')}catch(e){}
 };
+/* ===== PWA ===== */
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;
+  if(!localStorage.getItem('xt_installed'))setTimeout(()=>$('installBar').classList.add('show'),2500)});
+window.addEventListener('appinstalled',()=>{localStorage.setItem('xt_installed','1');$('installBar').classList.remove('show')});
+function updateOnline(){ $('offlineTip').classList.toggle('show',!navigator.onLine) }
+window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);updateOnline();
+
+/* ===== 数据持久化管理 ===== */
+function 刷新数据面板(){
+ let hist=[];try{hist=JSON.parse(localStorage.getItem('xt_history')||'[]')}catch(e){}
+ $('dataProgress').textContent=`已答对 ${答对.size} 题`;
+ $('dataHistory').textContent=`${hist.length} 次考试记录`;
+ $('dataWrong').textContent=`${错题.size} 道错题，${Object.keys(连对次数).length} 道正在连对`;
+}
+function 导出数据(){
+ const payload={app:'xuetong',version:1,exported:Date.now(),
+   progress:{done:[...答对],wrong:[...错题],streak:连对次数},
+   history:JSON.parse(localStorage.getItem('xt_history')||'[]'),
+   theme:localStorage.getItem('xt_theme')||'light'};
+ const b=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);
+ a.download=`学测通关_数据备份_${new Date().toISOString().slice(0,10)}.json`;a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function 导入数据(file){
+ const r=new FileReader();
+ r.onload=ev=>{
+   try{
+     const d=JSON.parse(ev.target.result);
+     if(!d.progress)throw 0;
+     答对=new Set(d.progress.done||[]);错题=new Set(d.progress.wrong||[]);连对次数=d.progress.streak||{};
+     if(d.history)localStorage.setItem('xt_history',JSON.stringify(d.history));
+     if(d.theme){localStorage.setItem('xt_theme',d.theme);if(d.theme==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}
+     save();renderCats();filter();if(列表.length)show(0);刷新数据面板();
+     alert('数据导入成功！');
+   }catch(e){alert('导入失败：文件格式不正确')}
+   $('importFile').value='';
+ };
+ r.readAsText(file);
+}
+// 快捷键入口（?go=exam / ?go=wrong）
+const go=new URLSearchParams(location.search).get('go');
+if(go==='exam')setTimeout(()=>$('examSetup').classList.add('show'),600);
+if(go==='wrong')setTimeout(打开错题设置,600);
+
 init();
 })();
 </script>

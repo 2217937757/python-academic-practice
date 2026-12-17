@@ -12,7 +12,11 @@
    "运算设备"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】GPS采集位置数据并上传，属于数据采集（输入）环节。"
+  "explanation": "【答案】A\n【解析】GPS采集位置数据并上传，属于数据采集（输入）环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_002",
@@ -27,7 +31,11 @@
    "数据打印"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】对采集到的路况数据进行分析处理，才能预测到站时间。"
+  "explanation": "【答案】B\n【解析】对采集到的路况数据进行分析处理，才能预测到站时间。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_003",
@@ -42,7 +50,11 @@
    "采集设备"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】电子屏用于显示信息，属于输出设备。"
+  "explanation": "【答案】C\n【解析】电子屏用于显示信息，属于输出设备。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_004",
@@ -57,7 +69,11 @@
    "数据存储与管理"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据库用于存储和管理大量车辆数据，支持查询与调度。"
+  "explanation": "【答案】D\n【解析】数据库用于存储和管理大量车辆数据，支持查询与调度。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_005",
@@ -72,7 +88,11 @@
    "数据加密"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】读卡器读取卡内数据属于数据采集与识别环节。"
+  "explanation": "【答案】A\n【解析】读卡器读取卡内数据属于数据采集与识别环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_006",
@@ -87,7 +107,11 @@
    "播放语音"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】地磁传感器用于检测并采集车流量数据。"
+  "explanation": "【答案】B\n【解析】地磁传感器用于检测并采集车流量数据。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_007",
@@ -102,7 +126,11 @@
    "数据备份"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】车牌识别属于人工智能中的图像（模式）识别应用。"
+  "explanation": "【答案】C\n【解析】车牌识别属于人工智能中的图像（模式）识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_008",
@@ -117,7 +145,11 @@
    "射频识别（RFID）"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】ETC利用射频识别（RFID）技术自动识别车辆电子标签。"
+  "explanation": "【答案】D\n【解析】ETC利用射频识别（RFID）技术自动识别车辆电子标签。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_009",
@@ -132,7 +164,11 @@
    "显示器"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】位置数据需通过网络通信上传到服务器，供APP查询。"
+  "explanation": "【答案】A\n【解析】位置数据需通过网络通信上传到服务器，供APP查询。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_010",
@@ -147,7 +183,11 @@
    "数据加密"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】对海量数据进行分析挖掘可支持交通决策优化。"
+  "explanation": "【答案】B\n【解析】对海量数据进行分析挖掘可支持交通决策优化。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_011",
@@ -162,7 +202,11 @@
    "U盘存储"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】导航依靠网络获取路况数据并结合定位服务规划路线。"
+  "explanation": "【答案】C\n【解析】导航依靠网络获取路况数据并结合定位服务规划路线。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_012",
@@ -177,7 +221,11 @@
    "控制输出"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】根据分析结果控制信号灯变换，属于控制/输出环节。"
+  "explanation": "【答案】D\n【解析】根据分析结果控制信号灯变换，属于控制/输出环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_013",
@@ -192,7 +240,11 @@
    "音箱"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】大量结构化记录由数据库进行存储与管理。"
+  "explanation": "【答案】A\n【解析】大量结构化记录由数据库进行存储与管理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_014",
@@ -207,7 +259,11 @@
    "运算设备"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】显示屏用于向用户输出信息，属于输出设备。"
+  "explanation": "【答案】B\n【解析】显示屏用于向用户输出信息，属于输出设备。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_015",
@@ -222,7 +278,11 @@
    "复制"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】预警建立在对数据进行分析和预测的基础上。"
+  "explanation": "【答案】C\n【解析】预警建立在对数据进行分析和预测的基础上。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_016",
@@ -237,7 +297,11 @@
    "数据通信与共享"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】网络实现数据通信与共享，使地图信息得以及时更新。"
+  "explanation": "【答案】D\n【解析】网络实现数据通信与共享，使地图信息得以及时更新。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_017",
@@ -252,7 +316,11 @@
    "网络协议"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】经纬度是系统采集和处理的数据信息。"
+  "explanation": "【答案】A\n【解析】经纬度是系统采集和处理的数据信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_018",
@@ -267,7 +335,11 @@
    "装饰作用"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】数据分析结果为城市规划和决策提供科学依据。"
+  "explanation": "【答案】B\n【解析】数据分析结果为城市规划和决策提供科学依据。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_019",
@@ -282,7 +354,11 @@
    "成本与效果无关"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】技术具有两面性，应在效益与成本之间权衡。"
+  "explanation": "【答案】C\n【解析】技术具有两面性，应在效益与成本之间权衡。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_020",
@@ -297,7 +373,11 @@
    "保护个人隐私与数据安全"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】收集使用个人数据应保护隐私与数据安全，合法合规。"
+  "explanation": "【答案】D\n【解析】收集使用个人数据应保护隐私与数据安全，合法合规。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_021",
@@ -312,7 +392,11 @@
    "音箱"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】病历等大量数据由数据库存储管理，便于查询。"
+  "explanation": "【答案】A\n【解析】病历等大量数据由数据库存储管理，便于查询。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_022",
@@ -327,7 +411,11 @@
    "显示器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】心率监测依靠传感器采集人体生理数据。"
+  "explanation": "【答案】B\n【解析】心率监测依靠传感器采集人体生理数据。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_023",
@@ -342,7 +430,11 @@
    "文字处理"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】医学影像分析属于人工智能图像识别应用。"
+  "explanation": "【答案】C\n【解析】医学影像分析属于人工智能图像识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_024",
@@ -357,7 +449,11 @@
    "网络通信技术"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】远程会诊依赖网络通信实现异地实时交流。"
+  "explanation": "【答案】D\n【解析】远程会诊依赖网络通信实现异地实时交流。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_025",
@@ -372,7 +468,11 @@
    "运算服务器"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】挂号机接受用户操作与信息输入，属于交互输入终端。"
+  "explanation": "【答案】A\n【解析】挂号机接受用户操作与信息输入，属于交互输入终端。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_026",
@@ -387,7 +487,11 @@
    "数据输入"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】报警是把处理结果输出给用户，属于信息输出环节。"
+  "explanation": "【答案】B\n【解析】报警是把处理结果输出给用户，属于信息输出环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_027",
@@ -402,7 +506,11 @@
    "增加错误率"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】信息系统自动处理能提高准确性与效率。"
+  "explanation": "【答案】C\n【解析】信息系统自动处理能提高准确性与效率。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_028",
@@ -417,7 +525,11 @@
    "加密存储并限制访问"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】敏感医疗数据应加密存储并严格限制访问权限。"
+  "explanation": "【答案】D\n【解析】敏感医疗数据应加密存储并严格限制访问权限。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_029",
@@ -432,7 +544,11 @@
    "网络"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】长期积累的健康数据是有价值的数据资源。"
+  "explanation": "【答案】A\n【解析】长期积累的健康数据是有价值的数据资源。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_030",
@@ -447,7 +563,11 @@
    "口头传达"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】自动配药依靠自动化设备与信息系统协同工作。"
+  "explanation": "【答案】B\n【解析】自动配药依靠自动化设备与信息系统协同工作。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_031",
@@ -462,7 +582,11 @@
    "没有任何价值"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】AI可辅助医疗，但复杂情况仍需专业医生判断。"
+  "explanation": "【答案】C\n【解析】AI可辅助医疗，但复杂情况仍需专业医生判断。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_032",
@@ -477,7 +601,11 @@
    "防止数据丢失，保障安全"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】备份是为防止数据丢失、保障数据安全的重要措施。"
+  "explanation": "【答案】D\n【解析】备份是为防止数据丢失、保障数据安全的重要措施。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_033",
@@ -492,7 +620,11 @@
    "数据加密"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】向用户推送结果属于信息输出环节。"
+  "explanation": "【答案】A\n【解析】向用户推送结果属于信息输出环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_034",
@@ -507,7 +639,11 @@
    "信息删除"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】现场录入信息属于信息输入环节。"
+  "explanation": "【答案】B\n【解析】现场录入信息属于信息输入环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_035",
@@ -522,7 +658,11 @@
    "音箱"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】跨机构共享需要网络传输与数据库支持。"
+  "explanation": "【答案】C\n【解析】跨机构共享需要网络传输与数据库支持。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_036",
@@ -537,7 +677,11 @@
    "输出设备"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】显示结果属于输出设备的功能。"
+  "explanation": "【答案】D\n【解析】显示结果属于输出设备的功能。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 2,
+  "score": 20
  },
  {
   "id": "zh2_037",
@@ -552,7 +696,11 @@
    "数据打印"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】对海量病例进行分析属于大数据价值挖掘。"
+  "explanation": "【答案】A\n【解析】对海量病例进行分析属于大数据价值挖掘。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_038",
@@ -567,7 +715,11 @@
    "鼓励抢号"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应通过加强监管和技术手段防范漏洞，而非因噎废食。"
+  "explanation": "【答案】B\n【解析】应通过加强监管和技术手段防范漏洞，而非因噎废食。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_039",
@@ -582,7 +734,11 @@
    "设置访问权限"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】随意泄露信息违反隐私保护要求，是不应采取的做法。"
+  "explanation": "【答案】C\n【解析】随意泄露信息违反隐私保护要求，是不应采取的做法。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_040",
@@ -597,7 +753,11 @@
    "保密性、完整性与可用性"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据传输应保证保密性、完整性和可用性。"
+  "explanation": "【答案】D\n【解析】数据传输应保证保密性、完整性和可用性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_041",
@@ -612,7 +772,11 @@
    "显示设备"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】传感器用于采集环境数据，属于数据采集设备。"
+  "explanation": "【答案】A\n【解析】传感器用于采集环境数据，属于数据采集设备。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_042",
@@ -627,7 +791,11 @@
    "数据输入"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】根据数据控制灌溉设备属于输出与控制环节。"
+  "explanation": "【答案】C\n【解析】根据数据控制灌溉设备属于输出与控制环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_043",
@@ -642,7 +810,11 @@
    "数据备份"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】通过图像分析作物长势属于图像识别应用。"
+  "explanation": "【答案】C\n【解析】通过图像分析作物长势属于图像识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_044",
@@ -657,7 +829,11 @@
    "互联网平台"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】互联网电商平台突破地域限制，扩大销售范围。"
+  "explanation": "【答案】D\n【解析】互联网电商平台突破地域限制，扩大销售范围。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_045",
@@ -672,7 +848,11 @@
    "打印输出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】电子耳标利用RFID技术自动识别身份。"
+  "explanation": "【答案】A\n【解析】电子耳标利用RFID技术自动识别身份。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_046",
@@ -687,7 +867,11 @@
    "人工翻书"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】专家系统依据知识库和推理机制给出决策建议。"
+  "explanation": "【答案】B\n【解析】专家系统依据知识库和推理机制给出决策建议。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_047",
@@ -702,7 +886,11 @@
    "存储价值"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】气象信息为农事安排提供决策支持。"
+  "explanation": "【答案】C\n【解析】气象信息为农事安排提供决策支持。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_048",
@@ -717,7 +905,11 @@
    "网络通信"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据上传云平台依靠网络通信实现。"
+  "explanation": "【答案】D\n【解析】数据上传云平台依靠网络通信实现。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_049",
@@ -732,7 +924,11 @@
    "存储设备"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】补光灯执行控制指令，属于输出/执行设备。"
+  "explanation": "【答案】A\n【解析】补光灯执行控制指令，属于输出/执行设备。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_050",
@@ -747,7 +943,11 @@
    "仅加密"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】APP提供信息查询与展示，方便远程管理。"
+  "explanation": "【答案】B\n【解析】APP提供信息查询与展示，方便远程管理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_051",
@@ -762,7 +962,11 @@
    "减少光照"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】数据库便于对大量农业数据进行管理与查询。"
+  "explanation": "【答案】C\n【解析】数据库便于对大量农业数据进行管理与查询。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_052",
@@ -777,7 +981,11 @@
    "要结合成本效益合理应用"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应综合考虑成本与效益，合理应用智慧农业技术。"
+  "explanation": "【答案】D\n【解析】应综合考虑成本与效益，合理应用智慧农业技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_053",
@@ -792,7 +1000,11 @@
    "数据备份"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】识别叶片病害属于图像识别应用。"
+  "explanation": "【答案】A\n【解析】识别叶片病害属于图像识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_054",
@@ -807,7 +1019,11 @@
    "完全保密"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】溯源系统让产品信息可追溯、更透明。"
+  "explanation": "【答案】B\n【解析】溯源系统让产品信息可追溯、更透明。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_055",
@@ -822,7 +1038,11 @@
    "数据输入"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】按设定自动投喂属于自动控制应用。"
+  "explanation": "【答案】C\n【解析】按设定自动投喂属于自动控制应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_056",
@@ -837,7 +1057,11 @@
    "输出信息"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】报警是系统向外输出的信息。"
+  "explanation": "【答案】D\n【解析】报警是系统向外输出的信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_057",
@@ -852,7 +1076,11 @@
    "声音播放"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】基于历史数据的分析可用于预测。"
+  "explanation": "【答案】A\n【解析】基于历史数据的分析可用于预测。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_058",
@@ -867,7 +1095,11 @@
    "计算器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】直播带货依赖互联网与移动通信技术。"
+  "explanation": "【答案】B\n【解析】直播带货依赖互联网与移动通信技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_059",
@@ -882,7 +1114,11 @@
    "随意丢弃设备"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】智能设备依赖配套设施，需保障电力与网络稳定。"
+  "explanation": "【答案】C\n【解析】智能设备依赖配套设施，需保障电力与网络稳定。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_060",
@@ -897,7 +1133,11 @@
    "宝贵的数据资源"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】长期积累的数据可用于分析改进，是宝贵数据资源。"
+  "explanation": "【答案】D\n【解析】长期积累的数据可用于分析改进，是宝贵数据资源。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_061",
@@ -912,7 +1152,11 @@
    "键盘"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】直播授课依靠网络通信实时传输音视频。"
+  "explanation": "【答案】A\n【解析】直播授课依靠网络通信实时传输音视频。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_062",
@@ -927,7 +1171,11 @@
    "纸质档案"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】平台依靠数据库存储成绩并进行处理生成报告。"
+  "explanation": "【答案】B\n【解析】平台依靠数据库存储成绩并进行处理生成报告。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_063",
@@ -942,7 +1190,11 @@
    "数据备份"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】作文批改涉及文字理解，属于自然语言处理应用。"
+  "explanation": "【答案】C\n【解析】作文批改涉及文字理解，属于自然语言处理应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_064",
@@ -957,7 +1209,11 @@
    "信息输出"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】反馈结果属于信息输出环节。"
+  "explanation": "【答案】D\n【解析】反馈结果属于信息输出环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_065",
@@ -972,7 +1228,11 @@
    "音箱"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】海量课程资源由服务器和数据库存储管理。"
+  "explanation": "【答案】A\n【解析】海量课程资源由服务器和数据库存储管理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_066",
@@ -987,7 +1247,11 @@
    "无法互动"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】在线教育实现优质资源共享，突破时空限制。"
+  "explanation": "【答案】B\n【解析】在线教育实现优质资源共享，突破时空限制。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_067",
@@ -1002,7 +1266,11 @@
    "随意公开密码"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】设置强密码并开启身份验证可提升账号安全。"
+  "explanation": "【答案】C\n【解析】设置强密码并开启身份验证可提升账号安全。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_068",
@@ -1017,7 +1285,11 @@
    "对用户数据分析"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】个性化推荐建立在对用户学习数据分析的基础上。"
+  "explanation": "【答案】D\n【解析】个性化推荐建立在对用户学习数据分析的基础上。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_069",
@@ -1032,7 +1304,11 @@
    "无视版权声明"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】应尊重知识产权，合法合规使用网络资源。"
+  "explanation": "【答案】A\n【解析】应尊重知识产权，合法合规使用网络资源。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_070",
@@ -1047,7 +1323,11 @@
    "增加错误"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】自动判分体现信息系统的自动化处理能力。"
+  "explanation": "【答案】B\n【解析】自动判分体现信息系统的自动化处理能力。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_071",
@@ -1062,7 +1342,11 @@
    "无法实现学习"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】在线教育灵活但也要求学生自律，存在一定局限。"
+  "explanation": "【答案】C\n【解析】在线教育灵活但也要求学生自律，存在一定局限。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_072",
@@ -1077,7 +1361,11 @@
    "取消考试"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】回放功能便于学生按需复习巩固，合理安排学习节奏。"
+  "explanation": "【答案】B\n【解析】回放功能便于学生按需复习巩固，合理安排学习节奏。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_073",
@@ -1092,7 +1380,11 @@
    "删除"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】提交作业是把信息输入系统的过程。"
+  "explanation": "【答案】A\n【解析】提交作业是把信息输入系统的过程。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_074",
@@ -1107,7 +1399,11 @@
    "键盘"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】错题的收集与整理依靠数据库存储与管理。"
+  "explanation": "【答案】B\n【解析】错题的收集与整理依靠数据库存储与管理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_075",
@@ -1122,7 +1418,11 @@
    "打印输出"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】口语陪练涉及语音识别与语音合成技术。"
+  "explanation": "【答案】C\n【解析】口语陪练涉及语音识别与语音合成技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_076",
@@ -1137,7 +1437,11 @@
    "网络质量影响学习效果"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】在线学习依赖网络，网络质量直接影响学习效果。"
+  "explanation": "【答案】D\n【解析】在线学习依赖网络，网络质量直接影响学习效果。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_077",
@@ -1152,7 +1456,11 @@
    "数据打印"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】对学习数据进行统计生成报告属于数据处理与分析。"
+  "explanation": "【答案】A\n【解析】对学习数据进行统计生成报告属于数据处理与分析。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_078",
@@ -1167,7 +1475,11 @@
    "限制学习人数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】优质资源共享有助于促进教育公平。"
+  "explanation": "【答案】B\n【解析】优质资源共享有助于促进教育公平。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_079",
@@ -1182,7 +1494,11 @@
    "随意复制传播"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】应尊重知识产权，付费支持、合法使用课程资源。"
+  "explanation": "【答案】C\n【解析】应尊重知识产权，付费支持、合法使用课程资源。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_080",
@@ -1197,7 +1513,11 @@
    "加密存储并限制访问"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】学生个人信息应加密存储并严格限制访问。"
+  "explanation": "【答案】D\n【解析】学生个人信息应加密存储并严格限制访问。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_081",
@@ -1212,7 +1532,11 @@
    "删除"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】下单是把用户信息输入系统的过程。"
+  "explanation": "【答案】A\n【解析】下单是把用户信息输入系统的过程。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_082",
@@ -1227,7 +1551,11 @@
    "纸质信件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】物流查询依靠数据库存储和网络通信实现。"
+  "explanation": "【答案】B\n【解析】物流查询依靠数据库存储和网络通信实现。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_083",
@@ -1242,7 +1570,11 @@
    "数据备份"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】扫码结算利用条码/二维码识别技术自动采集商品信息。"
+  "explanation": "【答案】C\n【解析】扫码结算利用条码/二维码识别技术自动采集商品信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_084",
@@ -1257,7 +1589,11 @@
    "自动化执行设备"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】分拣机器人是自动化执行设备，完成分拣任务。"
+  "explanation": "【答案】D\n【解析】分拣机器人是自动化执行设备，完成分拣任务。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_085",
@@ -1272,7 +1608,11 @@
    "人工随意猜测"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】推荐系统基于对用户行为数据的分析。"
+  "explanation": "【答案】A\n【解析】推荐系统基于对用户行为数据的分析。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_086",
@@ -1287,7 +1627,11 @@
    "不设置任何密码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】加密传输与身份验证是保障支付安全的重要措施。"
+  "explanation": "【答案】B\n【解析】加密传输与身份验证是保障支付安全的重要措施。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_087",
@@ -1302,7 +1646,11 @@
    "强制广告"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】真实的用户评价是可供参考的有价值信息。"
+  "explanation": "【答案】C\n【解析】真实的用户评价是可供参考的有价值信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_088",
@@ -1317,7 +1665,11 @@
    "预测与决策支持作用"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】基于大数据的预测可支持库存与经营决策。"
+  "explanation": "【答案】D\n【解析】基于大数据的预测可支持库存与经营决策。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_089",
@@ -1332,7 +1684,11 @@
    "口头指路"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】无人机配送依靠定位、导航与自动控制技术。"
+  "explanation": "【答案】A\n【解析】无人机配送依靠定位、导航与自动控制技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_090",
@@ -1347,7 +1703,11 @@
    "卖给第三方"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】商家应妥善保管消费者个人信息，防止泄露。"
+  "explanation": "【答案】B\n【解析】商家应妥善保管消费者个人信息，防止泄露。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_091",
@@ -1362,7 +1722,11 @@
    "无法比较价格"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】电子商务突破时空限制，商品选择更丰富。"
+  "explanation": "【答案】C\n【解析】电子商务突破时空限制，商品选择更丰富。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_092",
@@ -1377,7 +1741,11 @@
    "自动交互式信息系统"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】售货机接受输入、处理并输出商品，是自动交互式系统。"
+  "explanation": "【答案】D\n【解析】售货机接受输入、处理并输出商品，是自动交互式系统。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_093",
@@ -1392,7 +1760,11 @@
    "键盘"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】库存数据由数据库存储管理，便于实时更新查询。"
+  "explanation": "【答案】A\n【解析】库存数据由数据库存储管理，便于实时更新查询。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_094",
@@ -1407,7 +1779,11 @@
    "鼓励刷单行为"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应提高辨别能力，识破虚假评价，维护诚信。"
+  "explanation": "【答案】B\n【解析】应提高辨别能力，识破虚假评价，维护诚信。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_095",
@@ -1422,7 +1798,11 @@
    "数据删除"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】传感器监测温度属于数据采集环节。"
+  "explanation": "【答案】C\n【解析】传感器监测温度属于数据采集环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_096",
@@ -1437,7 +1817,11 @@
    "绿色环保与高效"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】电子发票节约资源、提高效率，体现绿色环保。"
+  "explanation": "【答案】D\n【解析】电子发票节约资源、提高效率，体现绿色环保。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_097",
@@ -1452,7 +1836,11 @@
    "打印输出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】自动回答咨询属于自然语言处理应用。"
+  "explanation": "【答案】A\n【解析】自动回答咨询属于自然语言处理应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_098",
@@ -1467,7 +1855,11 @@
    "手工传递"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】系统实现信息共享与流程化管理，提高效率。"
+  "explanation": "【答案】B\n【解析】系统实现信息共享与流程化管理，提高效率。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_099",
@@ -1482,7 +1874,11 @@
    "电报传送"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】直播带货依靠网络音视频技术实时传播。"
+  "explanation": "【答案】C\n【解析】直播带货依靠网络音视频技术实时传播。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_100",
@@ -1497,7 +1893,11 @@
    "推广绿色简约包装"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应推广绿色包装，减少资源浪费和污染。"
+  "explanation": "【答案】D\n【解析】应推广绿色包装，减少资源浪费和污染。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_101",
@@ -1512,7 +1912,11 @@
    "打印输出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】智能音箱依靠语音识别技术理解指令。"
+  "explanation": "【答案】A\n【解析】智能音箱依靠语音识别技术理解指令。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_102",
@@ -1527,7 +1931,11 @@
    "删除环节"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】传感器采集环境数据属于数据采集环节。"
+  "explanation": "【答案】B\n【解析】传感器采集环境数据属于数据采集环节。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_103",
@@ -1542,7 +1950,11 @@
    "网络通信与物联网技术"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】远程控制依靠网络通信和物联网技术实现。"
+  "explanation": "【答案】D\n【解析】远程控制依靠网络通信和物联网技术实现。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_104",
@@ -1557,7 +1969,11 @@
    "生物特征识别技术"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】指纹识别属于生物特征识别技术。"
+  "explanation": "【答案】D\n【解析】指纹识别属于生物特征识别技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_105",
@@ -1572,7 +1988,11 @@
    "显示设备"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】光线传感器采集环境数据，属于输入/采集设备。"
+  "explanation": "【答案】A\n【解析】光线传感器采集环境数据，属于输入/采集设备。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_106",
@@ -1587,7 +2007,11 @@
    "无需通信"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】物联网实现设备之间的互联互通。"
+  "explanation": "【答案】B\n【解析】物联网实现设备之间的互联互通。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_107",
@@ -1602,7 +2026,11 @@
    "数据输入"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】按设定自动开关属于自动控制功能。"
+  "explanation": "【答案】C\n【解析】按设定自动开关属于自动控制功能。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_108",
@@ -1617,7 +2045,11 @@
    "安全防范与监控"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】摄像头用于家庭安全防范与远程监控。"
+  "explanation": "【答案】D\n【解析】摄像头用于家庭安全防范与远程监控。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_109",
@@ -1632,7 +2064,11 @@
    "提高电价"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】掌握用电数据有助于合理安排、节约能源。"
+  "explanation": "【答案】A\n【解析】掌握用电数据有助于合理安排、节约能源。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_110",
@@ -1647,7 +2083,11 @@
    "公开家庭数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应谨慎授权、加强防护，平衡便利与隐私。"
+  "explanation": "【答案】B\n【解析】应谨慎授权、加强防护，平衡便利与隐私。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_111",
@@ -1662,7 +2102,11 @@
    "删除内容"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】光照强度是传感器采集的数据。"
+  "explanation": "【答案】C\n【解析】光照强度是传感器采集的数据。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_112",
@@ -1677,7 +2121,11 @@
    "语音合成技术"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】把文字转换为语音输出依靠语音合成技术。"
+  "explanation": "【答案】D\n【解析】把文字转换为语音输出依靠语音合成技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_113",
@@ -1692,7 +2140,11 @@
    "键盘"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】路由器/网关负责设备组网与数据转发。"
+  "explanation": "【答案】A\n【解析】路由器/网关负责设备组网与数据转发。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_114",
@@ -1707,7 +2159,11 @@
    "采集信息"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】系统向用户发送提醒属于信息输出。"
+  "explanation": "【答案】B\n【解析】系统向用户发送提醒属于信息输出。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_115",
@@ -1722,7 +2178,11 @@
    "增加产品包装"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】统一标准与通信协议有助于设备互联互通。"
+  "explanation": "【答案】C\n【解析】统一标准与通信协议有助于设备互联互通。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_116",
@@ -1737,7 +2197,11 @@
    "定期更换强密码"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】使用并定期更换强密码可提升安全性。"
+  "explanation": "【答案】D\n【解析】使用并定期更换强密码可提升安全性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_117",
@@ -1752,7 +2216,11 @@
    "口头指令"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】扫地机器人依靠传感器感知环境并由算法规划路径。"
+  "explanation": "【答案】A\n【解析】扫地机器人依靠传感器感知环境并由算法规划路径。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_118",
@@ -1767,7 +2235,11 @@
    "人工逐个操作"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】离家模式实现多设备联动控制。"
+  "explanation": "【答案】B\n【解析】离家模式实现多设备联动控制。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_119",
@@ -1782,7 +2254,11 @@
    "普通音箱"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】云端存储依靠网络与云服务器实现。"
+  "explanation": "【答案】C\n【解析】云端存储依靠网络与云服务器实现。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_120",
@@ -1797,7 +2273,11 @@
    "便利但需重视安全与隐私"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应正视其便利性与安全隐私风险，合理使用。"
+  "explanation": "【答案】D\n【解析】应正视其便利性与安全隐私风险，合理使用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_121",
@@ -1812,7 +2292,11 @@
    "数据备份"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】人脸识别属于图像（模式）识别应用。"
+  "explanation": "【答案】A\n【解析】人脸识别属于图像（模式）识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_122",
@@ -1827,7 +2311,11 @@
    "打印输出"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】自动翻译属于人工智能机器翻译应用。"
+  "explanation": "【答案】B\n【解析】自动翻译属于人工智能机器翻译应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_123",
@@ -1842,7 +2330,11 @@
    "人工逐条安排"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】推荐系统基于用户行为数据分析。"
+  "explanation": "【答案】C\n【解析】推荐系统基于用户行为数据分析。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_124",
@@ -1857,7 +2349,11 @@
    "博弈与决策能力"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】下棋体现AI的搜索、博弈与决策能力。"
+  "explanation": "【答案】D\n【解析】下棋体现AI的搜索、博弈与决策能力。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_125",
@@ -1872,7 +2368,11 @@
    "口头导航"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】自动驾驶依靠传感器采集环境信息并由AI算法处理。"
+  "explanation": "【答案】A\n【解析】自动驾驶依靠传感器采集环境信息并由AI算法处理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_126",
@@ -1887,7 +2387,11 @@
    "打印扫描"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】自动生成内容属于人工智能生成（AIGC）技术。"
+  "explanation": "【答案】B\n【解析】自动生成内容属于人工智能生成（AIGC）技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_127",
@@ -1902,7 +2406,11 @@
    "数据打印"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】理解自然语言问题属于自然语言处理应用。"
+  "explanation": "【答案】C\n【解析】理解自然语言问题属于自然语言处理应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_128",
@@ -1917,7 +2425,11 @@
    "结合人工判断审慎对待"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应理性看待AI结果，结合人工判断审慎决策。"
+  "explanation": "【答案】D\n【解析】应理性看待AI结果，结合人工判断审慎决策。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 2,
+  "score": 20
  },
  {
   "id": "zh2_129",
@@ -1932,7 +2444,11 @@
    "口头确认"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】刷脸支付利用人脸这一生物特征进行识别。"
+  "explanation": "【答案】A\n【解析】刷脸支付利用人脸这一生物特征进行识别。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_130",
@@ -1947,7 +2463,11 @@
    "任意随机数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】高质量、大规模的训练数据是模型可靠性的基础。"
+  "explanation": "【答案】B\n【解析】高质量、大规模的训练数据是模型可靠性的基础。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_131",
@@ -1962,7 +2482,11 @@
    "娱乐"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】医学影像分析属于人工智能在医疗领域的应用。"
+  "explanation": "【答案】C\n【解析】医学影像分析属于人工智能在医疗领域的应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_132",
@@ -1977,7 +2501,11 @@
    "趋利避害，加强引导与再培训"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应积极应对，加强引导和技能培训，趋利避害。"
+  "explanation": "【答案】D\n【解析】应积极应对，加强引导和技能培训，趋利避害。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_133",
@@ -1992,7 +2520,11 @@
    "打印输出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】把语音转换为文字理解依靠语音识别技术。"
+  "explanation": "【答案】A\n【解析】把语音转换为文字理解依靠语音识别技术。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_134",
@@ -2007,7 +2539,11 @@
    "数据删除"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】通过摄像头识别垃圾类别属于图像识别应用。"
+  "explanation": "【答案】B\n【解析】通过摄像头识别垃圾类别属于图像识别应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_135",
@@ -2022,7 +2558,11 @@
    "需完善相关法律与规范"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】AI生成内容的版权问题需要法律和规范进一步完善。"
+  "explanation": "【答案】D\n【解析】AI生成内容的版权问题需要法律和规范进一步完善。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_136",
@@ -2037,7 +2577,11 @@
    "提高账户安全性"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】复杂密码更难被破解，可有效提高账户安全性。"
+  "explanation": "【答案】D\n【解析】复杂密码更难被破解，可有效提高账户安全性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_137",
@@ -2052,7 +2596,11 @@
    "输入个人信息"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】陌生链接可能是钓鱼或诈骗链接，应提高警惕不点击。"
+  "explanation": "【答案】A\n【解析】陌生链接可能是钓鱼或诈骗链接，应提高警惕不点击。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_138",
@@ -2067,7 +2615,11 @@
    "公开账号信息"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】公共WiFi不安全，应避免在其上进行网银等敏感操作。"
+  "explanation": "【答案】B\n【解析】公共WiFi不安全，应避免在其上进行网银等敏感操作。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_139",
@@ -2082,7 +2634,11 @@
    "卸载所有应用"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】应谨慎授权，拒绝与功能无关的过度权限申请。"
+  "explanation": "【答案】C\n【解析】应谨慎授权，拒绝与功能无关的过度权限申请。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_140",
@@ -2097,7 +2653,11 @@
    "及时更新系统并安装杀毒软件"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】及时更新系统、安装杀毒软件是防范病毒的重要措施。"
+  "explanation": "【答案】D\n【解析】及时更新系统、安装杀毒软件是防范病毒的重要措施。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_141",
@@ -2112,7 +2672,11 @@
    "免费上网"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】HTTPS对传输数据进行加密，保障通信安全。"
+  "explanation": "【答案】A\n【解析】HTTPS对传输数据进行加密，保障通信安全。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_142",
@@ -2127,7 +2691,11 @@
    "随意分享给陌生人"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应保护个人隐私，避免在网络上暴露敏感信息。"
+  "explanation": "【答案】B\n【解析】应保护个人隐私，避免在网络上暴露敏感信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_143",
@@ -2142,7 +2710,11 @@
    "娱乐性"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】备份能保障数据的可用性与安全性，防止丢失。"
+  "explanation": "【答案】C\n【解析】备份能保障数据的可用性与安全性，防止丢失。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_144",
@@ -2157,7 +2729,11 @@
    "核实来源，不轻信陌生链接"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应核实信息来源，不轻信陌生链接，防止被骗。"
+  "explanation": "【答案】D\n【解析】应核实信息来源，不轻信陌生链接，防止被骗。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_145",
@@ -2172,7 +2748,11 @@
    "随意使用"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】收集个人信息应遵循合法、正当、必要的原则。"
+  "explanation": "【答案】A\n【解析】收集个人信息应遵循合法、正当、必要的原则。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_146",
@@ -2187,7 +2767,11 @@
    "屏幕亮度"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】远程擦除可防止手机中个人信息被他人获取。"
+  "explanation": "【答案】B\n【解析】远程擦除可防止手机中个人信息被他人获取。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_147",
@@ -2202,7 +2786,11 @@
    "公开自己的密码"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】不同账号使用不同密码可降低连锁泄露风险。"
+  "explanation": "【答案】C\n【解析】不同账号使用不同密码可降低连锁泄露风险。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_148",
@@ -2217,7 +2805,11 @@
    "隔离风险、控制网络访问"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】防火墙用于控制网络访问、隔离外部风险。"
+  "explanation": "【答案】D\n【解析】防火墙用于控制网络访问、隔离外部风险。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_149",
@@ -2232,7 +2824,11 @@
    "安装杀毒软件"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】随意点击不明链接容易感染恶意软件，是不应做的。"
+  "explanation": "【答案】A\n【解析】随意点击不明链接容易感染恶意软件，是不应做的。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_150",
@@ -2247,7 +2843,11 @@
    "减少系统功能"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】双重验证增加了一道安全防线，提升账户安全性。"
+  "explanation": "【答案】B\n【解析】双重验证增加了一道安全防线，提升账户安全性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_151",
@@ -2262,7 +2862,11 @@
    "随意下载到公共设备"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】设置强密码与访问权限可保护云端数据安全。"
+  "explanation": "【答案】C\n【解析】设置强密码与访问权限可保护云端数据安全。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_152",
@@ -2277,7 +2881,11 @@
    "防止数据被非法获取"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】加密可防止数据在传输中被非法获取和解读。"
+  "explanation": "【答案】D\n【解析】加密可防止数据在传输中被非法获取和解读。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_153",
@@ -2292,7 +2900,11 @@
    "忽略安全提示"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】扫码前应确认二维码来源可靠，防止被骗。"
+  "explanation": "【答案】A\n【解析】扫码前应确认二维码来源可靠，防止被骗。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_154",
@@ -2307,7 +2919,11 @@
    "关闭所有防护措施"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应及时安装补丁修复漏洞，降低被攻击风险。"
+  "explanation": "【答案】B\n【解析】应及时安装补丁修复漏洞，降低被攻击风险。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_155",
@@ -2322,7 +2938,11 @@
    "公开家庭详细住址"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】应控制个人信息的公开范围，避免隐私泄露。"
+  "explanation": "【答案】C\n【解析】应控制个人信息的公开范围，避免隐私泄露。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_156",
@@ -2337,7 +2957,11 @@
    "病毒能自我复制并传播，需要防范"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】病毒能自我复制传播，具有危害性，需要积极防范。"
+  "explanation": "【答案】D\n【解析】病毒能自我复制传播，具有危害性，需要积极防范。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_157",
@@ -2352,7 +2976,11 @@
    "abc123"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】包含大小写、数字和符号的复杂口令更难被破解。"
+  "explanation": "【答案】A\n【解析】包含大小写、数字和符号的复杂口令更难被破解。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_158",
@@ -2367,7 +2995,11 @@
    "公开自己的账号"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】用完应及时退出并清除记录，防止信息被他人查看。"
+  "explanation": "【答案】B\n【解析】用完应及时退出并清除记录，防止信息被他人查看。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_159",
@@ -2382,7 +3014,11 @@
    "联系专业人员处理"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】轻易支付赎金不仅纵容犯罪且不保证恢复，是不应做的。"
+  "explanation": "【答案】C\n【解析】轻易支付赎金不仅纵容犯罪且不保证恢复，是不应做的。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_160",
@@ -2397,7 +3033,11 @@
    "保护敏感信息"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据脱敏用于隐藏敏感信息，保护个人隐私。"
+  "explanation": "【答案】D\n【解析】数据脱敏用于隐藏敏感信息，保护个人隐私。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_161",
@@ -2412,7 +3052,11 @@
    "装饰页面"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】验证码用于防止程序自动化的恶意操作。"
+  "explanation": "【答案】A\n【解析】验证码用于防止程序自动化的恶意操作。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_162",
@@ -2427,7 +3071,11 @@
    "公开传播该U盘"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】使用U盘前应先杀毒扫描，来源不明的不要随意使用。"
+  "explanation": "【答案】B\n【解析】使用U盘前应先杀毒扫描，来源不明的不要随意使用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_163",
@@ -2442,7 +3090,11 @@
    "盲目积极参与"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】非必要时应谨慎提供身份证号等敏感信息。"
+  "explanation": "【答案】C\n【解析】非必要时应谨慎提供身份证号等敏感信息。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_164",
@@ -2457,7 +3109,11 @@
    "完整性"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据被篡改破坏了信息不被非法修改的完整性。"
+  "explanation": "【答案】D\n【解析】数据被篡改破坏了信息不被非法修改的完整性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_165",
@@ -2472,7 +3128,11 @@
    "口头密码"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】指纹认证利用人体生物特征进行身份识别。"
+  "explanation": "【答案】A\n【解析】指纹认证利用人体生物特征进行身份识别。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_166",
@@ -2487,7 +3147,11 @@
    "删除重要数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】及时更新软件能修复已知安全漏洞，提升安全性。"
+  "explanation": "【答案】B\n【解析】及时更新软件能修复已知安全漏洞，提升安全性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_167",
@@ -2502,7 +3166,11 @@
    "公开个人信息"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】应妥善保管账号密码，不轻易告知他人。"
+  "explanation": "【答案】C\n【解析】应妥善保管账号密码，不轻易告知他人。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_168",
@@ -2517,7 +3185,11 @@
    "保密性"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】加密使未授权者无法理解信息内容，保障保密性。"
+  "explanation": "【答案】D\n【解析】加密使未授权者无法理解信息内容，保障保密性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_169",
@@ -2532,7 +3204,11 @@
    "系统消息"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】先汇款再领奖是典型的电信网络诈骗手法。"
+  "explanation": "【答案】A\n【解析】先汇款再领奖是典型的电信网络诈骗手法。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_170",
@@ -2547,7 +3223,11 @@
    "界面更好看"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】正规渠道的软件经过安全审核，恶意软件较少。"
+  "explanation": "【答案】B\n【解析】正规渠道的软件经过安全审核，恶意软件较少。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_171",
@@ -2562,7 +3242,11 @@
    "界面美化"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】屏幕锁属于访问控制与安全防护措施。"
+  "explanation": "【答案】C\n【解析】屏幕锁属于访问控制与安全防护措施。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_172",
@@ -2577,7 +3261,11 @@
    "维护自身权益的重要责任"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】保护个人信息是维护自身合法权益的重要责任。"
+  "explanation": "【答案】D\n【解析】保护个人信息是维护自身合法权益的重要责任。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_173",
@@ -2592,7 +3280,11 @@
    "增大音量"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Cookie会记录用户上网行为，可能涉及隐私问题。"
+  "explanation": "【答案】A\n【解析】Cookie会记录用户上网行为，可能涉及隐私问题。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_174",
@@ -2607,7 +3299,11 @@
    "方便分享热点"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应避免在不可信网络环境中进行敏感操作。"
+  "explanation": "【答案】B\n【解析】应避免在不可信网络环境中进行敏感操作。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_175",
@@ -2622,7 +3318,11 @@
    "美化文档"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】数字签名用于验证身份和保证信息完整性。"
+  "explanation": "【答案】C\n【解析】数字签名用于验证身份和保证信息完整性。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_176",
@@ -2637,7 +3337,11 @@
    "辅助决策、提升治理效率"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】大数据能为社会治理提供决策支持，提升效率。"
+  "explanation": "【答案】D\n【解析】大数据能为社会治理提供决策支持，提升效率。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_177",
@@ -2652,7 +3356,11 @@
    "完全依靠想象"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】大数据预测建立在海量真实数据的分析之上。"
+  "explanation": "【答案】A\n【解析】大数据预测建立在海量真实数据的分析之上。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_178",
@@ -2667,7 +3375,11 @@
    "随意收集数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应加强数据保护、规范使用，趋利避害。"
+  "explanation": "【答案】B\n【解析】应加强数据保护、规范使用，趋利避害。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_179",
@@ -2682,7 +3394,11 @@
    "唯一商业利润价值"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】大数据在公共卫生和社会治理中具有重要价值。"
+  "explanation": "【答案】C\n【解析】大数据在公共卫生和社会治理中具有重要价值。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_180",
@@ -2697,7 +3413,11 @@
    "提高数据质量，便于分析"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】清洗整合能提高数据质量，为后续分析打好基础。"
+  "explanation": "【答案】D\n【解析】清洗整合能提高数据质量，为后续分析打好基础。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_181",
@@ -2712,7 +3432,11 @@
    "声音播放"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】基于气象大数据建模预测属于预测分析应用。"
+  "explanation": "【答案】A\n【解析】基于气象大数据建模预测属于预测分析应用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_182",
@@ -2727,7 +3451,11 @@
    "单一部门独享"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】统一标准和互联互通是实现数据共享的关键。"
+  "explanation": "【答案】B\n【解析】统一标准和互联互通是实现数据共享的关键。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_183",
@@ -2742,7 +3470,11 @@
    "鼓励企业随意定价"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】大数据杀熟损害消费者权益，应加强监管。"
+  "explanation": "【答案】C\n【解析】大数据杀熟损害消费者权益，应加强监管。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_184",
@@ -2757,7 +3489,11 @@
    "合法合规、注重安全与共享"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据开发应合法合规，兼顾安全与合理共享。"
+  "explanation": "【答案】D\n【解析】数据开发应合法合规，兼顾安全与合理共享。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_185",
@@ -2772,7 +3508,11 @@
    "降低工作效率"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】分析搜索数据有助于洞察社会需求与热点。"
+  "explanation": "【答案】A\n【解析】分析搜索数据有助于洞察社会需求与热点。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_186",
@@ -2787,7 +3527,11 @@
    "随意解释"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应关注数据质量，结合专业判断，理性使用分析结果。"
+  "explanation": "【答案】B\n【解析】应关注数据质量，结合专业判断，理性使用分析结果。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 2,
+  "score": 20
  },
  {
   "id": "zh2_187",
@@ -2802,7 +3546,11 @@
    "减少数据量"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】开放数据有利于促进创新和透明治理。"
+  "explanation": "【答案】C\n【解析】开放数据有利于促进创新和透明治理。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_188",
@@ -2817,7 +3565,11 @@
    "Volume、Variety、Velocity、Value"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】大数据4V特征即体量大、类型多、速度快、价值密度低。"
+  "explanation": "【答案】D\n【解析】大数据4V特征即体量大、类型多、速度快、价值密度低。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_189",
@@ -2832,7 +3584,11 @@
    "美化界面"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】需求分析用于明确系统要解决的问题和应具备的功能。"
+  "explanation": "【答案】A\n【解析】需求分析用于明确系统要解决的问题和应具备的功能。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_190",
@@ -2847,7 +3603,11 @@
    "需求分析"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】测试阶段的作用是发现并修正错误，保证系统质量。"
+  "explanation": "【答案】B\n【解析】测试阶段的作用是发现并修正错误，保证系统质量。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_191",
@@ -2862,7 +3622,11 @@
    "重新购买新设备"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】系统维护包括修复问题、优化性能和升级功能。"
+  "explanation": "【答案】C\n【解析】系统维护包括修复问题、优化性能和升级功能。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_192",
@@ -2877,7 +3641,11 @@
    "趋利避害，妥善引导与培训"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】应趋利避害，通过引导和再培训应对社会影响。"
+  "explanation": "【答案】D\n【解析】应趋利避害，通过引导和再培训应对社会影响。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_193",
@@ -2892,7 +3660,11 @@
    "使用户感到困惑"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】良好的用户体验能提高系统易用性和用户满意度。"
+  "explanation": "【答案】A\n【解析】良好的用户体验能提高系统易用性和用户满意度。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_194",
@@ -2907,7 +3679,11 @@
    "降低代码可读性"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】模块化便于分工开发、调试和后期维护。"
+  "explanation": "【答案】B\n【解析】模块化便于分工开发、调试和后期维护。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_195",
@@ -2922,7 +3698,11 @@
    "降低系统安全性"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】文档有助于团队沟通、系统维护和人员交接。"
+  "explanation": "【答案】C\n【解析】文档有助于团队沟通、系统维护和人员交接。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_196",
@@ -2937,7 +3717,11 @@
    "发现并修复问题，保证质量"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】测试的目的是发现问题并修复，保证系统质量。"
+  "explanation": "【答案】D\n【解析】测试的目的是发现问题并修复，保证系统质量。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_197",
@@ -2952,7 +3736,11 @@
    "将其据为己有"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】使用开源软件应遵守相应的开源许可协议。"
+  "explanation": "【答案】A\n【解析】使用开源软件应遵守相应的开源许可协议。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_198",
@@ -2967,7 +3755,11 @@
    "无需关注相关法律"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应尊重知识产权，合法合规地进行软件开发和使用。"
+  "explanation": "【答案】B\n【解析】应尊重知识产权，合法合规地进行软件开发和使用。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_199",
@@ -2982,7 +3774,11 @@
    "技术只带来好处而无弊端"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】信息技术以积极影响为主，同时也带来新挑战需要应对。"
+  "explanation": "【答案】C\n【解析】信息技术以积极影响为主，同时也带来新挑战需要应对。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  },
  {
   "id": "zh2_200",
@@ -2997,6 +3793,10 @@
    "诚信守法、理性安全地用网"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】诚信守法、理性安全用网是信息社会责任的体现。"
+  "explanation": "【答案】D\n【解析】诚信守法、理性安全用网是信息社会责任的体现。",
+  "chapter": 12,
+  "chapterName": "综合分析题",
+  "difficulty": 1,
+  "score": 20
  }
 ]

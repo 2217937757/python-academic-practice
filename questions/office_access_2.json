@@ -11,7 +11,11 @@
    "=MAX(A1:A10)"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】AVERAGE 函数用于计算区域的平均值；SUM 求和，COUNT 计数，MAX 求最大值。"
+  "explanation": "【答案】A\n【解析】AVERAGE 函数用于计算区域的平均值；SUM 求和，COUNT 计数，MAX 求最大值。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_002",
@@ -25,7 +29,11 @@
    "@"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Excel 中的公式一律以等号 = 开头，输入以 = 开始的字符序列时会被识别为公式。"
+  "explanation": "【答案】B\n【解析】Excel 中的公式一律以等号 = 开头，输入以 = 开始的字符序列时会被识别为公式。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_003",
@@ -39,7 +47,11 @@
    "交叉引用"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】$A$1 的行号和列标前都加了 $ 符号，属于绝对引用，复制公式时该地址保持不变。"
+  "explanation": "【答案】C\n【解析】$A$1 的行号和列标前都加了 $ 符号，属于绝对引用，复制公式时该地址保持不变。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_004",
@@ -53,7 +65,11 @@
    "$A1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】$A1 中列标 A 前有 $，列被绝对引用（不变），行号 1 无 $，行相对引用（可变），属于混合引用。"
+  "explanation": "【答案】D\n【解析】$A1 中列标 A 前有 $，列被绝对引用（不变），行号 1 无 $，行相对引用（可变），属于混合引用。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_005",
@@ -67,7 +83,11 @@
    "求 A1 到 A5 的最大值"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】SUM 函数用于对其参数中的所有数值求和，SUM(A1:A5) 即求 A1 到 A5 的和。"
+  "explanation": "【答案】A\n【解析】SUM 函数用于对其参数中的所有数值求和，SUM(A1:A5) 即求 A1 到 A5 的和。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_006",
@@ -81,7 +101,11 @@
    "AVERAGE"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】MAX 函数返回参数中的最大值；MIN 求最小值，COUNT 计数，AVERAGE 求平均值。"
+  "explanation": "【答案】B\n【解析】MAX 函数返回参数中的最大值；MIN 求最小值，COUNT 计数，AVERAGE 求平均值。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_007",
@@ -95,7 +119,11 @@
    "求最大值"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】MIN 函数返回一组数值中的最小值。"
+  "explanation": "【答案】C\n【解析】MIN 函数返回一组数值中的最小值。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_008",
@@ -109,7 +137,11 @@
    "统计 A1:A10 中数值型数据的个数"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】COUNT 函数统计区域中含有数字（数值型）的单元格个数，文本和空白不计入。"
+  "explanation": "【答案】D\n【解析】COUNT 函数统计区域中含有数字（数值型）的单元格个数，文本和空白不计入。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_009",
@@ -123,7 +155,11 @@
    "COUNT"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】IF 函数根据指定条件的真假返回不同结果，格式为 IF(条件, 真值, 假值)。"
+  "explanation": "【答案】A\n【解析】IF 函数根据指定条件的真假返回不同结果，格式为 IF(条件, 真值, 假值)。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_010",
@@ -137,7 +173,11 @@
    "求平均值"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】COUNTIF 用于统计满足指定条件的单元格个数，例如 COUNTIF(A1:A10,\">60\") 统计大于 60 的个数。"
+  "explanation": "【答案】B\n【解析】COUNTIF 用于统计满足指定条件的单元格个数，例如 COUNTIF(A1:A10,\">60\") 统计大于 60 的个数。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_011",
@@ -151,7 +191,11 @@
    "求平均值"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】SUMIF 对满足指定条件的单元格求和，语法为 SUMIF(条件区域, 条件, 求和区域)。"
+  "explanation": "【答案】C\n【解析】SUMIF 对满足指定条件的单元格求和，语法为 SUMIF(条件区域, 条件, 求和区域)。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_012",
@@ -165,7 +209,11 @@
    "返回某数值在区域中的排名"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】RANK 函数返回一个数字在数字列表中的排位，常用于成绩排名。"
+  "explanation": "【答案】D\n【解析】RANK 函数返回一个数字在数字列表中的排位，常用于成绩排名。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_013",
@@ -179,7 +227,11 @@
    "TRUE"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】B2=75 满足 B2>=60 的条件，IF 返回条件为真时的值，即及格。"
+  "explanation": "【答案】A\n【解析】B2=75 满足 B2>=60 的条件，IF 返回条件为真时的值，即及格。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_014",
@@ -193,7 +245,11 @@
    "统计 A1:A5 的单元格总数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】COUNTIF 按条件计数，此处统计 A1:A5 中大于 60 的单元格个数，条件要用双引号括起来。"
+  "explanation": "【答案】B\n【解析】COUNTIF 按条件计数，此处统计 A1:A5 中大于 60 的单元格个数，条件要用双引号括起来。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_015",
@@ -207,7 +263,11 @@
    "分类汇总"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】在排序对话框中可以设置主要关键字、次要关键字及第三关键字，实现多条件排序。"
+  "explanation": "【答案】C\n【解析】在排序对话框中可以设置主要关键字、次要关键字及第三关键字，实现多条件排序。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_016",
@@ -221,7 +281,11 @@
    "隐藏不满足条件的记录，只显示满足条件的记录"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】自动筛选通过条件暂时隐藏不符合条件的行，只显示满足条件的记录，不会删除数据。"
+  "explanation": "【答案】D\n【解析】自动筛选通过条件暂时隐藏不符合条件的行，只显示满足条件的记录，不会删除数据。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_017",
@@ -235,7 +299,11 @@
    "高级筛选不能使用条件区域"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】高级筛选需要先在工作表中建立条件区域，可设置多个以及与或关系的复杂条件，且不删除数据。"
+  "explanation": "【答案】A\n【解析】高级筛选需要先在工作表中建立条件区域，可设置多个以及与或关系的复杂条件，且不删除数据。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_018",
@@ -249,7 +317,11 @@
    "删除空行"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】分类汇总前必须先按分类字段排序，使同类记录相邻，否则汇总结果会分散错误。"
+  "explanation": "【答案】B\n【解析】分类汇总前必须先按分类字段排序，使同类记录相邻，否则汇总结果会分散错误。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_019",
@@ -263,7 +335,11 @@
    "散点图"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】柱形图擅长比较不同类别之间的数值大小；折线图看趋势，饼图看占比，散点图看相关关系。"
+  "explanation": "【答案】C\n【解析】柱形图擅长比较不同类别之间的数值大小；折线图看趋势，饼图看占比，散点图看相关关系。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_020",
@@ -277,7 +353,11 @@
    "饼图"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】饼图用于显示各部分占整体的百分比，表示比例构成关系时最合适。"
+  "explanation": "【答案】D\n【解析】饼图用于显示各部分占整体的百分比，表示比例构成关系时最合适。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_021",
@@ -291,7 +371,11 @@
    "面积图"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】折线图适合显示数据随时间变化的趋势和走势。"
+  "explanation": "【答案】A\n【解析】折线图适合显示数据随时间变化的趋势和走势。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_022",
@@ -305,7 +389,11 @@
    "打印表格"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】数据透视表可以对大量数据快速进行分类汇总、交叉分析，并动态调整查看角度。"
+  "explanation": "【答案】B\n【解析】数据透视表可以对大量数据快速进行分类汇总、交叉分析，并动态调整查看角度。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_023",
@@ -319,7 +407,11 @@
    "移动"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】单击工作表标签右侧的新建工作表按钮可在工作簿中插入新工作表。"
+  "explanation": "【答案】C\n【解析】单击工作表标签右侧的新建工作表按钮可在工作簿中插入新工作表。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_024",
@@ -333,7 +425,11 @@
    "区域"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Excel 的文件称为工作簿，一个工作簿可以包含多个工作表，工作表由单元格组成。"
+  "explanation": "【答案】D\n【解析】Excel 的文件称为工作簿，一个工作簿可以包含多个工作表，工作表由单元格组成。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_025",
@@ -347,7 +443,11 @@
    "文本框"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】单元格是 Excel 中存储数据的基本单位，由所在列标和行号标识，如 A1。"
+  "explanation": "【答案】A\n【解析】单元格是 Excel 中存储数据的基本单位，由所在列标和行号标识，如 A1。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_026",
@@ -361,7 +461,11 @@
    "第 3 行第 3 列"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】单元格地址由列标在前、行号在后组成，B3 表示第 B 列与第 3 行交叉处的单元格。"
+  "explanation": "【答案】B\n【解析】单元格地址由列标在前、行号在后组成，B3 表示第 B 列与第 3 行交叉处的单元格。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_027",
@@ -375,7 +479,11 @@
    "合并单元格"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】冻结窗格可在滚动工作表时保持选定的行或列始终显示，方便查看大数据表。"
+  "explanation": "【答案】C\n【解析】冻结窗格可在滚动工作表时保持选定的行或列始终显示，方便查看大数据表。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_028",
@@ -389,7 +497,11 @@
    "审阅"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】通过设置单元格格式对话框的数字选项卡可设置数值、货币、日期等显示格式。"
+  "explanation": "【答案】B\n【解析】通过设置单元格格式对话框的数字选项卡可设置数值、货币、日期等显示格式。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_029",
@@ -403,7 +515,11 @@
    "数据中的排序"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】纸张方向的横纵设置在页面布局选项卡（页面设置）中完成。"
+  "explanation": "【答案】A\n【解析】纸张方向的横纵设置在页面布局选项卡（页面设置）中完成。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_030",
@@ -417,7 +533,11 @@
    "插入图片"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】打印预览用于在打印前查看页面实际输出效果，便于调整缩放、边距等设置。"
+  "explanation": "【答案】B\n【解析】打印预览用于在打印前查看页面实际输出效果，便于调整缩放、边距等设置。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_031",
@@ -431,7 +551,11 @@
    "A1+B1"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】公式以 = 开头会进行计算，10+20=30，因此结果为 30。"
+  "explanation": "【答案】C\n【解析】公式以 = 开头会进行计算，10+20=30，因此结果为 30。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_032",
@@ -445,7 +569,11 @@
    "名称错误"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】#DIV/0! 错误表示公式中除数为 0 或引用了空单元格作为除数。"
+  "explanation": "【答案】D\n【解析】#DIV/0! 错误表示公式中除数为 0 或引用了空单元格作为除数。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_033",
@@ -459,7 +587,11 @@
    "文本引用"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】相对引用（如 A1）在复制公式时行号列标都会随位置自动变化。"
+  "explanation": "【答案】A\n【解析】相对引用（如 A1）在复制公式时行号列标都会随位置自动变化。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_034",
@@ -473,7 +605,11 @@
    "A$1"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】$A$1 的行、列前均有 $，为绝对引用，复制公式时地址不变。"
+  "explanation": "【答案】B\n【解析】$A$1 的行、列前均有 $，为绝对引用，复制公式时地址不变。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_035",
@@ -487,7 +623,11 @@
    "错误引用"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】$A1 中列绝对、行相对，属于混合引用；复制时列不变、行变化。"
+  "explanation": "【答案】C\n【解析】$A1 中列绝对、行相对，属于混合引用；复制时列不变、行变化。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_036",
@@ -501,7 +641,11 @@
    "格式刷"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】剪切后粘贴会移动原内容，原位置不再保留；复制粘贴则两处都保留。"
+  "explanation": "【答案】D\n【解析】剪切后粘贴会移动原内容，原位置不再保留；复制粘贴则两处都保留。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_037",
@@ -515,7 +659,11 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】(10+20+30+40)/4 = 25，AVERAGE 返回平均值。"
+  "explanation": "【答案】A\n【解析】(10+20+30+40)/4 = 25，AVERAGE 返回平均值。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_038",
@@ -529,7 +677,11 @@
    "汇总"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】降序排序使数据由大到小（Z 到 A、9 到 0）排列。"
+  "explanation": "【答案】B\n【解析】降序排序使数据由大到小（Z 到 A、9 到 0）排列。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_039",
@@ -543,7 +695,11 @@
    "被复制到新表"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】筛选只是隐藏不满足条件的行，取消筛选后仍可恢复显示，数据并未丢失。"
+  "explanation": "【答案】C\n【解析】筛选只是隐藏不满足条件的行，取消筛选后仍可恢复显示，数据并未丢失。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_040",
@@ -557,7 +713,11 @@
    "插入图表"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】分类汇总的汇总方式常用求和、平均值、计数、最大值、最小值等，不包括插入图表。"
+  "explanation": "【答案】D\n【解析】分类汇总的汇总方式常用求和、平均值、计数、最大值、最小值等，不包括插入图表。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_041",
@@ -571,7 +731,11 @@
    "设置打印区域"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】数据透视表把字段拖到行区域后，该字段的各分类值会在左侧按行列出。"
+  "explanation": "【答案】A\n【解析】数据透视表把字段拖到行区域后，该字段的各分类值会在左侧按行列出。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_042",
@@ -585,7 +749,11 @@
    "变成表格"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】图表与源数据相关联，数据变化后图表通常会自动更新。"
+  "explanation": "【答案】B\n【解析】图表与源数据相关联，数据变化后图表通常会自动更新。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_043",
@@ -599,7 +767,11 @@
    "Tab"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】按住 Ctrl 可选取不连续的区域；按住 Shift 选取连续区域。"
+  "explanation": "【答案】C\n【解析】按住 Ctrl 可选取不连续的区域；按住 Shift 选取连续区域。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_044",
@@ -613,7 +785,11 @@
    "给单元格加边框"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】合并后居中会将选定区域合并为一个单元格，并将内容水平居中显示。"
+  "explanation": "【答案】B\n【解析】合并后居中会将选定区域合并为一个单元格，并将内容水平居中显示。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_045",
@@ -627,7 +803,11 @@
    "等号"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】输入 0 后跟空格再输入 1/2，可确保被识别为分数而不是日期。"
+  "explanation": "【答案】A\n【解析】输入 0 后跟空格再输入 1/2，可确保被识别为分数而不是日期。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_046",
@@ -641,7 +821,11 @@
    "缩放柄"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】选中单元格后右下角的小黑方块是填充柄，拖动它可以快速复制内容或填充序列。"
+  "explanation": "【答案】B\n【解析】选中单元格后右下角的小黑方块是填充柄，拖动它可以快速复制内容或填充序列。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_047",
@@ -655,7 +839,11 @@
    "空白"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】星期一是内置序列，拖动填充柄会按星期序列自动填充星期二、星期三等。"
+  "explanation": "【答案】C\n【解析】星期一是内置序列，拖动填充柄会按星期序列自动填充星期二、星期三等。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_048",
@@ -669,7 +857,11 @@
    "A1:A5 中内容为苹果的单元格个数"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】COUNTIF(A1:A5,\"苹果\") 统计 A1:A5 中等于苹果的单元格个数。"
+  "explanation": "【答案】D\n【解析】COUNTIF(A1:A5,\"苹果\") 统计 A1:A5 中等于苹果的单元格个数。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_049",
@@ -683,7 +875,11 @@
    "返回值"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】SUMIF 语法为 SUMIF(条件区域, 条件, 求和区域)，第二个参数为判断条件。"
+  "explanation": "【答案】A\n【解析】SUMIF 语法为 SUMIF(条件区域, 条件, 求和区域)，第二个参数为判断条件。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_050",
@@ -697,7 +893,11 @@
    "错误参数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】RANK 第三个参数为 0（或省略）表示按降序排名，非零值表示按升序排名。"
+  "explanation": "【答案】B\n【解析】RANK 第三个参数为 0（或省略）表示按降序排名，非零值表示按升序排名。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_051",
@@ -711,7 +911,11 @@
    "合并该列"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】选中整列后右击选择隐藏可隐藏该列，通过取消隐藏可恢复显示，数据不丢失。"
+  "explanation": "【答案】B\n【解析】选中整列后右击选择隐藏可隐藏该列，通过取消隐藏可恢复显示，数据不丢失。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_052",
@@ -725,7 +929,11 @@
    "功能区上方"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】工作表标签通常位于工作簿窗口的底部，用于在各工作表间切换。"
+  "explanation": "【答案】B\n【解析】工作表标签通常位于工作簿窗口的底部，用于在各工作表间切换。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_053",
@@ -739,7 +947,11 @@
    "文档1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】新建工作簿时默认工作表名为 Sheet1、Sheet2 等，不同语言版本可能显示工作表1。"
+  "explanation": "【答案】A\n【解析】新建工作簿时默认工作表名为 Sheet1、Sheet2 等，不同语言版本可能显示工作表1。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_054",
@@ -753,7 +965,11 @@
    "视图中的冻结"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】通过页面布局选项卡中的打印区域可指定只打印选定区域。"
+  "explanation": "【答案】A\n【解析】通过页面布局选项卡中的打印区域可指定只打印选定区域。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_055",
@@ -767,7 +983,11 @@
    "计数"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】MAX 减 MIN 得到区域内最大值与最小值之差，即极差。"
+  "explanation": "【答案】C\n【解析】MAX 减 MIN 得到区域内最大值与最小值之差，即极差。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_056",
@@ -781,7 +1001,11 @@
    "按班级排序后分类汇总并选择汇总方式为平均值"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】分类汇总必须先按分类字段排序，再执行分类汇总并选择汇总方式为平均值。"
+  "explanation": "【答案】D\n【解析】分类汇总必须先按分类字段排序，再执行分类汇总并选择汇总方式为平均值。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_057",
@@ -795,7 +1019,11 @@
    "异或"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】高级筛选条件区域中，同一行的条件为与关系（同时满足），不同行为或关系。"
+  "explanation": "【答案】A\n【解析】高级筛选条件区域中，同一行的条件为与关系（同时满足），不同行为或关系。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_058",
@@ -809,7 +1037,11 @@
    "无关系"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】条件区域中不同行的条件为或关系，满足其一即可。"
+  "explanation": "【答案】B\n【解析】条件区域中不同行的条件为或关系，满足其一即可。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_059",
@@ -823,7 +1055,11 @@
    "单元格内容加密"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】分列功能按分隔符或固定宽度把一列中的数据拆分到多列中。"
+  "explanation": "【答案】B\n【解析】分列功能按分隔符或固定宽度把一列中的数据拆分到多列中。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_060",
@@ -837,7 +1073,11 @@
    "视图中的显示"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】通过设置单元格格式的数字选项卡可选择货币格式。"
+  "explanation": "【答案】B\n【解析】通过设置单元格格式的数字选项卡可选择货币格式。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_061",
@@ -851,7 +1091,11 @@
    "空白"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】COUNT 只统计数值，空单元格不计入，故结果为 0。"
+  "explanation": "【答案】A\n【解析】COUNT 只统计数值，空单元格不计入，故结果为 0。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_062",
@@ -865,7 +1109,11 @@
    "新建文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Ctrl+S 是保存当前工作簿的快捷键。"
+  "explanation": "【答案】B\n【解析】Ctrl+S 是保存当前工作簿的快捷键。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_063",
@@ -879,7 +1127,11 @@
    "Ctrl+Z"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Ctrl+X 为剪切，Ctrl+C 为复制，Ctrl+V 为粘贴，Ctrl+Z 为撤销。"
+  "explanation": "【答案】C\n【解析】Ctrl+X 为剪切，Ctrl+C 为复制，Ctrl+V 为粘贴，Ctrl+Z 为撤销。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_064",
@@ -893,7 +1145,11 @@
    "Ctrl+Z"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作。"
+  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_065",
@@ -907,7 +1163,11 @@
    "Shift+Enter"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】在编辑单元格时按 Alt+Enter 可在同一单元格内换行。"
+  "explanation": "【答案】A\n【解析】在编辑单元格时按 Alt+Enter 可在同一单元格内换行。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_066",
@@ -921,7 +1181,11 @@
    "滚动条"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】单击左侧行号可选中整行，单击上方列标可选中整列。"
+  "explanation": "【答案】B\n【解析】单击左侧行号可选中整行，单击上方列标可选中整列。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_067",
@@ -935,7 +1199,11 @@
    "名称框"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】单击上方的字母列标可选中整列。"
+  "explanation": "【答案】C\n【解析】单击上方的字母列标可选中整列。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_068",
@@ -949,7 +1217,11 @@
    "左侧"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】名称框位于编辑栏左侧，显示当前单元格地址，也可用于快速定位或定义名称。"
+  "explanation": "【答案】D\n【解析】名称框位于编辑栏左侧，显示当前单元格地址，也可用于快速定位或定义名称。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_069",
@@ -963,7 +1235,11 @@
    "FALSE"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】85 不满足大于等于 90 的条件，IF 返回条件为假时的值，即合格。"
+  "explanation": "【答案】A\n【解析】85 不满足大于等于 90 的条件，IF 返回条件为假时的值，即合格。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_070",
@@ -977,7 +1253,11 @@
    "AVERAGE(A1:A3)"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】SUM(A1:A3) 等于 A1+A2+A3，即把区域内各数值相加。"
+  "explanation": "【答案】B\n【解析】SUM(A1:A3) 等于 A1+A2+A3，即把区域内各数值相加。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_071",
@@ -991,7 +1271,11 @@
    "MAX(成绩区域)"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】COUNTIF(成绩区域,\"<60\") 统计成绩小于 60 的单元格个数，条件要用双引号括起来。"
+  "explanation": "【答案】C\n【解析】COUNTIF(成绩区域,\"<60\") 统计成绩小于 60 的单元格个数，条件要用双引号括起来。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_072",
@@ -1005,7 +1289,11 @@
    "A1 到 A10 的连续单元格区域"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】冒号表示连续区域，A1:A10 指 A1 到 A10 的连续单元格区域，共 10 个单元格。"
+  "explanation": "【答案】D\n【解析】冒号表示连续区域，A1:A10 指 A1 到 A10 的连续单元格区域，共 10 个单元格。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_073",
@@ -1019,7 +1307,11 @@
    "出现在图表区"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】分类汇总在各组数据后插入汇总行，并可通过分级按钮显示或隐藏明细。"
+  "explanation": "【答案】A\n【解析】分类汇总在各组数据后插入汇总行，并可通过分级按钮显示或隐藏明细。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_074",
@@ -1033,7 +1325,11 @@
    "必须删除"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】图表标题可以根据需要编辑修改，以准确描述图表内容。"
+  "explanation": "【答案】B\n【解析】图表标题可以根据需要编辑修改，以准确描述图表内容。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_075",
@@ -1047,7 +1343,11 @@
    "只修改数据"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】选中图表后，通过更改图表类型可以在各类图表间切换。"
+  "explanation": "【答案】C\n【解析】选中图表后，通过更改图表类型可以在各类图表间切换。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_076",
@@ -1061,7 +1361,11 @@
    "双击工作表标签后输入新名称"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】双击工作表标签（或右击选重命名）即可输入新名称。"
+  "explanation": "【答案】D\n【解析】双击工作表标签（或右击选重命名）即可输入新名称。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_077",
@@ -1075,7 +1379,11 @@
    "图表数据源"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】页面设置包括页边距、纸张方向大小、缩放比例、页眉页脚等打印相关选项。"
+  "explanation": "【答案】A\n【解析】页面设置包括页边距、纸张方向大小、缩放比例、页眉页脚等打印相关选项。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_078",
@@ -1089,7 +1397,11 @@
    "数据中冻结"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】在视图选项卡中选择冻结窗格下的冻结首行可锁定标题行。"
+  "explanation": "【答案】A\n【解析】在视图选项卡中选择冻结窗格下的冻结首行可锁定标题行。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_079",
@@ -1103,7 +1415,11 @@
    "审阅"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】通过设置单元格格式对话框的边框选项卡可设置边框线型和颜色。"
+  "explanation": "【答案】C\n【解析】通过设置单元格格式对话框的边框选项卡可设置边框线型和颜色。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_080",
@@ -1117,7 +1433,11 @@
    "开始中查找和选择下的替换"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】开始选项卡中的查找和选择提供查找和替换功能，可批量修改内容。"
+  "explanation": "【答案】D\n【解析】开始选项卡中的查找和选择提供查找和替换功能，可批量修改内容。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_081",
@@ -1131,7 +1451,11 @@
    "52"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】星号是乘法运算符，5 乘 2 等于 10。"
+  "explanation": "【答案】A\n【解析】星号是乘法运算符，5 乘 2 等于 10。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_082",
@@ -1145,7 +1469,11 @@
    "乘法"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】斜杠为除法运算符，星号为乘法，加号加法，减号减法。"
+  "explanation": "【答案】C\n【解析】斜杠为除法运算符，星号为乘法，加号加法，减号减法。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_083",
@@ -1159,7 +1487,11 @@
    "12"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】10 除以 2 等于 5。"
+  "explanation": "【答案】C\n【解析】10 除以 2 等于 5。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_084",
@@ -1173,7 +1505,11 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】脱字符为乘方运算符，2^3 表示 2 的 3 次方，结果为 8。"
+  "explanation": "【答案】D\n【解析】脱字符为乘方运算符，2^3 表示 2 的 3 次方，结果为 8。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_085",
@@ -1187,7 +1523,11 @@
    "不等于"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】>= 表示大于或等于，<= 为小于或等于，<> 为不等于。"
+  "explanation": "【答案】A\n【解析】>= 表示大于或等于，<= 为小于或等于，<> 为不等于。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_086",
@@ -1201,7 +1541,11 @@
    "小于"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】<> 表示不等于。"
+  "explanation": "【答案】B\n【解析】<> 表示不等于。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_087",
@@ -1215,7 +1559,11 @@
    "A+B"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】& 为文本连接运算符，A 与 B 连接成 AB。"
+  "explanation": "【答案】C\n【解析】& 为文本连接运算符，A 与 B 连接成 AB。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_088",
@@ -1229,7 +1577,11 @@
    "重新打开文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】源数据变化后，需对数据透视表执行刷新操作以更新汇总结果。"
+  "explanation": "【答案】B\n【解析】源数据变化后，需对数据透视表执行刷新操作以更新汇总结果。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_089",
@@ -1243,7 +1595,11 @@
    "不需要设置"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】先按重要程度设置关键字，最先考虑的字段作为主要关键字，其次为次要关键字。"
+  "explanation": "【答案】A\n【解析】先按重要程度设置关键字，最先考虑的字段作为主要关键字，其次为次要关键字。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_090",
@@ -1257,7 +1613,11 @@
    "显示表格"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】图例用来说明各数据系列的名称和颜色或形状的对应关系。"
+  "explanation": "【答案】A\n【解析】图例用来说明各数据系列的名称和颜色或形状的对应关系。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_091",
@@ -1271,7 +1631,11 @@
    "缩放"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】在页面设置的工作表选项卡中设置顶端标题行，可使每页都打印标题行。"
+  "explanation": "【答案】B\n【解析】在页面设置的工作表选项卡中设置顶端标题行，可使每页都打印标题行。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_092",
@@ -1285,7 +1649,11 @@
    "数字为 0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】当列宽不足以显示数值或日期时，单元格显示井号，加宽列即可显示。"
+  "explanation": "【答案】B\n【解析】当列宽不足以显示数值或日期时，单元格显示井号，加宽列即可显示。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_093",
@@ -1299,7 +1667,11 @@
    "两者完全相同"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】排序按关键字重新排列记录顺序；筛选只隐藏不符合条件的记录，不改变顺序也不删除数据。"
+  "explanation": "【答案】A\n【解析】排序按关键字重新排列记录顺序；筛选只隐藏不符合条件的记录，不改变顺序也不删除数据。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_094",
@@ -1313,7 +1685,11 @@
    "审阅"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】数据透视表命令位于插入选项卡中。"
+  "explanation": "【答案】B\n【解析】数据透视表命令位于插入选项卡中。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_095",
@@ -1327,7 +1703,11 @@
    "#A1"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】跨工作表引用格式为工作表名加叹号加单元格，如 Sheet2!A1。"
+  "explanation": "【答案】B\n【解析】跨工作表引用格式为工作表名加叹号加单元格，如 Sheet2!A1。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_096",
@@ -1341,7 +1721,11 @@
    "条件、真值、假值"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】IF 函数格式为 IF(条件, 条件为真时返回的值, 条件为假时返回的值)。"
+  "explanation": "【答案】D\n【解析】IF 函数格式为 IF(条件, 条件为真时返回的值, 条件为假时返回的值)。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_097",
@@ -1355,7 +1739,11 @@
    "出错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Excel 会自动重算公式，源数据改变后求和结果随之更新。"
+  "explanation": "【答案】A\n【解析】Excel 会自动重算公式，源数据改变后求和结果随之更新。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_098",
@@ -1369,7 +1757,11 @@
    "分类汇总"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】升序排序使数据从小到大排列，即 A 到 Z、0 到 9。"
+  "explanation": "【答案】B\n【解析】升序排序使数据从小到大排列，即 A 到 Z、0 到 9。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_099",
@@ -1383,7 +1775,11 @@
    "只能删除"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】右击工作表标签选择标签颜色可为其设置不同颜色，便于分类识别。"
+  "explanation": "【答案】A\n【解析】右击工作表标签选择标签颜色可为其设置不同颜色，便于分类识别。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_100",
@@ -1397,7 +1793,11 @@
    "函数名前必须加井号"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】函数通过等号加函数名和参数输入，函数名前不需要也不能加井号，故该说法错误。"
+  "explanation": "【答案】D\n【解析】函数通过等号加函数名和参数输入，函数名前不需要也不能加井号，故该说法错误。",
+  "chapter": 5,
+  "chapterName": "WPS表格数据处理",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_101",
@@ -1411,7 +1811,11 @@
    ".pptx"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Access 2007 及以后版本的数据库文件扩展名为 .accdb，早期版本为 .mdb。"
+  "explanation": "【答案】A\n【解析】Access 2007 及以后版本的数据库文件扩展名为 .accdb，早期版本为 .mdb。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_102",
@@ -1425,7 +1829,11 @@
    "查询"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】表是 Access 中存储数据的基本对象，其他对象都基于表。"
+  "explanation": "【答案】B\n【解析】表是 Access 中存储数据的基本对象，其他对象都基于表。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_103",
@@ -1439,7 +1847,11 @@
    "窗体"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】表中每一行是一条记录，每一列是一个字段。"
+  "explanation": "【答案】C\n【解析】表中每一行是一条记录，每一列是一个字段。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_104",
@@ -1453,7 +1865,11 @@
    "查询"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】表中的列称为字段，用于描述记录的某一属性。"
+  "explanation": "【答案】D\n【解析】表中的列称为字段，用于描述记录的某一属性。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_105",
@@ -1467,7 +1883,11 @@
    "索引"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】主键能唯一标识表中的每条记录，不允许重复和空值。"
+  "explanation": "【答案】A\n【解析】主键能唯一标识表中的每条记录，不允许重复和空值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_106",
@@ -1481,7 +1901,11 @@
    "存储图片"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】自动编号类型在添加记录时自动产生唯一的递增或随机数字，常用作主键。"
+  "explanation": "【答案】B\n【解析】自动编号类型在添加记录时自动产生唯一的递增或随机数字，常用作主键。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_107",
@@ -1495,7 +1919,11 @@
    "日期/时间"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】备注类型可存储较长文本，适合存放详细说明。"
+  "explanation": "【答案】C\n【解析】备注类型可存储较长文本，适合存放详细说明。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_108",
@@ -1509,7 +1937,11 @@
    "日期/时间"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】是否类型是布尔型，只有两个值，适合表示真假等二值信息。"
+  "explanation": "【答案】D\n【解析】是否类型是布尔型，只有两个值，适合表示真假等二值信息。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_109",
@@ -1523,7 +1955,11 @@
    "存储自动编号"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】日期/时间类型专门用于存放日期和时间值，可设置显示格式。"
+  "explanation": "【答案】A\n【解析】日期/时间类型专门用于存放日期和时间值，可设置显示格式。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_110",
@@ -1537,7 +1973,11 @@
    "是/否"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】学号、电话号码等不参与算术运算的编号一般用文本类型保存，避免丢失前导零。"
+  "explanation": "【答案】B\n【解析】学号、电话号码等不参与算术运算的编号一般用文本类型保存，避免丢失前导零。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_111",
@@ -1551,7 +1991,11 @@
    "报表视图"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】表的设计视图用于定义字段名称、数据类型、字段属性及主键。"
+  "explanation": "【答案】C\n【解析】表的设计视图用于定义字段名称、数据类型、字段属性及主键。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_112",
@@ -1565,7 +2009,11 @@
    "打印预览"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据表视图以行列形式显示记录，方便直接输入、编辑和浏览数据。"
+  "explanation": "【答案】D\n【解析】数据表视图以行列形式显示记录，方便直接输入、编辑和浏览数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_113",
@@ -1579,7 +2027,11 @@
    "存储图片"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】查询用于按条件检索、筛选和加工表中的数据，结果可像表一样使用。"
+  "explanation": "【答案】A\n【解析】查询用于按条件检索、筛选和加工表中的数据，结果可像表一样使用。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_114",
@@ -1593,7 +2045,11 @@
    "排序行"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】查询设计网格中的条件行用于输入筛选条件，排序行用于设置排序方式。"
+  "explanation": "【答案】C\n【解析】查询设计网格中的条件行用于输入筛选条件，排序行用于设置排序方式。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_115",
@@ -1607,7 +2063,11 @@
    "编写程序"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】窗体为用户提供友好的交互界面，用于输入、编辑和显示表中数据。"
+  "explanation": "【答案】C\n【解析】窗体为用户提供友好的交互界面，用于输入、编辑和显示表中数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_116",
@@ -1621,7 +2081,11 @@
    "建立查询"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】报表用于将整理好的数据按指定格式显示或打印输出。"
+  "explanation": "【答案】B\n【解析】报表用于将整理好的数据按指定格式显示或打印输出。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_117",
@@ -1635,7 +2099,11 @@
    "多对一"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Access 中最常见的是一对多关系：主表一条记录对应相关表多条记录，通过主键与外键关联。"
+  "explanation": "【答案】A\n【解析】Access 中最常见的是一对多关系：主表一条记录对应相关表多条记录，通过主键与外键关联。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_118",
@@ -1649,7 +2117,11 @@
    "普通文本字段"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】一方的表的主键与多方表的外键建立一对多关系。"
+  "explanation": "【答案】B\n【解析】一方的表的主键与多方表的外键建立一对多关系。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_119",
@@ -1663,7 +2135,11 @@
    "DELETE"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】SELECT 用于查询数据；INSERT 插入、UPDATE 更新、DELETE 删除。"
+  "explanation": "【答案】C\n【解析】SELECT 用于查询数据；INSERT 插入、UPDATE 更新、DELETE 删除。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_120",
@@ -1677,7 +2153,11 @@
    "INSERT"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】INSERT INTO 表名(字段) VALUES(值) 用于插入新记录。"
+  "explanation": "【答案】D\n【解析】INSERT INTO 表名(字段) VALUES(值) 用于插入新记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_121",
@@ -1691,7 +2171,11 @@
    "DELETE"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】UPDATE 表名 SET 字段=新值 WHERE 条件，用于修改满足条件的记录。"
+  "explanation": "【答案】A\n【解析】UPDATE 表名 SET 字段=新值 WHERE 条件，用于修改满足条件的记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_122",
@@ -1705,7 +2189,11 @@
    "UPDATE"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】DELETE FROM 表名 WHERE 条件，用于删除满足条件的记录。"
+  "explanation": "【答案】B\n【解析】DELETE FROM 表名 WHERE 条件，用于删除满足条件的记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_123",
@@ -1719,7 +2207,11 @@
    "指定表名"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】WHERE 子句用于筛选满足条件的记录，如 WHERE 年龄>=18。"
+  "explanation": "【答案】C\n【解析】WHERE 子句用于筛选满足条件的记录，如 WHERE 年龄>=18。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_124",
@@ -1733,7 +2225,11 @@
    "对结果排序"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】ORDER BY 字段名配合 ASC 或 DESC 用于对查询结果排序。"
+  "explanation": "【答案】D\n【解析】ORDER BY 字段名配合 ASC 或 DESC 用于对查询结果排序。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_125",
@@ -1747,7 +2243,11 @@
    "无意义"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】星号表示选取表中的所有字段。"
+  "explanation": "【答案】A\n【解析】星号表示选取表中的所有字段。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_126",
@@ -1761,7 +2261,11 @@
    "ORDER"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】ASC 表示升序（默认），DESC 表示降序。"
+  "explanation": "【答案】B\n【解析】ASC 表示升序（默认），DESC 表示降序。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_127",
@@ -1775,7 +2279,11 @@
    "FROM"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】DESC 表示降序排序，需与 ORDER BY 配合使用。"
+  "explanation": "【答案】C\n【解析】DESC 表示降序排序，需与 ORDER BY 配合使用。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_128",
@@ -1789,7 +2297,11 @@
    "查询成绩及格学生的姓名和成绩"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】该语句从学生表中查询成绩大于等于 60 的记录的姓名和成绩字段。"
+  "explanation": "【答案】D\n【解析】该语句从学生表中查询成绩大于等于 60 的记录的姓名和成绩字段。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_129",
@@ -1803,7 +2315,11 @@
    "视图中的设计"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】通过外部数据选项卡中的导入功能可把 Excel、文本文件等数据导入 Access。"
+  "explanation": "【答案】A\n【解析】通过外部数据选项卡中的导入功能可把 Excel、文本文件等数据导入 Access。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_130",
@@ -1817,7 +2333,11 @@
    "粘贴"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】外部数据中的导出可将 Access 表或查询结果导出为 Excel 等格式。"
+  "explanation": "【答案】B\n【解析】外部数据中的导出可将 Access 表或查询结果导出为 Excel 等格式。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_131",
@@ -1831,7 +2351,11 @@
    "备注"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】字段大小用于限制文本类型字段可输入的字符数，也用于数字类型的取值类型。"
+  "explanation": "【答案】C\n【解析】字段大小用于限制文本类型字段可输入的字符数，也用于数字类型的取值类型。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_132",
@@ -1845,7 +2369,11 @@
    "该字段为主键"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】必填字段为是时，该字段必须输入值，不能留空。"
+  "explanation": "【答案】D\n【解析】必填字段为是时，该字段必须输入值，不能留空。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_133",
@@ -1859,7 +2387,11 @@
    "可由多个字段组成"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】主键值必须唯一且不能为空，可由一个或多个字段组成，值可以重复不是主键特点。"
+  "explanation": "【答案】A\n【解析】主键值必须唯一且不能为空，可由一个或多个字段组成，值可以重复不是主键特点。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_134",
@@ -1873,7 +2405,11 @@
    "刷新表"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】在数据表视图中选中要删除的记录行，按 Delete 键即可删除该记录。"
+  "explanation": "【答案】B\n【解析】在数据表视图中选中要删除的记录行，按 Delete 键即可删除该记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_135",
@@ -1887,7 +2423,11 @@
    "只能输入文本"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】自动编号由系统自动生成，用户不能输入或修改其值。"
+  "explanation": "【答案】C\n【解析】自动编号由系统自动生成，用户不能输入或修改其值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_136",
@@ -1901,7 +2441,11 @@
    "隐藏字段"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】建立表间关系可把数据分散到相关表中并通过关联字段连接，减少冗余、保证一致性。"
+  "explanation": "【答案】C\n【解析】建立表间关系可把数据分散到相关表中并通过关联字段连接，减少冗余、保证一致性。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_137",
@@ -1915,7 +2459,11 @@
    "复制表"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】筛选只显示满足条件的记录，隐藏其他记录，不删除数据。"
+  "explanation": "【答案】A\n【解析】筛选只显示满足条件的记录，隐藏其他记录，不删除数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_138",
@@ -1929,7 +2477,11 @@
    "保持不变"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】升序排序使记录按该字段值从小到大排列，即 A 到 Z、数字从小到大。"
+  "explanation": "【答案】B\n【解析】升序排序使记录按该字段值从小到大排列，即 A 到 Z、数字从小到大。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_139",
@@ -1943,7 +2495,11 @@
    "设置主键"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】显示复选框决定该字段是否出现在查询结果中。"
+  "explanation": "【答案】C\n【解析】显示复选框决定该字段是否出现在查询结果中。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_140",
@@ -1957,7 +2513,11 @@
    "设计表关系"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】在查询设计中切换到 SQL 视图，可直接编写或查看对应的 SQL 语句。"
+  "explanation": "【答案】B\n【解析】在查询设计中切换到 SQL 视图，可直接编写或查看对应的 SQL 语句。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_141",
@@ -1971,7 +2531,11 @@
    "插入学生"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】UPDATE 修改记录，SET 年龄=年龄+1 把所有记录年龄加 1，无 WHERE 则作用于全部记录。"
+  "explanation": "【答案】A\n【解析】UPDATE 修改记录，SET 年龄=年龄+1 把所有记录年龄加 1，无 WHERE 则作用于全部记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_142",
@@ -1985,7 +2549,11 @@
    "不执行"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】没有 WHERE 条件时，UPDATE 和 DELETE 会作用于表中全部记录，需谨慎使用。"
+  "explanation": "【答案】B\n【解析】没有 WHERE 条件时，UPDATE 和 DELETE 会作用于表中全部记录，需谨慎使用。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_143",
@@ -1999,7 +2567,11 @@
    "修改张三信息"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】DELETE FROM ... WHERE ... 删除满足条件的记录，此处删除姓名为“张三”的记录；如果不带WHERE会删除全部记录。"
+  "explanation": "【答案】C\n【解析】DELETE FROM ... WHERE ... 删除满足条件的记录，此处删除姓名为“张三”的记录；如果不带WHERE会删除全部记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_144",
@@ -2013,7 +2585,11 @@
    "统计学生记录总数"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】COUNT 星号用于统计记录行数，此处返回学生表中的记录总数。"
+  "explanation": "【答案】D\n【解析】COUNT 星号用于统计记录行数，此处返回学生表中的记录总数。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_145",
@@ -2027,7 +2603,11 @@
    "备注"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】整数可选字节、整型或长整型；单精度、双精度用于小数。"
+  "explanation": "【答案】A\n【解析】整数可选字节、整型或长整型；单精度、双精度用于小数。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_146",
@@ -2041,7 +2621,11 @@
    "没有区别"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】文本类型最多 255 个字符，备注类型可存储更长的文本。"
+  "explanation": "【答案】C\n【解析】文本类型最多 255 个字符，备注类型可存储更长的文本。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_147",
@@ -2055,7 +2639,11 @@
    "文本框"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】是否类型常以复选框形式显示，勾选表示是，不勾选表示否。"
+  "explanation": "【答案】D\n【解析】是否类型常以复选框形式显示，勾选表示是，不勾选表示否。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_148",
@@ -2069,7 +2657,11 @@
    "标题"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】通过查阅选项卡把字段设为组合框或列表框，可限定输入值来自指定列表。"
+  "explanation": "【答案】B\n【解析】通过查阅选项卡把字段设为组合框或列表框，可限定输入值来自指定列表。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_149",
@@ -2083,7 +2675,11 @@
    "导出数据"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】有效性规则用于限定字段允许输入的值，违反时会提示错误。"
+  "explanation": "【答案】A\n【解析】有效性规则用于限定字段允许输入的值，违反时会提示错误。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_150",
@@ -2097,7 +2693,11 @@
    "自动删除"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】默认值在新记录输入时自动填充该值，可提高输入效率。"
+  "explanation": "【答案】B\n【解析】默认值在新记录输入时自动填充该值，可提高输入效率。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_151",
@@ -2111,7 +2711,11 @@
    "使用窗体"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】在查询设计中可添加多张表，通过关联字段连接，从而检索多表数据。"
+  "explanation": "【答案】B\n【解析】在查询设计中可添加多张表，通过关联字段连接，从而检索多表数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_152",
@@ -2125,7 +2729,11 @@
    "不能保存"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】参数查询在运行时会提示用户输入参数值，从而动态改变查询条件。"
+  "explanation": "【答案】C\n【解析】参数查询在运行时会提示用户输入参数值，从而动态改变查询条件。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_153",
@@ -2139,7 +2747,11 @@
    "删除查询"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】操作查询包括生成表、追加、更新、删除查询；选择查询只检索数据，不属于操作查询。"
+  "explanation": "【答案】A\n【解析】操作查询包括生成表、追加、更新、删除查询；选择查询只检索数据，不属于操作查询。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_154",
@@ -2153,7 +2765,11 @@
    "报表"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】窗体可以基于表或查询作为记录源，用于交互式输入显示数据。"
+  "explanation": "【答案】C\n【解析】窗体可以基于表或查询作为记录源，用于交互式输入显示数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_155",
@@ -2167,7 +2783,11 @@
    "报表不能基于表"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】窗体侧重交互输入与浏览，报表侧重按格式打印输出数据。"
+  "explanation": "【答案】C\n【解析】窗体侧重交互输入与浏览，报表侧重按格式打印输出数据。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_156",
@@ -2181,7 +2801,11 @@
    "减小数据库文件体积并修复错误"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】压缩和修复数据库可回收空间、减小文件体积并修复损坏，属于数据库工具功能。"
+  "explanation": "【答案】D\n【解析】压缩和修复数据库可回收空间、减小文件体积并修复损坏，属于数据库工具功能。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_157",
@@ -2195,7 +2819,11 @@
    "显示字段"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】FROM 指定要查询的表，即数据源。"
+  "explanation": "【答案】A\n【解析】FROM 指定要查询的表，即数据源。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_158",
@@ -2209,7 +2837,11 @@
    "统计人数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】ORDER BY 成绩 DESC 按成绩降序排列，查询只显示姓名字段。"
+  "explanation": "【答案】B\n【解析】ORDER BY 成绩 DESC 按成绩降序排列，查询只显示姓名字段。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_159",
@@ -2223,7 +2855,11 @@
    "查询记录"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】INSERT INTO 配合 VALUES 用于向表中插入一条新记录。"
+  "explanation": "【答案】C\n【解析】INSERT INTO 配合 VALUES 用于向表中插入一条新记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_160",
@@ -2237,7 +2873,11 @@
    "链接表数据仍在外部源，导入表数据存入当前数据库"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】链接表保留与外部数据源的连接，数据不复制；导入表则把数据复制到当前数据库中。"
+  "explanation": "【答案】D\n【解析】链接表保留与外部数据源的连接，数据不复制；导入表则把数据复制到当前数据库中。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_161",
@@ -2251,7 +2891,11 @@
    "只能是查询"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Access 数据库可包含多张表以及查询、窗体、报表、宏、模块等对象。"
+  "explanation": "【答案】A\n【解析】Access 数据库可包含多张表以及查询、窗体、报表、宏、模块等对象。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_162",
@@ -2265,7 +2909,11 @@
    "建立关系"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】宏是由一个或多个操作组成的集合，可自动完成常用任务。"
+  "explanation": "【答案】B\n【解析】宏是由一个或多个操作组成的集合，可自动完成常用任务。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_163",
@@ -2279,7 +2927,11 @@
    "压缩数据库"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】查找功能可在数据表视图中快速定位符合内容的记录。"
+  "explanation": "【答案】C\n【解析】查找功能可在数据表视图中快速定位符合内容的记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_164",
@@ -2293,7 +2945,11 @@
    "冻结窗格"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Access 数据表视图中的冻结字段使指定列在水平滚动时保持可见，类似 Excel 冻结窗格。"
+  "explanation": "【答案】D\n【解析】Access 数据表视图中的冻结字段使指定列在水平滚动时保持可见，类似 Excel 冻结窗格。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_165",
@@ -2307,7 +2963,11 @@
    "建立主键"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】格式属性控制字段值的显示方式，不改变实际存储值。"
+  "explanation": "【答案】A\n【解析】格式属性控制字段值的显示方式，不改变实际存储值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_166",
@@ -2321,7 +2981,11 @@
    "必须自动编号"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】主键值必须唯一且不能为空，但不一定非得是自动编号或文本类型。"
+  "explanation": "【答案】B\n【解析】主键值必须唯一且不能为空，但不一定非得是自动编号或文本类型。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_167",
@@ -2335,7 +2999,11 @@
    "没有主键"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】当单个字段不能唯一标识记录时，可用多个字段联合作为主键，称复合主键。"
+  "explanation": "【答案】C\n【解析】当单个字段不能唯一标识记录时，可用多个字段联合作为主键，称复合主键。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_168",
@@ -2349,7 +3017,11 @@
    "打印数据"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】索引类似书本目录，可提高按该字段查询和排序的效率。"
+  "explanation": "【答案】D\n【解析】索引类似书本目录，可提高按该字段查询和排序的效率。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_169",
@@ -2363,7 +3035,11 @@
    "关闭表"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】数据表视图末尾带星号的行为新记录行，直接输入即可添加记录。"
+  "explanation": "【答案】A\n【解析】数据表视图末尾带星号的行为新记录行，直接输入即可添加记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_170",
@@ -2377,7 +3053,11 @@
    "格式"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】建立关系时启用实施参照完整性可保证相关表之间的数据一致性。"
+  "explanation": "【答案】B\n【解析】建立关系时启用实施参照完整性可保证相关表之间的数据一致性。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_171",
@@ -2391,7 +3071,11 @@
    "覆盖原表"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】导入向导中勾选第一行包含字段名称，可把 Excel 首行作为 Access 字段名。"
+  "explanation": "【答案】B\n【解析】导入向导中勾选第一行包含字段名称，可把 Excel 首行作为 Access 字段名。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_172",
@@ -2405,7 +3089,11 @@
    "求成绩平均值"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】AVG 函数返回某字段的平均值，此处求所有学生成绩的平均分。"
+  "explanation": "【答案】D\n【解析】AVG 函数返回某字段的平均值，此处求所有学生成绩的平均分。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_173",
@@ -2419,7 +3107,11 @@
    "求最大值"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】SUM 返回某数值字段的总和。"
+  "explanation": "【答案】A\n【解析】SUM 返回某数值字段的总和。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_174",
@@ -2433,7 +3125,11 @@
    "求和"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】MAX 返回某字段的最大值；MIN 返回最小值。"
+  "explanation": "【答案】B\n【解析】MAX 返回某字段的最大值；MIN 返回最小值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_175",
@@ -2447,7 +3143,11 @@
    "交叉表查询"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】选择查询是最常用的查询类型，用于从表中检索显示记录。"
+  "explanation": "【答案】C\n【解析】选择查询是最常用的查询类型，用于从表中检索显示记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_176",
@@ -2461,7 +3161,11 @@
    "建立表"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】交叉表查询对记录进行分组汇总，行列交叉显示，类似 Excel 数据透视表。"
+  "explanation": "【答案】B\n【解析】交叉表查询对记录进行分组汇总，行列交叉显示，类似 Excel 数据透视表。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_177",
@@ -2475,7 +3179,11 @@
    "打印表格"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】文本框是最常用的控件，用于输入和显示字段或表达式的值。"
+  "explanation": "【答案】A\n【解析】文本框是最常用的控件，用于输入和显示字段或表达式的值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_178",
@@ -2489,7 +3197,11 @@
    "是数据的一部分"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】报表的页眉页脚在每页的顶部和底部打印，常用于标题、页码、日期。"
+  "explanation": "【答案】B\n【解析】报表的页眉页脚在每页的顶部和底部打印，常用于标题、页码、日期。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_179",
@@ -2503,7 +3215,11 @@
    "宏"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】报表支持分组、汇总和排序，适合按班级分组统计并打印输出。"
+  "explanation": "【答案】C\n【解析】报表支持分组、汇总和排序，适合按班级分组统计并打印输出。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_180",
@@ -2517,7 +3233,11 @@
    "可以像表一样被查看和使用"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】查询结果以数据表形式显示，可作为窗体、报表的数据源，操作类似表。"
+  "explanation": "【答案】D\n【解析】查询结果以数据表形式显示，可作为窗体、报表的数据源，操作类似表。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_181",
@@ -2531,7 +3251,11 @@
    "成绩大于 80"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】BETWEEN 与 AND 搭配选取介于两个值之间的记录，包含边界值。"
+  "explanation": "【答案】A\n【解析】BETWEEN 与 AND 搭配选取介于两个值之间的记录，包含边界值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_182",
@@ -2545,7 +3269,11 @@
    "NOT"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】LIKE 用于模糊匹配，常与通配符配合使用，Access 中星号表示任意多个字符，问号表示一个字符。"
+  "explanation": "【答案】B\n【解析】LIKE 用于模糊匹配，常与通配符配合使用，Access 中星号表示任意多个字符，问号表示一个字符。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_183",
@@ -2559,7 +3287,11 @@
    "小于 80"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】AND 表示两个条件同时满足，即成绩大于 60 并且小于 80，不含边界。"
+  "explanation": "【答案】C\n【解析】AND 表示两个条件同时满足，即成绩大于 60 并且小于 80，不含边界。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_184",
@@ -2573,7 +3305,11 @@
    "普通文本字段"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】一方表中的学号是主键，用来唯一标识学生；在多方表中作为外键。"
+  "explanation": "【答案】B\n【解析】一方表中的学号是主键，用来唯一标识学生；在多方表中作为外键。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_185",
@@ -2587,7 +3323,11 @@
    "不能导出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Access 可把表、查询等对象导出为 Excel、文本、PDF 等多种格式。"
+  "explanation": "【答案】A\n【解析】Access 可把表、查询等对象导出为 Excel、文本、PDF 等多种格式。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_186",
@@ -2601,7 +3341,11 @@
    "筛选不能按条件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】筛选是对当前视图的临时条件显示；查询是保存的数据库对象，可基于多表、可重复运行。"
+  "explanation": "【答案】B\n【解析】筛选是对当前视图的临时条件显示；查询是保存的数据库对象，可基于多表、可重复运行。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_187",
@@ -2615,7 +3359,11 @@
    "双精度"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Access 中数字类型字段的默认字段大小是长整型。"
+  "explanation": "【答案】C\n【解析】Access 中数字类型字段的默认字段大小是长整型。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_188",
@@ -2629,7 +3377,11 @@
    "报表视图"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】在设计视图中可设置字段名称、数据类型及字段大小、格式、默认值等属性。"
+  "explanation": "【答案】C\n【解析】在设计视图中可设置字段名称、数据类型及字段大小、格式、默认值等属性。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_189",
@@ -2643,7 +3395,11 @@
    "统计班级数"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】DISTINCT 用于去除重复值，只显示不重复的班级。"
+  "explanation": "【答案】A\n【解析】DISTINCT 用于去除重复值，只显示不重复的班级。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_190",
@@ -2657,7 +3413,11 @@
    "删除查询"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】参数查询运行时会弹出对话框要求输入条件值。"
+  "explanation": "【答案】B\n【解析】参数查询运行时会弹出对话框要求输入条件值。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_191",
@@ -2671,7 +3431,11 @@
    "右侧"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】数据表视图底部的记录导航栏可切换首记录、上一条、下一条、末记录和新记录。"
+  "explanation": "【答案】C\n【解析】数据表视图底部的记录导航栏可切换首记录、上一条、下一条、末记录和新记录。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_192",
@@ -2685,7 +3449,11 @@
    "带星号的三角形"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】记录导航栏中带星号的按钮用于跳转到新记录行。"
+  "explanation": "【答案】D\n【解析】记录导航栏中带星号的按钮用于跳转到新记录行。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_193",
@@ -2699,7 +3467,11 @@
    "不排序"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】ORDER BY 默认按升序排序。"
+  "explanation": "【答案】A\n【解析】ORDER BY 默认按升序排序。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_194",
@@ -2713,7 +3485,11 @@
    "一个图片文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】数据库是长期存储在计算机内、有组织、可共享的数据集合，Access 用数据库文件统一管理各类对象。"
+  "explanation": "【答案】B\n【解析】数据库是长期存储在计算机内、有组织、可共享的数据集合，Access 用数据库文件统一管理各类对象。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_195",
@@ -2727,7 +3503,11 @@
    "打印预览"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】通过数据库工具中的关系打开关系窗口，可建立、查看和编辑表间关系。"
+  "explanation": "【答案】C\n【解析】通过数据库工具中的关系打开关系窗口，可建立、查看和编辑表间关系。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_196",
@@ -2741,7 +3521,11 @@
    "性别为男的学生所有字段"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】WHERE 条件筛选性别为男的记录，星号返回所有字段。"
+  "explanation": "【答案】D\n【解析】WHERE 条件筛选性别为男的记录，星号返回所有字段。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 2,
+  "score": 10
  },
  {
   "id": "oa2_197",
@@ -2755,7 +3539,11 @@
    "删除"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】单击字段右侧下拉箭头选择降序，可按成绩从高到低排序。"
+  "explanation": "【答案】A\n【解析】单击字段右侧下拉箭头选择降序，可按成绩从高到低排序。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_198",
@@ -2769,7 +3557,11 @@
    "查询"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Access 数据库对象包括表、查询、窗体、报表、宏和模块，宏是其中之一。"
+  "explanation": "【答案】C\n【解析】Access 数据库对象包括表、查询、窗体、报表、宏和模块，宏是其中之一。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_199",
@@ -2783,7 +3575,11 @@
    "只能是宏"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】报表可以基于表或查询作为记录源来生成输出。"
+  "explanation": "【答案】C\n【解析】报表可以基于表或查询作为记录源来生成输出。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  },
  {
   "id": "oa2_200",
@@ -2797,6 +3593,10 @@
    "UPDATE 学生 SET 年龄=年龄+1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】UPDATE 表名 SET 字段=表达式 用于更新记录，此处把所有学生年龄加 1。"
+  "explanation": "【答案】D\n【解析】UPDATE 表名 SET 字段=表达式 用于更新记录，此处把所有学生年龄加 1。",
+  "chapter": 6,
+  "chapterName": "Access数据库",
+  "difficulty": 1,
+  "score": 10
  }
 ]

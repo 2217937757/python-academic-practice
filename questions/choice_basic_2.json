@@ -11,7 +11,11 @@
    "信息对所有人的价值都相同"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】信息必须依附于载体，可被存储、加工、传递并多次使用；信息会随时间变化，价值也因人而异。"
+  "explanation": "【答案】B\n【解析】信息必须依附于载体，可被存储、加工、传递并多次使用；信息会随时间变化，价值也因人而异。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_002",
@@ -25,7 +29,11 @@
    "可处理性"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】共享性指同一信息可被多人同时使用而不减少；依附性指信息需依附载体；时效性指信息会随时间失效。"
+  "explanation": "【答案】A\n【解析】共享性指同一信息可被多人同时使用而不减少；依附性指信息需依附载体；时效性指信息会随时间失效。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_003",
@@ -39,7 +47,11 @@
    "独占性"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】信息可被多个使用者同时使用且不会损耗，称为共享性；物质则会被消耗。"
+  "explanation": "【答案】A\n【解析】信息可被多个使用者同时使用且不会损耗，称为共享性；物质则会被消耗。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_004",
@@ -53,7 +65,11 @@
    "客观性"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】信息的价值会随时间变化，过时信息的价值大大降低，这就是时效性。"
+  "explanation": "【答案】C\n【解析】信息的价值会随时间变化，过时信息的价值大大降低，这就是时效性。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_005",
@@ -67,7 +83,11 @@
    "传递性"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】信息价值取决于使用者的需求和所处情境，因人而异，这就是价值性。"
+  "explanation": "【答案】C\n【解析】信息价值取决于使用者的需求和所处情境，因人而异，这就是价值性。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_006",
@@ -81,7 +101,11 @@
    "价值性"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】信息可以借助语言、文字、网络等通道从一处传到另一处，这就是传递性。"
+  "explanation": "【答案】A\n【解析】信息可以借助语言、文字、网络等通道从一处传到另一处，这就是传递性。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_007",
@@ -95,7 +119,11 @@
    "数据是信息的载体，信息是数据经过解释后的含义"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据是对客观事物的符号记录，经过加工并赋予意义后成为信息；数据是载体，信息是内涵。"
+  "explanation": "【答案】D\n【解析】数据是对客观事物的符号记录，经过加工并赋予意义后成为信息；数据是载体，信息是内涵。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_008",
@@ -109,7 +137,11 @@
    "把作业发送给老师"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】获取是根据需求寻找并收集信息；另存为属存储，求和属加工，发送属传递。"
+  "explanation": "【答案】B\n【解析】获取是根据需求寻找并收集信息；另存为属存储，求和属加工，发送属传递。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_009",
@@ -123,7 +155,11 @@
    "信息加工"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】分类、排序、计算都是对信息的加工处理，目的是让信息更有序、更有价值。"
+  "explanation": "【答案】D\n【解析】分类、排序、计算都是对信息的加工处理，目的是让信息更有序、更有价值。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_010",
@@ -137,7 +173,11 @@
    "音箱"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】移动硬盘是外存储器；显示器、打印机、音箱都是输出设备。"
+  "explanation": "【答案】C\n【解析】移动硬盘是外存储器；显示器、打印机、音箱都是输出设备。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_011",
@@ -151,7 +191,11 @@
    "中央处理器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】IT 即 Information Technology（信息技术）；AI 是人工智能，Internet 是因特网，CPU 是中央处理器。"
+  "explanation": "【答案】B\n【解析】IT 即 Information Technology（信息技术）；AI 是人工智能，Internet 是因特网，CPU 是中央处理器。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_012",
@@ -165,7 +209,11 @@
    "雕刻技术"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】信息技术的核心包括传感、通信、计算机和微电子技术，雕刻属于传统工艺。"
+  "explanation": "【答案】D\n【解析】信息技术的核心包括传感、通信、计算机和微电子技术，雕刻属于传统工艺。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_013",
@@ -179,7 +227,11 @@
    "二进制更符合人的日常习惯"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】电子元件容易表示 0 和 1 两种状态，二进制运算规则简单、可靠性高。"
+  "explanation": "【答案】A\n【解析】电子元件容易表示 0 和 1 两种状态，二进制运算规则简单、可靠性高。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_014",
@@ -193,7 +245,11 @@
    "10 种"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】二进制只有 0 和 1 两个数码，因此一位二进制数只能表示两种状态。"
+  "explanation": "【答案】B\n【解析】二进制只有 0 和 1 两个数码，因此一位二进制数只能表示两种状态。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_015",
@@ -207,7 +263,11 @@
    "4 位"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】标准 ASCII 码用 7 位二进制编码，共可表示 128 个字符；存储时占 1 字节，最高位为 0。"
+  "explanation": "【答案】C\n【解析】标准 ASCII 码用 7 位二进制编码，共可表示 128 个字符；存储时占 1 字节，最高位为 0。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_016",
@@ -221,7 +281,11 @@
    "128 个"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】7 位二进制共有 2 的 7 次方即 128 种组合，标准 ASCII 码定义了 128 个字符。"
+  "explanation": "【答案】D\n【解析】7 位二进制共有 2 的 7 次方即 128 种组合，标准 ASCII 码定义了 128 个字符。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_017",
@@ -235,7 +299,11 @@
    "4 字节"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】计算机以字节为基本存储单位，ASCII 码虽为 7 位，存储时仍占 1 字节。"
+  "explanation": "【答案】C\n【解析】计算机以字节为基本存储单位，ASCII 码虽为 7 位，存储时仍占 1 字节。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_018",
@@ -249,7 +317,11 @@
    "输入码"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】拼音码、五笔码等属于输入码（外码），用于把汉字输入计算机。"
+  "explanation": "【答案】D\n【解析】拼音码、五笔码等属于输入码（外码），用于把汉字输入计算机。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_019",
@@ -263,7 +335,11 @@
    "条形码"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】机内码用于汉字在计算机内部的存储与处理，常用汉字机内码占用 2 个字节。"
+  "explanation": "【答案】A\n【解析】机内码用于汉字在计算机内部的存储与处理，常用汉字机内码占用 2 个字节。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_020",
@@ -277,7 +353,11 @@
    "ASCII 码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】字形码又称输出码，描述汉字的点阵或矢量形状，用于显示和打印。"
+  "explanation": "【答案】B\n【解析】字形码又称输出码，描述汉字的点阵或矢量形状，用于显示和打印。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_021",
@@ -291,7 +371,11 @@
    "区位码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Unicode（统一码）为各国字符分配统一编码，解决了不同编码体系互不兼容的问题。"
+  "explanation": "【答案】B\n【解析】Unicode（统一码）为各国字符分配统一编码，解决了不同编码体系互不兼容的问题。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_022",
@@ -305,7 +389,11 @@
    "采样和量化"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】先按一定间隔采样得到像素点，再对每个像素的颜色或亮度进行量化并用二进制表示。"
+  "explanation": "【答案】D\n【解析】先按一定间隔采样得到像素点，再对每个像素的颜色或亮度进行量化并用二进制表示。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_023",
@@ -319,7 +407,11 @@
    "声道数"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】声音数字化的参数是采样频率、量化位数和声道数；分辨率是图像或屏幕的参数。"
+  "explanation": "【答案】A\n【解析】声音数字化的参数是采样频率、量化位数和声道数；分辨率是图像或屏幕的参数。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_024",
@@ -333,7 +425,11 @@
    "只能用于文本文件"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】有损压缩舍弃部分不易察觉的信息，压缩比高但不可逆；无损压缩才能完全还原。"
+  "explanation": "【答案】C\n【解析】有损压缩舍弃部分不易察觉的信息，压缩比高但不可逆；无损压缩才能完全还原。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_025",
@@ -347,7 +443,11 @@
    "TXT"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】JPEG 是常见的有损压缩图像格式；BMP、PNG 一般为无损存储，TXT 是纯文本。"
+  "explanation": "【答案】C\n【解析】JPEG 是常见的有损压缩图像格式；BMP、PNG 一般为无损存储，TXT 是纯文本。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_026",
@@ -361,7 +461,11 @@
    "文本"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】MP3 是常见的音频压缩格式，采用有损压缩来减小文件体积。"
+  "explanation": "【答案】A\n【解析】MP3 是常见的音频压缩格式，采用有损压缩来减小文件体积。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_027",
@@ -375,7 +479,11 @@
    "信息素养"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】信息素养包括信息意识、信息知识和信息能力，核心是能有效获取、评价并利用信息。"
+  "explanation": "【答案】D\n【解析】信息素养包括信息意识、信息知识和信息能力，核心是能有效获取、评价并利用信息。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_028",
@@ -389,7 +497,11 @@
    "随意改动作者姓名"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】引用他人成果应注明作者和出处，这是尊重知识产权、遵守信息道德的基本要求。"
+  "explanation": "【答案】B\n【解析】引用他人成果应注明作者和出处，这是尊重知识产权、遵守信息道德的基本要求。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_029",
@@ -403,7 +515,11 @@
    "知识产权"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】软件受著作权（版权）保护，未经授权复制、传播或出售他人软件属于侵犯知识产权。"
+  "explanation": "【答案】D\n【解析】软件受著作权（版权）保护，未经授权复制、传播或出售他人软件属于侵犯知识产权。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_030",
@@ -417,7 +533,11 @@
    "转发未经核实的谣言"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】不传谣、尊重隐私、合法使用是信息道德的基本要求。"
+  "explanation": "【答案】C\n【解析】不传谣、尊重隐私、合法使用是信息道德的基本要求。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_031",
@@ -431,7 +551,11 @@
    "传递、加工、获取、存储、利用"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】一般先获取信息，再加工处理，然后存储，按需传递，最后加以利用。"
+  "explanation": "【答案】B\n【解析】一般先获取信息，再加工处理，然后存储，按需传递，最后加以利用。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_032",
@@ -445,7 +569,11 @@
    "给文件重新命名"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】发送邮件是把信息传给他人，属于传递；统计是加工，保存和重命名属于存储与管理。"
+  "explanation": "【答案】A\n【解析】发送邮件是把信息传给他人，属于传递；统计是加工，保存和重命名属于存储与管理。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_033",
@@ -459,7 +587,11 @@
    "解码"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】把连续的模拟信号转成离散数字信号的过程叫数字化，通常经过采样、量化、编码。"
+  "explanation": "【答案】A\n【解析】把连续的模拟信号转成离散数字信号的过程叫数字化，通常经过采样、量化、编码。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_034",
@@ -473,7 +605,11 @@
    "只看标题不看内容"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】应根据需要筛选、甄别和评价信息，避免被虚假或无关信息误导。"
+  "explanation": "【答案】B\n【解析】应根据需要筛选、甄别和评价信息，避免被虚假或无关信息误导。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_035",
@@ -487,7 +623,11 @@
    "相信转发次数最多的"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】通过多个独立、权威的来源核对同一事实，能显著提高信息的可信度。"
+  "explanation": "【答案】C\n【解析】通过多个独立、权威的来源核对同一事实，能显著提高信息的可信度。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_036",
@@ -501,7 +641,11 @@
    "共享性好、冗余低、检索方便"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】数据库可减少数据重复、实现共享并支持快速检索，但仍需录入和维护数据。"
+  "explanation": "【答案】D\n【解析】数据库可减少数据重复、实现共享并支持快速检索，但仍需录入和维护数据。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_037",
@@ -515,7 +659,11 @@
    "信息隐藏"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】信息可视化把抽象数据转换为图表、图形，便于人们理解和分析其中的规律。"
+  "explanation": "【答案】C\n【解析】信息可视化把抽象数据转换为图表、图形，便于人们理解和分析其中的规律。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_038",
@@ -529,7 +677,11 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】GBK编码中一个汉字占2字节；ASCII中英文字符占1字节；UTF-8中汉字通常占3字节。"
+  "explanation": "【答案】B\n【解析】GBK编码中一个汉字占2字节；ASCII中英文字符占1字节；UTF-8中汉字通常占3字节。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_039",
@@ -543,7 +695,11 @@
    "完全没有影响"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】信息技术提高效率、便利生活，同时也会带来信息泛滥、隐私泄露等问题，应辩证看待。"
+  "explanation": "【答案】A\n【解析】信息技术提高效率、便利生活，同时也会带来信息泛滥、隐私泄露等问题，应辩证看待。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_040",
@@ -557,7 +713,11 @@
    "TB"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】换算关系：1TB=1024GB，1GB=1024MB，1MB=1024KB，故TB最大。"
+  "explanation": "【答案】D\n【解析】换算关系：1TB=1024GB，1GB=1024MB，1MB=1024KB，故TB最大。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_041",
@@ -571,7 +731,11 @@
    "输入设备"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】控制器负责取指令、分析指令并发出控制信号；运算器负责算术和逻辑运算；二者合称CPU。"
+  "explanation": "【答案】B\n【解析】控制器负责取指令、分析指令并发出控制信号；运算器负责算术和逻辑运算；二者合称CPU。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_042",
@@ -585,7 +749,11 @@
    "运行维护"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】需求分析明确系统要解决的问题和功能，即“做什么”；概要设计解决“怎么做”。"
+  "explanation": "【答案】A\n【解析】需求分析明确系统要解决的问题和功能，即“做什么”；概要设计解决“怎么做”。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_043",
@@ -599,7 +767,11 @@
    "读写速度比RAM慢很多"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】ROM只读存储器断电后数据不丢失；RAM断电后数据丢失。"
+  "explanation": "【答案】B\n【解析】ROM只读存储器断电后数据不丢失；RAM断电后数据丢失。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_044",
@@ -613,7 +785,11 @@
    "用软件攻击他人电脑"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】利用网络课程学习是信息技术的积极应用；沉迷游戏、传谣、攻击他人都是不当行为。"
+  "explanation": "【答案】C\n【解析】利用网络课程学习是信息技术的积极应用；沉迷游戏、传谣、攻击他人都是不当行为。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_045",
@@ -627,7 +803,11 @@
    "信息不能存储"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】物质和能量使用后会被消耗，而信息可反复使用和共享，不会因使用而减少。"
+  "explanation": "【答案】C\n【解析】物质和能量使用后会被消耗，而信息可反复使用和共享，不会因使用而减少。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_046",
@@ -641,7 +821,11 @@
    "256"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】1字节=8位二进制，可表示2^8=256种不同状态。"
+  "explanation": "【答案】D\n【解析】1字节=8位二进制，可表示2^8=256种不同状态。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_047",
@@ -655,7 +839,11 @@
    "要求精确匹配该短语"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】双引号表示精确检索，搜索引擎按完整短语匹配，从而缩小范围、提高准确性。"
+  "explanation": "【答案】D\n【解析】双引号表示精确检索，搜索引擎按完整短语匹配，从而缩小范围、提高准确性。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_048",
@@ -669,7 +857,11 @@
    "文字搜索和图片搜索"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】全文（关键词）搜索与目录（分类）搜索是搜索引擎的两大类型。"
+  "explanation": "【答案】B\n【解析】全文（关键词）搜索与目录（分类）搜索是搜索引擎的两大类型。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_049",
@@ -683,7 +875,11 @@
    "提炼恰当的关键词"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】准确、简洁的关键词能显著提高检索命中率；整句话或过短字母都会降低效果。"
+  "explanation": "【答案】D\n【解析】准确、简洁的关键词能显著提高检索命中率；整句话或过短字母都会降低效果。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_050",
@@ -697,7 +893,11 @@
    "促进资源共享"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】隐私泄露是信息技术带来的问题之一，其余选项都是积极影响。"
+  "explanation": "【答案】C\n【解析】隐私泄露是信息技术带来的问题之一，其余选项都是积极影响。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_051",
@@ -711,7 +911,11 @@
    "计算机不需要存储器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】冯·诺依曼提出“存储程序”原理：程序与数据统一存储，计算机按程序自动执行。"
+  "explanation": "【答案】B\n【解析】冯·诺依曼提出“存储程序”原理：程序与数据统一存储，计算机按程序自动执行。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_052",
@@ -725,7 +929,11 @@
    "6 个"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】五大部件是运算器、控制器、存储器、输入设备和输出设备。"
+  "explanation": "【答案】A\n【解析】五大部件是运算器、控制器、存储器、输入设备和输出设备。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_053",
@@ -739,7 +947,11 @@
    "显示器和键盘"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】CPU 由运算器和控制器组成，是计算机的核心部件。"
+  "explanation": "【答案】A\n【解析】CPU 由运算器和控制器组成，是计算机的核心部件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_054",
@@ -753,7 +965,11 @@
    "输入设备"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】运算器负责执行算术运算和逻辑运算。"
+  "explanation": "【答案】B\n【解析】运算器负责执行算术运算和逻辑运算。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_055",
@@ -767,7 +983,11 @@
    "输出设备"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】控制器发出控制信号，指挥各部件协同工作。"
+  "explanation": "【答案】C\n【解析】控制器发出控制信号，指挥各部件协同工作。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_056",
@@ -781,7 +1001,11 @@
    "主频"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】主频（时钟频率）反映 CPU 的运算速度，常用 GHz 作单位。"
+  "explanation": "【答案】D\n【解析】主频（时钟频率）反映 CPU 的运算速度，常用 GHz 作单位。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_057",
@@ -795,7 +1019,11 @@
    "键盘的位数"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】字长越长，CPU 一次能处理的数据越多，处理能力通常越强。"
+  "explanation": "【答案】C\n【解析】字长越长，CPU 一次能处理的数据越多，处理能力通常越强。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_058",
@@ -809,7 +1037,11 @@
    "位（bit）"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】位是最小的信息单位，取值只有 0 或 1；8 位组成一个字节。"
+  "explanation": "【答案】D\n【解析】位是最小的信息单位，取值只有 0 或 1；8 位组成一个字节。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_059",
@@ -823,7 +1055,11 @@
    "兆（MB）"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】字节是信息存储的基本单位，1 字节等于 8 位。"
+  "explanation": "【答案】A\n【解析】字节是信息存储的基本单位，1 字节等于 8 位。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_060",
@@ -837,7 +1073,11 @@
    "算法每一步必须明确"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】算法的五个特征：有穷性、确切性、输入项(0个或多个)、输出项(1个或多个)、可行性。"
+  "explanation": "【答案】B\n【解析】算法的五个特征：有穷性、确切性、输入项(0个或多个)、输出项(1个或多个)、可行性。",
+  "chapter": 1,
+  "chapterName": "信息与信息技术",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_061",
@@ -851,7 +1091,11 @@
    "2048"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】计算机内部按二进制换算，1KB = 2 的 10 次方 = 1024 字节。"
+  "explanation": "【答案】B\n【解析】计算机内部按二进制换算，1KB = 2 的 10 次方 = 1024 字节。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_062",
@@ -865,7 +1109,11 @@
    "1024"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】1MB = 2 的 20 次方字节 = 1024KB。"
+  "explanation": "【答案】D\n【解析】1MB = 2 的 20 次方字节 = 1024KB。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_063",
@@ -879,7 +1127,11 @@
    "2048"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】1GB = 1024MB，存储单位按 1024 逐级换算。"
+  "explanation": "【答案】A\n【解析】1GB = 1024MB，存储单位按 1024 逐级换算。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_064",
@@ -893,7 +1145,11 @@
    "1KB"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1TB = 1024GB，远大于 1GB、1MB 和 1KB。"
+  "explanation": "【答案】C\n【解析】1TB = 1024GB，远大于 1GB、1MB 和 1KB。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_065",
@@ -907,7 +1163,11 @@
    "1 位"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】常用汉字机内码用 2 个字节存储，以区别于一字节的 ASCII 字符。"
+  "explanation": "【答案】C\n【解析】常用汉字机内码用 2 个字节存储，以区别于一字节的 ASCII 字符。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_066",
@@ -921,7 +1181,11 @@
    "音箱"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】键盘用于向计算机输入信息；显示器、打印机、音箱都是输出设备。"
+  "explanation": "【答案】A\n【解析】键盘用于向计算机输入信息；显示器、打印机、音箱都是输出设备。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_067",
@@ -935,7 +1199,11 @@
    "打印机"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】打印机把计算机中的信息输出到纸张；鼠标、扫描仪、键盘是输入设备。"
+  "explanation": "【答案】D\n【解析】打印机把计算机中的信息输出到纸张；鼠标、扫描仪、键盘是输入设备。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_068",
@@ -949,7 +1217,11 @@
    "打印机"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】触摸屏既能显示信息（输出），又能通过触碰输入指令。"
+  "explanation": "【答案】B\n【解析】触摸屏既能显示信息（输出），又能通过触碰输入指令。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_069",
@@ -963,7 +1235,11 @@
    "扫描仪"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】扫描仪是输入设备，能把纸质材料数字化后送入计算机。"
+  "explanation": "【答案】D\n【解析】扫描仪是输入设备，能把纸质材料数字化后送入计算机。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_070",
@@ -977,7 +1253,11 @@
    "麦克风"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】条码阅读器（扫描枪）是输入设备，用于读取条形码头信息。"
+  "explanation": "【答案】C\n【解析】条码阅读器（扫描枪）是输入设备，用于读取条形码头信息。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_071",
@@ -991,7 +1271,11 @@
    "寄存器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】U 盘、硬盘、光盘属于外存；内存、Cache、寄存器属于内部高速存储。"
+  "explanation": "【答案】B\n【解析】U 盘、硬盘、光盘属于外存；内存、Cache、寄存器属于内部高速存储。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_072",
@@ -1005,7 +1289,11 @@
    "容量可以无限大"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】RAM 可读可写，但断电后其中的数据会丢失。"
+  "explanation": "【答案】A\n【解析】RAM 可读可写，但断电后其中的数据会丢失。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_073",
@@ -1019,7 +1307,11 @@
    "存取速度最快"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】ROM 中的信息只能读出，断电后仍然保留，如存放 BIOS 的芯片。"
+  "explanation": "【答案】A\n【解析】ROM 中的信息只能读出，断电后仍然保留，如存放 BIOS 的芯片。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_074",
@@ -1033,7 +1325,11 @@
    "光盘"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】速度由快到慢大致为：寄存器、Cache、内存、外存（硬盘、光盘）。"
+  "explanation": "【答案】B\n【解析】速度由快到慢大致为：寄存器、Cache、内存、外存（硬盘、光盘）。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_075",
@@ -1047,7 +1343,11 @@
    "寄存器"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】硬盘是外存储器，断电后数据仍保留；RAM、Cache、寄存器断电后信息丢失。"
+  "explanation": "【答案】C\n【解析】硬盘是外存储器，断电后数据仍保留；RAM、Cache、寄存器断电后信息丢失。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_076",
@@ -1061,7 +1361,11 @@
    "总线"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】总线是 CPU 与其他部件之间传输信息的公共通道。"
+  "explanation": "【答案】D\n【解析】总线是 CPU 与其他部件之间传输信息的公共通道。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_077",
@@ -1075,7 +1379,11 @@
    "调制解调器"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】显卡处理图形数据并输出到显示器；声卡处理声音，网卡负责联网。"
+  "explanation": "【答案】C\n【解析】显卡处理图形数据并输出到显示器；声卡处理声音，网卡负责联网。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_078",
@@ -1089,7 +1397,11 @@
    "网卡"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】网卡（网络接口卡）是计算机连接网络的必备设备。"
+  "explanation": "【答案】D\n【解析】网卡（网络接口卡）是计算机连接网络的必备设备。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_079",
@@ -1103,7 +1415,11 @@
    "应用软件"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】BIOS 固化在 ROM 中，开机时进行自检并引导操作系统启动。"
+  "explanation": "【答案】A\n【解析】BIOS 固化在 ROM 中，开机时进行自检并引导操作系统启动。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_080",
@@ -1117,7 +1433,11 @@
    "画图"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】任务管理器可查看进程、性能并结束无响应程序；资源管理器管理文件。"
+  "explanation": "【答案】B\n【解析】任务管理器可查看进程、性能并结束无响应程序；资源管理器管理文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_081",
@@ -1131,7 +1451,11 @@
    "巨型计算机"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】个人电脑属于微型计算机，简称微机。"
+  "explanation": "【答案】B\n【解析】个人电脑属于微型计算机，简称微机。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_082",
@@ -1145,7 +1469,11 @@
    "程序和数据都存放在存储器中"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】存储程序原理是冯·诺依曼结构的核心，程序与数据统一存放在存储器中。"
+  "explanation": "【答案】D\n【解析】存储程序原理是冯·诺依曼结构的核心，程序与数据统一存放在存储器中。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_083",
@@ -1159,7 +1487,11 @@
    "输入和输出"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】指令一般由操作码（指明做什么）和操作数（指明对谁操作）两部分组成。"
+  "explanation": "【答案】A\n【解析】指令一般由操作码（指明做什么）和操作数（指明对谁操作）两部分组成。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_084",
@@ -1173,7 +1505,11 @@
    "图片文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】.xlsx是Excel/WPS表格文件；.docx是文档，.pptx是演示文稿，.jpg是图片。"
+  "explanation": "【答案】B\n【解析】.xlsx是Excel/WPS表格文件；.docx是文档，.pptx是演示文稿，.jpg是图片。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_085",
@@ -1187,7 +1523,11 @@
    "浏览器"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】编译程序把源程序翻译成计算机可执行的目标程序。"
+  "explanation": "【答案】C\n【解析】编译程序把源程序翻译成计算机可执行的目标程序。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_087",
@@ -1201,7 +1541,11 @@
    "麦克风"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】麦克风是输入设备，把声音输入计算机；音箱是输出设备。"
+  "explanation": "【答案】D\n【解析】麦克风是输入设备，把声音输入计算机；音箱是输出设备。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_088",
@@ -1215,7 +1559,11 @@
    "寄存器"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】硬盘容量大、断电后数据保留，适合长期保存数据。"
+  "explanation": "【答案】B\n【解析】硬盘容量大、断电后数据保留，适合长期保存数据。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_089",
@@ -1229,7 +1577,11 @@
    "1GB = 1024MB"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】计算机存储按 2 的幂换算：1KB=1024B，1MB=1024KB，1GB=1024MB。"
+  "explanation": "【答案】D\n【解析】计算机存储按 2 的幂换算：1KB=1024B，1MB=1024KB，1GB=1024MB。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_090",
@@ -1243,7 +1595,11 @@
    "外存"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】运算器与控制器集成在一起构成中央处理器 CPU。"
+  "explanation": "【答案】C\n【解析】运算器与控制器集成在一起构成中央处理器 CPU。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_091",
@@ -1257,7 +1613,11 @@
    "主板"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】打印机是外部设备；CPU、内存、主板是主机内部部件。"
+  "explanation": "【答案】B\n【解析】打印机是外部设备；CPU、内存、主板是主机内部部件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_092",
@@ -1271,7 +1631,11 @@
    "带宽和协议"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】硬盘通常看容量、转速、接口等指标；主频、字长是 CPU 指标。"
+  "explanation": "【答案】A\n【解析】硬盘通常看容量、转速、接口等指标；主频、字长是 CPU 指标。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_093",
@@ -1285,7 +1649,11 @@
    "质量"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】主频是时钟频率，单位有 Hz、MHz、GHz。"
+  "explanation": "【答案】A\n【解析】主频是时钟频率，单位有 Hz、MHz、GHz。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_094",
@@ -1299,7 +1667,11 @@
    "Alt+F4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Shift+Delete可永久删除文件，不经过回收站；单独Delete移到回收站。"
+  "explanation": "【答案】B\n【解析】Shift+Delete可永久删除文件，不经过回收站；单独Delete移到回收站。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_095",
@@ -1313,7 +1685,11 @@
    "MB"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】bit 表示位，Byte 表示字节，1Byte = 8bit。"
+  "explanation": "【答案】C\n【解析】bit 表示位，Byte 表示字节，1Byte = 8bit。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_096",
@@ -1327,7 +1703,11 @@
    "0 或 1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】二进制位只能取 0 或 1 两个值。"
+  "explanation": "【答案】D\n【解析】二进制位只能取 0 或 1 两个值。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_097",
@@ -1341,7 +1721,11 @@
    "内存"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】作为外存的硬盘容量通常远大于寄存器、Cache 和内存。"
+  "explanation": "【答案】C\n【解析】作为外存的硬盘容量通常远大于寄存器、Cache 和内存。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_098",
@@ -1355,7 +1739,11 @@
    "BIOS 中的自检程序"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】开机后先运行 BIOS 自检（POST），再引导操作系统。"
+  "explanation": "【答案】D\n【解析】开机后先运行 BIOS 自检（POST），再引导操作系统。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cb2_100",
@@ -1369,7 +1757,11 @@
    "MB"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】字节是基本存储单位，由 8 个位组成。"
+  "explanation": "【答案】B\n【解析】字节是基本存储单位，由 8 个位组成。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_101",
@@ -1383,7 +1775,11 @@
    "只用于存放文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】计算机网络实现数据通信、资源共享和分布式处理。"
+  "explanation": "【答案】B\n【解析】计算机网络实现数据通信、资源共享和分布式处理。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_102",
@@ -1397,7 +1793,11 @@
    "LAN"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】LAN 是局域网，MAN 是城域网，WAN 是广域网。"
+  "explanation": "【答案】D\n【解析】LAN 是局域网，MAN 是城域网，WAN 是广域网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_103",
@@ -1411,7 +1811,11 @@
    "个人局域网"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】MAN（城域网）覆盖一个城市，LAN 覆盖较小范围，WAN 跨越更大区域。"
+  "explanation": "【答案】A\n【解析】MAN（城域网）覆盖一个城市，LAN 覆盖较小范围，WAN 跨越更大区域。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_104",
@@ -1425,7 +1829,11 @@
    "蓝牙网"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Internet 是全球性的广域网。"
+  "explanation": "【答案】C\n【解析】Internet 是全球性的广域网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_105",
@@ -1439,7 +1847,11 @@
    "网状型拓扑"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】星型拓扑以中心设备为核心，某节点故障一般不影响全网。"
+  "explanation": "【答案】C\n【解析】星型拓扑以中心设备为核心，某节点故障一般不影响全网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_106",
@@ -1453,7 +1865,11 @@
    "树型"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】总线型拓扑中所有节点连接到同一条总线上。"
+  "explanation": "【答案】A\n【解析】总线型拓扑中所有节点连接到同一条总线上。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_107",
@@ -1467,7 +1883,11 @@
    "环型"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】环型拓扑中节点连成环，信息沿环传递。"
+  "explanation": "【答案】D\n【解析】环型拓扑中节点连成环，信息沿环传递。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_108",
@@ -1481,7 +1901,11 @@
    "环型"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】网状拓扑节点间有多条路径，可靠性高，常用于广域网。"
+  "explanation": "【答案】B\n【解析】网状拓扑节点间有多条路径，可靠性高，常用于广域网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_109",
@@ -1495,7 +1919,11 @@
    "32 位"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】IPv4 地址是 32 位二进制数，常写成点分十进制四段；128 位是 IPv6。"
+  "explanation": "【答案】D\n【解析】IPv4 地址是 32 位二进制数，常写成点分十进制四段；128 位是 IPv6。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_110",
@@ -1509,7 +1937,11 @@
    "16 位"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】IPv6 使用 128 位地址，用于解决 IPv4 地址不足的问题。"
+  "explanation": "【答案】C\n【解析】IPv6 使用 128 位地址，用于解决 IPv4 地址不足的问题。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_111",
@@ -1523,7 +1955,11 @@
    "八进制"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】IPv4 写成四段十进制数，如 192.168.1.1，每段取值 0~255。"
+  "explanation": "【答案】B\n【解析】IPv4 写成四段十进制数，如 192.168.1.1，每段取值 0~255。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_112",
@@ -1537,7 +1973,11 @@
    "0~1024"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】每段由 8 位二进制组成，最大为 255。"
+  "explanation": "【答案】A\n【解析】每段由 8 位二进制组成，最大为 255。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_113",
@@ -1551,7 +1991,11 @@
    "协议和端口"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】IP 地址包含网络号（标识网络）和主机号（标识主机）。"
+  "explanation": "【答案】A\n【解析】IP 地址包含网络号（标识网络）和主机号（标识主机）。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_114",
@@ -1565,7 +2009,11 @@
    "查杀网络病毒"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】子网掩码与 IP 地址按位运算可得到网络地址，用于判断主机所在子网。"
+  "explanation": "【答案】B\n【解析】子网掩码与 IP 地址按位运算可得到网络地址，用于判断主机所在子网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_115",
@@ -1579,7 +2027,11 @@
    "172.16.0.1"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】C 类地址首字节为 192~223；10 开头为 A 类私有，172.16 开头为 B 类私有。"
+  "explanation": "【答案】C\n【解析】C 类地址首字节为 192~223；10 开头为 A 类私有，172.16 开头为 B 类私有。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_116",
@@ -1593,7 +2045,11 @@
    "10.0.0.1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】10.0.0.0~10.255.255.255 是 A 类私有地址段。"
+  "explanation": "【答案】D\n【解析】10.0.0.0~10.255.255.255 是 A 类私有地址段。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_117",
@@ -1607,7 +2063,11 @@
    "0.0.0.0"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】127.0.0.1 指向本机，常用于本机测试。"
+  "explanation": "【答案】C\n【解析】127.0.0.1 指向本机，常用于本机测试。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_118",
@@ -1621,7 +2081,11 @@
    "1.2.3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】IPv4每段必须是0-255且共4段；192.168.1.1合法，其余超出范围或段数不足。"
+  "explanation": "【答案】B\n【解析】IPv4每段必须是0-255且共4段；192.168.1.1合法，其余超出范围或段数不足。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_119",
@@ -1635,7 +2099,11 @@
    "加密数据"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】DHCP 自动为主机分配 IP 等网络参数，免去手工配置。"
+  "explanation": "【答案】A\n【解析】DHCP 自动为主机分配 IP 等网络参数，免去手工配置。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_120",
@@ -1649,7 +2117,11 @@
    "远程登录主机"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】HTTP 是超文本传输协议，用于访问 Web 网页。"
+  "explanation": "【答案】B\n【解析】HTTP 是超文本传输协议，用于访问 Web 网页。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_121",
@@ -1663,7 +2135,11 @@
    "发送电子邮件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】DNS把域名解析为IP地址；DHCP自动分配IP；FTP传文件；SMTP发邮件。"
+  "explanation": "【答案】B\n【解析】DNS把域名解析为IP地址；DHCP自动分配IP；FTP传文件；SMTP发邮件。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_122",
@@ -1677,7 +2153,11 @@
    "SMTP 和 POP3"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】SMTP 用于发送邮件，POP3（或 IMAP）用于接收邮件。"
+  "explanation": "【答案】D\n【解析】SMTP 用于发送邮件，POP3（或 IMAP）用于接收邮件。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_123",
@@ -1691,7 +2171,11 @@
    "HTTP"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】TCP 面向连接、提供可靠传输；IP 负责寻址和路由。"
+  "explanation": "【答案】A\n【解析】TCP 面向连接、提供可靠传输；IP 负责寻址和路由。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_124",
@@ -1705,7 +2189,11 @@
    "服务器位置"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】URL 中的 http 指明使用的协议，后面是域名和路径。"
+  "explanation": "【答案】C\n【解析】URL 中的 http 指明使用的协议，后面是域名和路径。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_125",
@@ -1719,7 +2207,11 @@
    "网卡"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】路由器连接不同网络并负责路径选择；交换机用于同一局域网内设备互联。"
+  "explanation": "【答案】B\n【解析】路由器连接不同网络并负责路径选择；交换机用于同一局域网内设备互联。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_126",
@@ -1733,7 +2225,11 @@
    "文字处理软件"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】浏览器（如 Chrome、Edge）用于访问和显示 Web 资源。"
+  "explanation": "【答案】A\n【解析】浏览器（如 Chrome、Edge）用于访问和显示 Web 资源。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_127",
@@ -1747,7 +2243,11 @@
    "Internet"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】LAN局域网覆盖范围最小（如一间教室、一栋楼）；MAN城域网；WAN广域网。"
+  "explanation": "【答案】C\n【解析】LAN局域网覆盖范围最小（如一间教室、一栋楼）；MAN城域网；WAN广域网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_128",
@@ -1761,7 +2261,11 @@
    "无线广播"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】双绞线（网线）是局域网中最常用的传输介质。"
+  "explanation": "【答案】B\n【解析】双绞线（网线）是局域网中最常用的传输介质。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_129",
@@ -1775,7 +2279,11 @@
    "交换机"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】交换机用于局域网内部连接多台主机并转发数据。"
+  "explanation": "【答案】D\n【解析】交换机用于局域网内部连接多台主机并转发数据。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_130",
@@ -1789,7 +2297,11 @@
    "网卡"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】路由器根据 IP 地址进行路由选择，连接局域网与广域网。"
+  "explanation": "【答案】C\n【解析】路由器根据 IP 地址进行路由选择，连接局域网与广域网。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_131",
@@ -1803,7 +2315,11 @@
    "存储上网数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】调制解调器把数字信号调制成模拟信号以便在线路上传输，接收时再解调。"
+  "explanation": "【答案】B\n【解析】调制解调器把数字信号调制成模拟信号以便在线路上传输，接收时再解调。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_132",
@@ -1817,7 +2333,11 @@
    "显卡"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】光猫/调制解调器实现信号转换，使用户能接入宽带网络。"
+  "explanation": "【答案】A\n【解析】光猫/调制解调器实现信号转换，使用户能接入宽带网络。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_133",
@@ -1831,7 +2351,11 @@
    "1.2.3"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】IPv4 每段必须是 0~255 且共四段；300、256 超范围，1.2.3 只有三段。"
+  "explanation": "【答案】A\n【解析】IPv4 每段必须是 0~255 且共四段；300、256 超范围，1.2.3 只有三段。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_134",
@@ -1845,7 +2369,11 @@
    "动态主机配置系统"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】DNS 负责完成域名到 IP 地址的解析。"
+  "explanation": "【答案】B\n【解析】DNS 负责完成域名到 IP 地址的解析。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_135",
@@ -1859,7 +2387,11 @@
    "DNS"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】网页访问使用 HTTP，HTTPS 是在其基础上的加密版本。"
+  "explanation": "【答案】C\n【解析】网页访问使用 HTTP，HTTPS 是在其基础上的加密版本。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_136",
@@ -1873,7 +2405,11 @@
    "Wi-Fi"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Wi-Fi 基于无线标准实现局域网接入；FTP、DNS、HTTP 是网络协议。"
+  "explanation": "【答案】D\n【解析】Wi-Fi 基于无线标准实现局域网接入；FTP、DNS、HTTP 是网络协议。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_137",
@@ -1887,7 +2423,11 @@
    "光纤主干传输"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】蓝牙用于几米范围内的设备间无线通信，如耳机与手机连接。"
+  "explanation": "【答案】C\n【解析】蓝牙用于几米范围内的设备间无线通信，如耳机与手机连接。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_138",
@@ -1901,7 +2441,11 @@
    "bps（比特每秒）"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】带宽表示单位时间内传输的数据位数，单位是 bps。"
+  "explanation": "【答案】D\n【解析】带宽表示单位时间内传输的数据位数，单位是 bps。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_139",
@@ -1915,7 +2459,11 @@
    "查杀网络病毒"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】IP 地址用于在网络中定位和标识主机。"
+  "explanation": "【答案】A\n【解析】IP 地址用于在网络中定位和标识主机。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_140",
@@ -1929,7 +2477,11 @@
    "网卡"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】路由器工作在网络层，依据 IP 地址转发数据。"
+  "explanation": "【答案】B\n【解析】路由器工作在网络层，依据 IP 地址转发数据。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_141",
@@ -1943,7 +2495,11 @@
    "加密传输数据"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】集线器工作在物理层，收到数据会向所有端口广播。"
+  "explanation": "【答案】B\n【解析】集线器工作在物理层，收到数据会向所有端口广播。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_142",
@@ -1957,7 +2513,11 @@
    "网关（路由器）"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】网关/路由器连接内部网络与外部网络。"
+  "explanation": "【答案】D\n【解析】网关/路由器连接内部网络与外部网络。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_143",
@@ -1971,7 +2531,11 @@
    "TCP/IP"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Word 是文字处理软件，其余都是网络协议。"
+  "explanation": "【答案】A\n【解析】Word 是文字处理软件，其余都是网络协议。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_144",
@@ -1985,7 +2549,11 @@
    "传输介质的材料"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】拓扑描述节点与链路的排列方式，如星型、总线型、环型。"
+  "explanation": "【答案】C\n【解析】拓扑描述节点与链路的排列方式，如星型、总线型、环型。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_145",
@@ -1999,7 +2567,11 @@
    "只能使用双绞线"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】WAN 跨越城市、国家，常借助电信等公共网络。"
+  "explanation": "【答案】C\n【解析】WAN 跨越城市、国家，常借助电信等公共网络。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_146",
@@ -2013,7 +2585,11 @@
    "扫描仪"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】路由器负责路径选择和数据包转发。"
+  "explanation": "【答案】A\n【解析】路由器负责路径选择和数据包转发。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_147",
@@ -2027,7 +2603,11 @@
    "域名"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】域名标识服务器；http 是协议，index.html 是路径。"
+  "explanation": "【答案】D\n【解析】域名标识服务器；http 是协议，index.html 是路径。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_148",
@@ -2041,7 +2621,11 @@
    "53"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】FTP 控制连接默认端口为 21；HTTP 为 80，SMTP 为 25，DNS 为 53。"
+  "explanation": "【答案】B\n【解析】FTP 控制连接默认端口为 21；HTTP 为 80，SMTP 为 25，DNS 为 53。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_149",
@@ -2055,7 +2639,11 @@
    "使用即时通讯软件与同学聊天"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】即时通讯是网络信息交流；其余是本地软件应用。"
+  "explanation": "【答案】D\n【解析】即时通讯是网络信息交流；其余是本地软件应用。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_150",
@@ -2069,7 +2657,11 @@
    "局域网和广域网"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】通信子网负责数据传输，资源子网负责数据处理与资源共享。"
+  "explanation": "【答案】C\n【解析】通信子网负责数据传输，资源子网负责数据处理与资源共享。",
+  "chapter": 3,
+  "chapterName": "计算机网络",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_151",
@@ -2083,7 +2675,11 @@
    "共享性、传递性、时效性"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】保密性防止泄露，完整性防止篡改，可用性保证授权用户能正常使用。"
+  "explanation": "【答案】B\n【解析】保密性防止泄露，完整性防止篡改，可用性保证授权用户能正常使用。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_152",
@@ -2097,7 +2693,11 @@
    "共享性"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】保密性确保信息只被授权者访问，防止信息泄露。"
+  "explanation": "【答案】A\n【解析】保密性确保信息只被授权者访问，防止信息泄露。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_153",
@@ -2111,7 +2711,11 @@
    "传递性"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】完整性保证信息在存储传输中未被非法修改。"
+  "explanation": "【答案】A\n【解析】完整性保证信息在存储传输中未被非法修改。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_154",
@@ -2125,7 +2729,11 @@
    "价值性"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】可用性保证系统和数据能被授权用户正常使用。"
+  "explanation": "【答案】B\n【解析】可用性保证系统和数据能被授权用户正常使用。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_155",
@@ -2139,7 +2747,11 @@
    "自然现象"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】计算机病毒是人为编制的、能自我复制并破坏系统的恶意程序。"
+  "explanation": "【答案】C\n【解析】计算机病毒是人为编制的、能自我复制并破坏系统的恶意程序。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_156",
@@ -2153,7 +2765,11 @@
    "传染性（能自我复制）"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】病毒能自我复制并传播，传染性是其最本质的特征。"
+  "explanation": "【答案】D\n【解析】病毒能自我复制并传播，传染性是其最本质的特征。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_157",
@@ -2167,7 +2783,11 @@
    "破坏性"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】病毒具有传染性、潜伏性、破坏性、隐蔽性等，不会自动修复漏洞。"
+  "explanation": "【答案】C\n【解析】病毒具有传染性、潜伏性、破坏性、隐蔽性等，不会自动修复漏洞。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_158",
@@ -2181,7 +2801,11 @@
    "通过 U 盘、网络下载和邮件附件"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】病毒常借助移动存储、网络下载、邮件附件等途径传播。"
+  "explanation": "【答案】D\n【解析】病毒常借助移动存储、网络下载、邮件附件等途径传播。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_159",
@@ -2195,7 +2819,11 @@
    "数据库管理系统"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】杀毒软件可检测并清除病毒，需要定期更新病毒库。"
+  "explanation": "【答案】A\n【解析】杀毒软件可检测并清除病毒，需要定期更新病毒库。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_160",
@@ -2209,7 +2837,11 @@
    "随意关闭防护"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】新病毒不断出现，只有更新病毒库才能识别并查杀。"
+  "explanation": "【答案】B\n【解析】新病毒不断出现，只有更新病毒库才能识别并查杀。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_161",
@@ -2223,7 +2855,11 @@
    "只能感染 U 盘"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】木马伪装诱骗用户运行，秘密执行恶意功能，通常不自我复制。"
+  "explanation": "【答案】B\n【解析】木马伪装诱骗用户运行，秘密执行恶意功能，通常不自我复制。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_162",
@@ -2237,7 +2873,11 @@
    "木马通常不自我复制，靠伪装诱骗安装"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】病毒能自我复制感染，木马靠伪装诱导安装、一般不主动复制。"
+  "explanation": "【答案】D\n【解析】病毒能自我复制感染，木马靠伪装诱导安装、一般不主动复制。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_163",
@@ -2251,7 +2891,11 @@
    "完全不联网"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】蠕虫可独立通过网络自我复制传播，常造成网络拥塞。"
+  "explanation": "【答案】A\n【解析】蠕虫可独立通过网络自我复制传播，常造成网络拥塞。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_164",
@@ -2265,7 +2909,11 @@
    "减少延迟"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】HTTPS在HTTP基础上加入SSL/TLS加密，保证传输安全；默认端口443。"
+  "explanation": "【答案】A\n【解析】HTTPS在HTTP基础上加入SSL/TLS加密，保证传输安全；默认端口443。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_165",
@@ -2279,7 +2927,11 @@
    "显示器与显卡之间"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】防火墙位于内网与外网的边界，控制内外网之间的访问。"
+  "explanation": "【答案】C\n【解析】防火墙位于内网与外网的边界，控制内外网之间的访问。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_166",
@@ -2293,7 +2945,11 @@
    "安装杀毒软件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】快递单含姓名电话地址，随意丢弃可能被他人获取造成信息泄露。"
+  "explanation": "【答案】B\n【解析】快递单含姓名电话地址，随意丢弃可能被他人获取造成信息泄露。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_167",
@@ -2307,7 +2963,11 @@
    "明文"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】明文经过加密变成密文，解密后还原为明文。"
+  "explanation": "【答案】D\n【解析】明文经过加密变成密文，解密后还原为明文。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_168",
@@ -2321,7 +2981,11 @@
    "密码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】明文加密后成为密文，只有解密后才能恢复可读。"
+  "explanation": "【答案】B\n【解析】明文加密后成为密文，只有解密后才能恢复可读。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_169",
@@ -2335,7 +2999,11 @@
    "密钥"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】密钥是加解密算法的关键参数，必须妥善保管。"
+  "explanation": "【答案】D\n【解析】密钥是加解密算法的关键参数，必须妥善保管。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_170",
@@ -2349,7 +3017,11 @@
    "只能加密不能解密"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】对称加密速度快，但密钥的分发和管理较困难。"
+  "explanation": "【答案】C\n【解析】对称加密速度快，但密钥的分发和管理较困难。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_171",
@@ -2363,7 +3035,11 @@
    "只用一组密码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】公钥公开、私钥保密，解决了对称加密中密钥分发的难题。"
+  "explanation": "【答案】B\n【解析】公钥公开、私钥保密，解决了对称加密中密钥分发的难题。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_172",
@@ -2377,7 +3053,11 @@
    "公钥必须保密，私钥可以公开"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】公钥用于加密或验签可公开，私钥用于解密或签名必须保密。"
+  "explanation": "【答案】A\n【解析】公钥用于加密或验签可公开，私钥用于解密或签名必须保密。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_173",
@@ -2391,7 +3071,11 @@
    "12"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1011₂ = 1×8+0×4+1×2+1×1 = 11。"
+  "explanation": "【答案】C\n【解析】1011₂ = 1×8+0×4+1×2+1×1 = 11。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_174",
@@ -2405,7 +3089,11 @@
    "20080101"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】强密码应足够长，并包含大小写字母、数字和符号，避免纯数字与常见单词。"
+  "explanation": "【答案】B\n【解析】强密码应足够长，并包含大小写字母、数字和符号，避免纯数字与常见单词。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_175",
@@ -2419,7 +3107,11 @@
    "把密码告诉他人"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】一码多用和简单密码风险高，应区分账户并定期更换。"
+  "explanation": "【答案】C\n【解析】一码多用和简单密码风险高，应区分账户并定期更换。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_176",
@@ -2433,7 +3125,11 @@
    "确认用户的真实身份"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】身份认证通过口令、指纹等验证用户身份，是访问控制的基础。"
+  "explanation": "【答案】D\n【解析】身份认证通过口令、指纹等验证用户身份，是访问控制的基础。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_177",
@@ -2447,7 +3143,11 @@
    "调节音量"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】指纹、口令、验证码、人脸识别等都可以用于身份认证。"
+  "explanation": "【答案】C\n【解析】指纹、口令、验证码、人脸识别等都可以用于身份认证。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_178",
@@ -2461,7 +3161,11 @@
    "结合两种不同的凭据来验证身份"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】例如“密码 + 短信验证码”，安全性高于单一密码。"
+  "explanation": "【答案】D\n【解析】例如“密码 + 短信验证码”，安全性高于单一密码。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_179",
@@ -2475,7 +3179,11 @@
    "大型搜索引擎"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】钓鱼网站仿冒真实站点诱导用户输入敏感信息，应注意核对网址。"
+  "explanation": "【答案】A\n【解析】钓鱼网站仿冒真实站点诱导用户输入敏感信息，应注意核对网址。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_180",
@@ -2489,7 +3197,11 @@
    "转发给所有好友"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】这是常见诈骗，切勿轻信、转账或泄露个人信息。"
+  "explanation": "【答案】B\n【解析】这是常见诈骗，切勿轻信、转账或泄露个人信息。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_181",
@@ -2503,7 +3215,11 @@
    "把住址告诉陌生网友"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】随意公开个人信息容易被滥用，应增强隐私保护意识。"
+  "explanation": "【答案】B\n【解析】随意公开个人信息容易被滥用，应增强隐私保护意识。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_182",
@@ -2517,7 +3233,11 @@
    "在数据丢失后可以恢复"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】定期备份能在误删、病毒破坏或故障后恢复重要数据。"
+  "explanation": "【答案】D\n【解析】定期备份能在误删、病毒破坏或故障后恢复重要数据。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_183",
@@ -2531,7 +3251,11 @@
    "删除无用文件"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】补丁用于修复漏洞、减少被攻击的风险。"
+  "explanation": "【答案】A\n【解析】补丁用于修复漏洞、减少被攻击的风险。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_184",
@@ -2545,7 +3269,11 @@
    "网页设计人员"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】恶意黑客未经授权入侵系统，危害信息安全。"
+  "explanation": "【答案】C\n【解析】恶意黑客未经授权入侵系统，危害信息安全。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_185",
@@ -2559,7 +3287,11 @@
    "提高网速"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】DoS 通过大量请求耗尽目标资源，使合法用户无法获得服务。"
+  "explanation": "【答案】C\n【解析】DoS 通过大量请求耗尽目标资源，使合法用户无法获得服务。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_186",
@@ -2573,7 +3305,11 @@
    "把 U 盘借给所有人使用"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】U 盘是病毒传播的重要途径，应先查杀并关闭自动运行功能。"
+  "explanation": "【答案】A\n【解析】U 盘是病毒传播的重要途径，应先查杀并关闭自动运行功能。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_187",
@@ -2587,7 +3323,11 @@
    "先确认来源并用杀毒软件扫描"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】邮件附件常携带病毒，需谨慎确认来源并扫描后再打开。"
+  "explanation": "【答案】D\n【解析】邮件附件常携带病毒，需谨慎确认来源并扫描后再打开。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_188",
@@ -2601,7 +3341,11 @@
    "下载后不检查直接运行"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】选择正规来源并配合杀毒扫描，可显著降低感染风险。"
+  "explanation": "【答案】B\n【解析】选择正规来源并配合杀毒扫描，可显著降低感染风险。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_189",
@@ -2615,7 +3359,11 @@
    "限制用户只能访问其被授权的资源"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】访问控制确保只有授权用户在授权范围内访问资源。"
+  "explanation": "【答案】D\n【解析】访问控制确保只有授权用户在授权范围内访问资源。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_190",
@@ -2629,7 +3377,11 @@
    "向周围人共享文件"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】公共网络安全性低，敏感操作应尽量避开或使用加密通道。"
+  "explanation": "【答案】C\n【解析】公共网络安全性低，敏感操作应尽量避开或使用加密通道。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_191",
@@ -2643,7 +3395,11 @@
    "生日数字"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】强密码应包含大小写字母、数字和特殊符号且长度足够，P@ssw0rd2026!最符合。"
+  "explanation": "【答案】C\n【解析】强密码应包含大小写字母、数字和特殊符号且长度足够，P@ssw0rd2026!最符合。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_192",
@@ -2657,7 +3413,11 @@
    "定期修改密码"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】钓鱼链接常骗取账号密码，是常见的盗号手段。"
+  "explanation": "【答案】A\n【解析】钓鱼链接常骗取账号密码，是常见的盗号手段。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_193",
@@ -2671,7 +3431,11 @@
    "鼠标变重"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】病毒常导致运行变慢、频繁弹窗、文件损坏等异常。"
+  "explanation": "【答案】A\n【解析】病毒常导致运行变慢、频繁弹窗、文件损坏等异常。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_194",
@@ -2685,7 +3449,11 @@
    "可以完全替代杀毒软件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】防火墙与杀毒软件功能不同，需配合使用。"
+  "explanation": "【答案】B\n【解析】防火墙与杀毒软件功能不同，需配合使用。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_195",
@@ -2699,7 +3467,11 @@
    "定期更换密码"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】简单连续的字符容易被破解，应使用足够复杂的强密码。"
+  "explanation": "【答案】C\n【解析】简单连续的字符容易被破解，应使用足够复杂的强密码。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_196",
@@ -2713,7 +3485,11 @@
    "Tab"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Shift用于选择连续多个文件；Ctrl用于选择不连续的多个文件。"
+  "explanation": "【答案】B\n【解析】Shift用于选择连续多个文件；Ctrl用于选择不连续的多个文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_197",
@@ -2727,7 +3503,11 @@
    "随意群发给多人"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】加密通道能防止数据在传输中被窃听或篡改。"
+  "explanation": "【答案】C\n【解析】加密通道能防止数据在传输中被窃听或篡改。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_198",
@@ -2741,7 +3521,11 @@
    "通过欺骗手段诱导用户泄露信息"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】社会工程学利用人的信任或疏忽骗取信息，如冒充客服。"
+  "explanation": "【答案】D\n【解析】社会工程学利用人的信任或疏忽骗取信息，如冒充客服。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_199",
@@ -2755,7 +3539,11 @@
    "加密能解决所有问题"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】信息安全是系统工程，需要技术、制度、法律和用户意识相结合。"
+  "explanation": "【答案】A\n【解析】信息安全是系统工程，需要技术、制度、法律和用户意识相结合。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_200",
@@ -2769,7 +3557,11 @@
    "重装所有软件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】先断网防止扩散，再查杀修复，必要时备份数据后重装系统。"
+  "explanation": "【答案】B\n【解析】先断网防止扩散，再查杀修复，必要时备份数据后重装系统。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_201",
@@ -2783,7 +3575,11 @@
    "游戏软件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】操作系统管理软硬件资源，是系统软件的核心。"
+  "explanation": "【答案】B\n【解析】操作系统管理软硬件资源，是系统软件的核心。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_202",
@@ -2797,7 +3593,11 @@
    "Windows"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Windows 是操作系统；Word、Excel、Photoshop 是应用软件。"
+  "explanation": "【答案】D\n【解析】Windows 是操作系统；Word、Excel、Photoshop 是应用软件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_203",
@@ -2811,7 +3611,11 @@
    "Android"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】WPS 是办公软件；Linux、macOS、Android 都是操作系统。"
+  "explanation": "【答案】A\n【解析】WPS 是办公软件；Linux、macOS、Android 都是操作系统。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_204",
@@ -2825,7 +3629,11 @@
    "计算器"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】设备管理器可查看和管理硬件设备及其驱动；其余为应用工具。"
+  "explanation": "【答案】A\n【解析】设备管理器可查看和管理硬件设备及其驱动；其余为应用工具。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_205",
@@ -2839,7 +3647,11 @@
    "数据压缩"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】网上支付依赖加密（如SSL/TLS）保证传输安全，并用数字证书/认证确认身份。"
+  "explanation": "【答案】A\n【解析】网上支付依赖加密（如SSL/TLS）保证传输安全，并用数字证书/认证确认身份。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_206",
@@ -2853,7 +3665,11 @@
    "Unix"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】安卓和 iOS 是主流的手机操作系统。"
+  "explanation": "【答案】A\n【解析】安卓和 iOS 是主流的手机操作系统。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_207",
@@ -2867,7 +3683,11 @@
    "标识文件类型并关联打开程序"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】扩展名如 .docx、.jpg 帮助系统识别文件类型并选择相应程序打开。"
+  "explanation": "【答案】D\n【解析】扩展名如 .docx、.jpg 帮助系统识别文件类型并选择相应程序打开。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_208",
@@ -2881,7 +3701,11 @@
    ".exe"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】.txt 是纯文本文件；.jpg 是图像，.mp3 是音频，.exe 是可执行文件。"
+  "explanation": "【答案】B\n【解析】.txt 是纯文本文件；.jpg 是图像，.mp3 是音频，.exe 是可执行文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_209",
@@ -2895,7 +3719,11 @@
    ".jpg"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】.jpg、.png 是图像格式；.docx 是文档，.xlsx 是表格，.mp4 是视频。"
+  "explanation": "【答案】D\n【解析】.jpg、.png 是图像格式；.docx 是文档，.xlsx 是表格，.mp4 是视频。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_210",
@@ -2909,7 +3737,11 @@
    "记事本"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】.xlsx 是 Excel 工作簿格式，通常用 Excel 打开。"
+  "explanation": "【答案】C\n【解析】.xlsx 是 Excel 工作簿格式，通常用 Excel 打开。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_211",
@@ -2923,7 +3755,11 @@
    "图像文件"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】.docx 是 Word 文字处理文档的默认格式。"
+  "explanation": "【答案】B\n【解析】.docx 是 Word 文字处理文档的默认格式。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_212",
@@ -2937,7 +3773,11 @@
    "压缩文件"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】.pptx 是 PowerPoint 演示文稿的默认格式。"
+  "explanation": "【答案】A\n【解析】.pptx 是 PowerPoint 演示文稿的默认格式。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_213",
@@ -2951,7 +3791,11 @@
    ".xlsx"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】.mp3 是音频格式；.jpg 是图像，.docx 是文档，.xlsx 是表格。"
+  "explanation": "【答案】A\n【解析】.mp3 是音频格式；.jpg 是图像，.docx 是文档，.xlsx 是表格。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_214",
@@ -2965,7 +3809,11 @@
    "缓存区"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】剪贴板暂存复制或剪切的数据，供粘贴时使用。"
+  "explanation": "【答案】B\n【解析】剪贴板暂存复制或剪切的数据，供粘贴时使用。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_215",
@@ -2979,7 +3827,11 @@
    "桌面"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】普通删除先进入回收站，必要时可还原；按 Shift+Delete 则是彻底删除。"
+  "explanation": "【答案】C\n【解析】普通删除先进入回收站，必要时可还原；按 Shift+Delete 则是彻底删除。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_216",
@@ -2993,7 +3845,11 @@
    "复制"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Ctrl+C 是复制，Ctrl+V 是粘贴，Ctrl+X 是剪切，Ctrl+Z 是撤销。"
+  "explanation": "【答案】D\n【解析】Ctrl+C 是复制，Ctrl+V 是粘贴，Ctrl+X 是剪切，Ctrl+Z 是撤销。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_217",
@@ -3007,7 +3863,11 @@
    "全选"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Ctrl+V 把剪贴板中的内容粘贴到当前位置。"
+  "explanation": "【答案】C\n【解析】Ctrl+V 把剪贴板中的内容粘贴到当前位置。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_218",
@@ -3021,7 +3881,11 @@
    "撤销上一步操作"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作，Ctrl+Y 通常可重做。"
+  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作，Ctrl+Y 通常可重做。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_219",
@@ -3035,7 +3899,11 @@
    "关闭窗口"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Ctrl+S 用于保存当前正在编辑的文件。"
+  "explanation": "【答案】A\n【解析】Ctrl+S 用于保存当前正在编辑的文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_220",
@@ -3049,7 +3917,11 @@
    "环形结构"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】文件夹可以层层嵌套，形成树形目录结构，便于分类管理。"
+  "explanation": "【答案】B\n【解析】文件夹可以层层嵌套，形成树形目录结构，便于分类管理。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_221",
@@ -3063,7 +3935,11 @@
    "网络路径"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】绝对路径从根目录写起；相对路径相对于当前目录。"
+  "explanation": "【答案】B\n【解析】绝对路径从根目录写起；相对路径相对于当前目录。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_222",
@@ -3077,7 +3953,11 @@
    "我的作业_01.docx"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Windows 文件名不能包含 \\ / : * ? \" < > | 等字符。"
+  "explanation": "【答案】D\n【解析】Windows 文件名不能包含 \\ / : * ? \" < > | 等字符。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_223",
@@ -3091,7 +3971,11 @@
    "汉字"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】文件名中不能包含 \\ / : * ? \" < > | 等字符，空格、下划线、汉字可以使用。"
+  "explanation": "【答案】A\n【解析】文件名中不能包含 \\ / : * ? \" < > | 等字符，空格、下划线、汉字可以使用。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_224",
@@ -3105,7 +3989,11 @@
    "文件被压缩"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】只读属性可防止文件被误改；是否显示则由隐藏属性控制。"
+  "explanation": "【答案】C\n【解析】只读属性可防止文件被误改；是否显示则由隐藏属性控制。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_225",
@@ -3119,7 +4007,11 @@
    "画图程序"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】文件资源管理器用于浏览、组织和管理文件。"
+  "explanation": "【答案】C\n【解析】文件资源管理器用于浏览、组织和管理文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_226",
@@ -3133,7 +4025,11 @@
    "查看系统性能"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】任务管理器用于管理进程和查看性能，不能编辑文档。"
+  "explanation": "【答案】A\n【解析】任务管理器用于管理进程和查看性能，不能编辑文档。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_227",
@@ -3147,7 +4043,11 @@
    "从官方渠道获取并按提示安装"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】选择官方渠道并配合安全扫描，能降低安装恶意软件的风险。"
+  "explanation": "【答案】D\n【解析】选择官方渠道并配合安全扫描，能降低安装恶意软件的风险。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_228",
@@ -3161,7 +4061,11 @@
    "重启电脑会自动卸载"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】正规卸载能清理关联文件和系统设置，避免残留。"
+  "explanation": "【答案】B\n【解析】正规卸载能清理关联文件和系统设置，避免残留。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_229",
@@ -3175,7 +4079,11 @@
    "窃取他人账号密码"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】引用注明出处是尊重知识产权的表现，符合信息社会责任。"
+  "explanation": "【答案】C\n【解析】引用注明出处是尊重知识产权的表现，符合信息社会责任。",
+  "chapter": 4,
+  "chapterName": "信息安全与社会责任",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_230",
@@ -3189,7 +4097,11 @@
    "只能在特定电脑上使用"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】开源软件的源代码开放，如 Linux、Firefox，允许使用与改进。"
+  "explanation": "【答案】C\n【解析】开源软件的源代码开放，如 Linux、Firefox，允许使用与改进。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_231",
@@ -3203,7 +4115,11 @@
    "画图程序"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Word 用于文字处理；Excel 处理表格，PowerPoint 制作演示文稿。"
+  "explanation": "【答案】B\n【解析】Word 用于文字处理；Excel 处理表格，PowerPoint 制作演示文稿。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_232",
@@ -3217,7 +4133,11 @@
    "“插入”选项卡"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】字体、字号等基本格式设置在“开始”选项卡的字体组中。"
+  "explanation": "【答案】A\n【解析】字体、字号等基本格式设置在“开始”选项卡的字体组中。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_233",
@@ -3231,7 +4151,11 @@
    "“引用”选项卡"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】对齐方式、缩进和行距在“开始”选项卡的段落组中设置。"
+  "explanation": "【答案】A\n【解析】对齐方式、缩进和行距在“开始”选项卡的段落组中设置。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_234",
@@ -3245,7 +4169,11 @@
    "文本框"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】单元格是 Excel 存储数据的基本单位，由所在的行和列确定位置。"
+  "explanation": "【答案】B\n【解析】单元格是 Excel 存储数据的基本单位，由所在的行和列确定位置。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_235",
@@ -3259,7 +4187,11 @@
    "一个固定公式"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】单元格地址由列标和行号组成，A1 即 A 列第 1 行。"
+  "explanation": "【答案】C\n【解析】单元格地址由列标和行号组成，A1 即 A 列第 1 行。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_236",
@@ -3273,7 +4205,11 @@
    "SUM"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】SUM 求和，AVERAGE 求平均值，COUNT 计数，MAX 求最大值。"
+  "explanation": "【答案】D\n【解析】SUM 求和，AVERAGE 求平均值，COUNT 计数，MAX 求最大值。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_237",
@@ -3287,7 +4223,11 @@
    "MIN"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】AVERAGE 计算一组数值的平均值。"
+  "explanation": "【答案】C\n【解析】AVERAGE 计算一组数值的平均值。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_238",
@@ -3301,7 +4241,11 @@
    "="
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】Excel 公式以等号开头，例如 =SUM(A1:A10)。"
+  "explanation": "【答案】D\n【解析】Excel 公式以等号开头，例如 =SUM(A1:A10)。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_239",
@@ -3315,7 +4259,11 @@
    "大纲视图"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】幻灯片编辑区用于设计和编辑当前这张幻灯片的内容。"
+  "explanation": "【答案】A\n【解析】幻灯片编辑区用于设计和编辑当前这张幻灯片的内容。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_240",
@@ -3329,7 +4277,11 @@
    "“审阅”选项卡"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】切换效果在“切换”选项卡设置；对象动画在“动画”选项卡设置。"
+  "explanation": "【答案】B\n【解析】切换效果在“切换”选项卡设置；对象动画在“动画”选项卡设置。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_241",
@@ -3343,7 +4295,11 @@
    "记事本"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】PowerPoint（WPS 演示）用于制作演示文稿。"
+  "explanation": "【答案】B\n【解析】PowerPoint（WPS 演示）用于制作演示文稿。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_242",
@@ -3357,7 +4313,11 @@
    "使用资源管理器的搜索框"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】资源管理器搜索框可以按文件名、类型等条件查找文件。"
+  "explanation": "【答案】D\n【解析】资源管理器搜索框可以按文件名、类型等条件查找文件。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_243",
@@ -3371,7 +4331,11 @@
    "编辑文档"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】驱动程序是硬件与操作系统之间的接口，缺少驱动设备可能无法工作。"
+  "explanation": "【答案】A\n【解析】驱动程序是硬件与操作系统之间的接口，缺少驱动设备可能无法工作。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_244",
@@ -3385,7 +4349,11 @@
    "HFS+"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】NTFS 是 Windows 常用文件系统；ext4 多用于 Linux，APFS 用于 macOS。"
+  "explanation": "【答案】C\n【解析】NTFS 是 Windows 常用文件系统；ext4 多用于 Linux，APFS 用于 macOS。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_245",
@@ -3399,7 +4367,11 @@
    "改变文件类型"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】压缩可减小文件占用的空间，常见格式有 ZIP、RAR。"
+  "explanation": "【答案】C\n【解析】压缩可减小文件占用的空间，常见格式有 ZIP、RAR。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_246",
@@ -3413,7 +4385,11 @@
    ".mp3"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】.zip、.rar 是常见压缩格式；.docx、.jpg、.mp3 分别是文档、图像、音频。"
+  "explanation": "【答案】A\n【解析】.zip、.rar 是常见压缩格式；.docx、.jpg、.mp3 分别是文档、图像、音频。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_247",
@@ -3427,7 +4403,11 @@
    "可以同时运行多个程序"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】多任务允许多个程序并发运行，例如边听音乐边编辑文档。"
+  "explanation": "【答案】D\n【解析】多任务允许多个程序并发运行，例如边听音乐边编辑文档。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_248",
@@ -3441,7 +4421,11 @@
    "及时更新系统"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】不备份会使文件在丢失或损坏后无法恢复，风险很高。"
+  "explanation": "【答案】B\n【解析】不备份会使文件在丢失或损坏后无法恢复，风险很高。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_249",
@@ -3455,7 +4439,11 @@
    "在网络上存储文件"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】云盘把文件存放在网络服务器上，可跨设备访问和共享。"
+  "explanation": "【答案】D\n【解析】云盘把文件存放在网络服务器上，可跨设备访问和共享。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cb2_250",
@@ -3469,6 +4457,10 @@
    "安装后从不更新"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】安装前应确认来源可靠、权限合理，并及时更新以保障系统安全。"
+  "explanation": "【答案】C\n【解析】安装前应确认来源可靠、权限合理，并及时更新以保障系统安全。",
+  "chapter": 2,
+  "chapterName": "计算机系统组成",
+  "difficulty": 1,
+  "score": 2
  }
 ]

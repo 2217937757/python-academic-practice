@@ -11,7 +11,11 @@
    "11"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】range(1,5)产生1,2,3,4，累加得10。"
+  "explanation": "【答案】A\n【解析】range(1,5)产生1,2,3,4，累加得10。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_002",
@@ -25,7 +29,11 @@
    "class"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】变量名只能含字母、数字和下划线，且不能以数字开头，也不能用关键字class；_name合法。"
+  "explanation": "【答案】B\n【解析】变量名只能含字母、数字和下划线，且不能以数字开头，也不能用关键字class；_name合法。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_003",
@@ -39,7 +47,11 @@
    "--"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Python用#表示单行注释；//是整除运算符。"
+  "explanation": "【答案】C\n【解析】Python用#表示单行注释；//是整除运算符。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_004",
@@ -53,7 +65,11 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】**表示乘方，2的3次方为8。"
+  "explanation": "【答案】D\n【解析】**表示乘方，2的3次方为8。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_005",
@@ -67,7 +83,11 @@
    "3 3"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】该语句交换两个变量的值，a=5，b=3，输出5 3。"
+  "explanation": "【答案】A\n【解析】该语句交换两个变量的值，a=5，b=3，输出5 3。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_006",
@@ -81,7 +101,11 @@
    "len"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】if是关键字；print、input、len是内置函数名，不是关键字。"
+  "explanation": "【答案】B\n【解析】if是关键字；print、input、len是内置函数名，不是关键字。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_007",
@@ -95,7 +119,11 @@
    "worldhello"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】加号连接两个字符串，得到'helloworld'。"
+  "explanation": "【答案】C\n【解析】加号连接两个字符串，得到'helloworld'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_008",
@@ -109,7 +137,11 @@
    "8"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】x+=3等价于x=x+3，结果为8。"
+  "explanation": "【答案】D\n【解析】x+=3等价于x=x+3，结果为8。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_009",
@@ -123,7 +155,11 @@
    "逗号"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Python以换行作为语句结束标志，一般不需要分号。"
+  "explanation": "【答案】A\n【解析】Python以换行作为语句结束标志，一般不需要分号。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_010",
@@ -137,7 +173,11 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】'Python'共有6个字符，len()返回其长度6。"
+  "explanation": "【答案】B\n【解析】'Python'共有6个字符，len()返回其长度6。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_011",
@@ -151,7 +191,11 @@
    "ab"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】字符串相加表示拼接，得到'34'，不是数值相加。"
+  "explanation": "【答案】C\n【解析】字符串相加表示拼接，得到'34'，不是数值相加。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_012",
@@ -165,7 +209,11 @@
    "str"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】input()读入的内容默认是字符串类型str。"
+  "explanation": "【答案】D\n【解析】input()读入的内容默认是字符串类型str。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_013",
@@ -179,7 +227,11 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】//为整除（向下取整），7//2=3。"
+  "explanation": "【答案】A\n【解析】//为整除（向下取整），7//2=3。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_014",
@@ -193,7 +245,11 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】%取余数，7除以2余1。"
+  "explanation": "【答案】B\n【解析】%取余数，7除以2余1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_015",
@@ -207,7 +263,11 @@
    "1<0"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】5>=5成立，结果为True；其余均不成立。"
+  "explanation": "【答案】C\n【解析】5>=5成立，结果为True；其余均不成立。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_016",
@@ -221,7 +281,11 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】True在数值运算中当作1，1+1=2。"
+  "explanation": "【答案】D\n【解析】True在数值运算中当作1，1+1=2。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_017",
@@ -235,7 +299,11 @@
    "aab"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】字符串乘以整数表示重复，'ab'重复3次得'ababab'。"
+  "explanation": "【答案】A\n【解析】字符串乘以整数表示重复，'ab'重复3次得'ababab'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_018",
@@ -249,7 +317,11 @@
    "第一个非法"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】大小写不同即为不同的标识符，代表不同变量。"
+  "explanation": "【答案】B\n【解析】大小写不同即为不同的标识符，代表不同变量。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_019",
@@ -263,7 +335,11 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】数值比较时2与2.0相等，结果为True。"
+  "explanation": "【答案】C\n【解析】数值比较时2与2.0相等，结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_020",
@@ -277,7 +353,11 @@
    "3x=5"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】变量名不能以数字开头，3x不是合法变量名。"
+  "explanation": "【答案】D\n【解析】变量名不能以数字开头，3x不是合法变量名。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_021",
@@ -291,7 +371,11 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】a=1，b=2，两数之和为3。"
+  "explanation": "【答案】A\n【解析】a=1，b=2，两数之和为3。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_022",
@@ -305,7 +389,11 @@
    "不能输出数字"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】print()可用逗号分隔多个值，默认以空格隔开输出。"
+  "explanation": "【答案】B\n【解析】print()可用逗号分隔多个值，默认以空格隔开输出。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_023",
@@ -319,7 +407,11 @@
    "2.0"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】/为普通除法，10/4=2.5。"
+  "explanation": "【答案】C\n【解析】/为普通除法，10/4=2.5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_024",
@@ -333,7 +425,11 @@
    "2"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】整除向下取整，10//4=2。"
+  "explanation": "【答案】D\n【解析】整除向下取整，10//4=2。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_025",
@@ -347,7 +443,11 @@
    "圆括号"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Python用空格（或Tab）缩进来表示代码块，而不是大括号。"
+  "explanation": "【答案】A\n【解析】Python用空格（或Tab）缩进来表示代码块，而不是大括号。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_026",
@@ -361,7 +461,11 @@
    "8"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】x**x即2的2次方，结果为4。"
+  "explanation": "【答案】B\n【解析】x**x即2的2次方，结果为4。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_027",
@@ -375,7 +479,11 @@
    ".exe"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】Python源文件扩展名是.py。"
+  "explanation": "【答案】C\n【解析】Python源文件扩展名是.py。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_028",
@@ -389,7 +497,11 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】a%=3等价于a=a%3，10%3=1。"
+  "explanation": "【答案】D\n【解析】a%=3等价于a=a%3，10%3=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_029",
@@ -403,7 +515,11 @@
    "= x"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】赋值号左边必须是变量，只有x=1合法。"
+  "explanation": "【答案】A\n【解析】赋值号左边必须是变量，只有x=1合法。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_030",
@@ -417,7 +533,11 @@
    "cdab"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】print用逗号分隔多个值，默认以空格隔开，输出'ab cd'。"
+  "explanation": "【答案】B\n【解析】print用逗号分隔多个值，默认以空格隔开，输出'ab cd'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_031",
@@ -431,7 +551,11 @@
    "1,2,3"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】参数sep指定分隔符为'-'，输出'1-2-3'。"
+  "explanation": "【答案】C\n【解析】参数sep指定分隔符为'-'，输出'1-2-3'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_032",
@@ -445,7 +569,11 @@
    "2 1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】5//2=2，5%2=1，输出'2 1'。"
+  "explanation": "【答案】D\n【解析】5//2=2，5%2=1，输出'2 1'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_033",
@@ -459,7 +587,11 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】print输出表达式的计算结果3。"
+  "explanation": "【答案】A\n【解析】print输出表达式的计算结果3。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_034",
@@ -473,7 +605,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】y=x时y得到值3，之后x改变不影响y，y仍为3。"
+  "explanation": "【答案】B\n【解析】y=x时y得到值3，之后x改变不影响y，y仍为3。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_035",
@@ -487,7 +623,11 @@
    "<="
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】=是赋值运算符，==、!=、<=是比较运算符。"
+  "explanation": "【答案】C\n【解析】=是赋值运算符，==、!=、<=是比较运算符。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_036",
@@ -501,7 +641,11 @@
    "4"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】5-1=4。"
+  "explanation": "【答案】D\n【解析】5-1=4。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_037",
@@ -515,7 +659,11 @@
    "<class 'bool'>"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】整数5的类型是int，type()返回其类型。"
+  "explanation": "【答案】A\n【解析】整数5的类型是int，type()返回其类型。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_038",
@@ -529,7 +677,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】int('12')把数字字符串转换成整数12。"
+  "explanation": "【答案】B\n【解析】int('12')把数字字符串转换成整数12。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_039",
@@ -543,7 +695,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】float(3)转换成浮点数，结果为3.0。"
+  "explanation": "【答案】C\n【解析】float(3)转换成浮点数，结果为3.0。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_040",
@@ -557,7 +713,11 @@
    "str"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】str()把数据转换成字符串类型。"
+  "explanation": "【答案】D\n【解析】str()把数据转换成字符串类型。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_041",
@@ -571,7 +731,11 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】先乘后加：4*2=8，3+8=11。"
+  "explanation": "【答案】A\n【解析】先乘后加：4*2=8，3+8=11。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_042",
@@ -585,7 +749,11 @@
    "9"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】先算括号得7，再乘2得14。"
+  "explanation": "【答案】B\n【解析】先算括号得7，再乘2得14。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_043",
@@ -599,7 +767,11 @@
    "18"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】乘方运算右结合，先算3**2=9，再算2**9=512。"
+  "explanation": "【答案】C\n【解析】乘方运算右结合，先算3**2=9，再算2**9=512。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_044",
@@ -613,7 +785,11 @@
    "1"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】10除以3商3余1，所以10%3=1。"
+  "explanation": "【答案】D\n【解析】10除以3商3余1，所以10%3=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_045",
@@ -627,7 +803,11 @@
    "0"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】前者为真、后者为假，and运算结果为False。"
+  "explanation": "【答案】A\n【解析】前者为真、后者为假，and运算结果为False。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_046",
@@ -641,7 +821,11 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】3>5为False，not取反后为True。"
+  "explanation": "【答案】B\n【解析】3>5为False，not取反后为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_047",
@@ -655,7 +839,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】2在列表中，成员运算in返回True。"
+  "explanation": "【答案】C\n【解析】2在列表中，成员运算in返回True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_048",
@@ -669,7 +857,11 @@
    "False"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】空字符串转换成布尔值为False。"
+  "explanation": "【答案】D\n【解析】空字符串转换成布尔值为False。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_049",
@@ -683,7 +875,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】int('56')得到整数56，加1后为57。"
+  "explanation": "【答案】A\n【解析】int('56')得到整数56，加1后为57。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_050",
@@ -697,7 +893,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】float('3.5')得3.5，加1得4.5。"
+  "explanation": "【答案】B\n【解析】float('3.5')得3.5，加1得4.5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_051",
@@ -711,7 +911,11 @@
    "2.5"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】5//2=2，所以2==2成立，结果为True。"
+  "explanation": "【答案】C\n【解析】5//2=2，所以2==2成立，结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_052",
@@ -725,7 +929,11 @@
    "3.5 3"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】7/2=3.5，7//2=3，输出'3.5 3'。"
+  "explanation": "【答案】D\n【解析】7/2=3.5，7//2=3，输出'3.5 3'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_053",
@@ -739,7 +947,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】int()截取整数部分，得3，不是四舍五入。"
+  "explanation": "【答案】A\n【解析】int()截取整数部分，得3，不是四舍五入。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_054",
@@ -753,7 +965,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】round()四舍五入，3.6取整得4。"
+  "explanation": "【答案】B\n【解析】round()四舍五入，3.6取整得4。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_055",
@@ -767,7 +983,11 @@
    "25"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】abs()求绝对值，|-5|=5。"
+  "explanation": "【答案】C\n【解析】abs()求绝对值，|-5|=5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_056",
@@ -781,7 +1001,11 @@
    "7"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】max()返回最大值，三个数中最大为7。"
+  "explanation": "【答案】D\n【解析】max()返回最大值，三个数中最大为7。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_057",
@@ -795,7 +1019,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】链式比较等价于1<2且2<3，均成立，结果为True。"
+  "explanation": "【答案】A\n【解析】链式比较等价于1<2且2<3，均成立，结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_058",
@@ -809,7 +1037,11 @@
    "6"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】pow(2,4)表示2的4次方，结果为16。"
+  "explanation": "【答案】B\n【解析】pow(2,4)表示2的4次方，结果为16。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_059",
@@ -823,7 +1055,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】布尔值True转换成整数是1。"
+  "explanation": "【答案】C\n【解析】布尔值True转换成整数是1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_060",
@@ -837,7 +1073,11 @@
    "True"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】'a'是'cat'的子串，in运算返回True。"
+  "explanation": "【答案】D\n【解析】'a'是'cat'的子串，in运算返回True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_061",
@@ -851,7 +1091,11 @@
    "bool"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】int表示整数类型，float为浮点，str为字符串。"
+  "explanation": "【答案】A\n【解析】int表示整数类型，float为浮点，str为字符串。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_062",
@@ -865,7 +1109,11 @@
    "<class 'bool'>"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】3.14是浮点数，类型为float。"
+  "explanation": "【答案】B\n【解析】3.14是浮点数，类型为float。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_063",
@@ -879,7 +1127,11 @@
    "<class 'set'>"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】[1,2]是列表，类型为list。"
+  "explanation": "【答案】C\n【解析】[1,2]是列表，类型为list。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_064",
@@ -893,7 +1145,11 @@
    "<class 'bool'>"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】True是布尔类型，类型为bool。"
+  "explanation": "【答案】D\n【解析】True是布尔类型，类型为bool。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_065",
@@ -907,7 +1163,11 @@
    "3"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】2不等于3成立，结果为True。"
+  "explanation": "【答案】A\n【解析】2不等于3成立，结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_066",
@@ -921,7 +1181,11 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】4<=3不成立，and运算结果为False。"
+  "explanation": "【答案】B\n【解析】4<=3不成立，and运算结果为False。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_067",
@@ -935,7 +1199,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】浮点数与整数数值相等，比较结果为True。"
+  "explanation": "【答案】C\n【解析】浮点数与整数数值相等，比较结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_068",
@@ -949,7 +1217,11 @@
    "40"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】先算乘法20*3=60，再算100-60=40。"
+  "explanation": "【答案】D\n【解析】先算乘法20*3=60，再算100-60=40。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_069",
@@ -963,7 +1235,11 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】a*=2后a=10，a-=3后a=7。"
+  "explanation": "【答案】A\n【解析】a*=2后a=10，a-=3后a=7。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_070",
@@ -977,7 +1253,11 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】2+3=5，5%4=1。"
+  "explanation": "【答案】B\n【解析】2+3=5，5%4=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_071",
@@ -991,7 +1271,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】str(12345)得到'12345'，长度为5。"
+  "explanation": "【答案】C\n【解析】str(12345)得到'12345'，长度为5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_072",
@@ -1005,7 +1289,11 @@
    "True"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】8%3=2，2==2成立，结果为True。"
+  "explanation": "【答案】D\n【解析】8%3=2，2==2成立，结果为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_073",
@@ -1019,7 +1307,11 @@
    "1 2 3 4"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】range(5)产生0到4，依次输出0 1 2 3 4。"
+  "explanation": "【答案】A\n【解析】range(5)产生0到4，依次输出0 1 2 3 4。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_074",
@@ -1033,7 +1325,11 @@
    "2,4,6"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】range左闭右开，产生2,3,4,5，不包含6。"
+  "explanation": "【答案】B\n【解析】range左闭右开，产生2,3,4,5，不包含6。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_075",
@@ -1047,7 +1343,11 @@
    "9"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】步长为2，产生1,3,5,7,9，共5个数。"
+  "explanation": "【答案】C\n【解析】步长为2，产生1,3,5,7,9，共5个数。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_076",
@@ -1061,7 +1361,11 @@
    "6"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】累加1+2+3=6。"
+  "explanation": "【答案】D\n【解析】累加1+2+3=6。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_077",
@@ -1075,7 +1379,11 @@
    "for"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】else分支处理条件不成立时的情况。"
+  "explanation": "【答案】A\n【解析】else分支处理条件不成立时的情况。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_078",
@@ -1089,7 +1397,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】5>3成立，执行if分支，输出'A'。"
+  "explanation": "【答案】B\n【解析】5>3成立，执行if分支，输出'A'。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_079",
@@ -1103,7 +1415,11 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】循环累加1+2+3=6。"
+  "explanation": "【答案】C\n【解析】循环累加1+2+3=6。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_080",
@@ -1117,7 +1433,11 @@
    "跳出当前循环"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】break用于跳出所在的循环，提前结束循环。"
+  "explanation": "【答案】D\n【解析】break用于跳出所在的循环，提前结束循环。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_081",
@@ -1131,7 +1451,11 @@
    "暂停程序"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】continue跳过本次循环后面的语句，直接进入下一轮循环。"
+  "explanation": "【答案】B\n【解析】continue跳过本次循环后面的语句，直接进入下一轮循环。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_082",
@@ -1145,7 +1469,11 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】i=1、2时累加得3，i=3时break跳出，输出3。"
+  "explanation": "【答案】A\n【解析】i=1、2时累加得3，i=3时break跳出，输出3。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_083",
@@ -1159,7 +1487,11 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】只累加奇数1、3、5，得9。"
+  "explanation": "【答案】C\n【解析】只累加奇数1、3、5，得9。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_084",
@@ -1173,7 +1505,11 @@
    "0012"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】range(3)产生0,1,2，end=''表示不换行，输出'012'。"
+  "explanation": "【答案】A\n【解析】range(3)产生0,1,2，end=''表示不换行，输出'012'。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_085",
@@ -1187,7 +1523,11 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】x依次为4、6，当x=6时条件不成立，最后一次输出6。"
+  "explanation": "【答案】B\n【解析】x依次为4、6，当x=6时条件不成立，最后一次输出6。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_086",
@@ -1201,7 +1541,11 @@
    "120"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】s=1*1*2*3*4=24。"
+  "explanation": "【答案】B\n【解析】s=1*1*2*3*4=24。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_087",
@@ -1215,7 +1559,11 @@
    "while"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】elif用于在前一个条件不成立时判断新的条件。"
+  "explanation": "【答案】B\n【解析】elif用于在前一个条件不成立时判断新的条件。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_088",
@@ -1229,7 +1577,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】x=-3满足x<0，输出'负'。"
+  "explanation": "【答案】B\n【解析】x=-3满足x<0，输出'负'。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_089",
@@ -1243,7 +1595,11 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】进入循环先n=n-1得4，再输出4。"
+  "explanation": "【答案】B\n【解析】进入循环先n=n-1得4，再输出4。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_090",
@@ -1257,7 +1613,11 @@
    "10到1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】从10开始步长为-2，到2结束，不含0。"
+  "explanation": "【答案】A\n【解析】从10开始步长为-2，到2结束，不含0。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_091",
@@ -1271,7 +1631,11 @@
    "10"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】产生0,3,6,9，累加得18。"
+  "explanation": "【答案】A\n【解析】产生0,3,6,9，累加得18。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_092",
@@ -1285,7 +1649,11 @@
    "3,2,1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】直接遍历列表元素，i依次取1、2、3。"
+  "explanation": "【答案】A\n【解析】直接遍历列表元素，i依次取1、2、3。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_093",
@@ -1299,7 +1667,11 @@
    "54"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】累加1到10，和为55。"
+  "explanation": "【答案】C\n【解析】累加1到10，和为55。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_094",
@@ -1313,7 +1685,11 @@
    "0,1,1,2"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】i,j依次为(0,0),(0,1),(1,0),(1,1)，输出0,1,1,2,。"
+  "explanation": "【答案】A\n【解析】i,j依次为(0,0),(0,1),(1,0),(1,1)，输出0,1,1,2,。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_095",
@@ -1327,7 +1703,11 @@
    "1"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】range(5)产生0到4共5个数，循环执行5次。"
+  "explanation": "【答案】B\n【解析】range(5)产生0到4共5个数，循环执行5次。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_096",
@@ -1341,7 +1721,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】10除以2余数为0，是偶数，输出'偶'。"
+  "explanation": "【答案】B\n【解析】10除以2余数为0，是偶数，输出'偶'。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_097",
@@ -1355,7 +1739,11 @@
    "报错中止"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】条件永真时循环无法结束，形成死循环。"
+  "explanation": "【答案】A\n【解析】条件永真时循环无法结束，形成死循环。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_098",
@@ -1369,7 +1757,11 @@
    "1"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】遍历字符串的每个字符，共3次，s累加3次得3。"
+  "explanation": "【答案】C\n【解析】遍历字符串的每个字符，共3次，s累加3次得3。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_099",
@@ -1383,7 +1775,11 @@
    "124"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】i=3时被continue跳过，输出1、2、4、5，即'1245'。"
+  "explanation": "【答案】A\n【解析】i=3时被continue跳过，输出1、2、4、5，即'1245'。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_100",
@@ -1397,7 +1793,11 @@
    "def"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】elif必须跟在if（或elif）之后，不能单独使用。"
+  "explanation": "【答案】C\n【解析】elif必须跟在if（或elif）之后，不能单独使用。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_101",
@@ -1411,7 +1811,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】1<2成立，交换后a=2，输出2。"
+  "explanation": "【答案】B\n【解析】1<2成立，交换后a=2，输出2。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_102",
@@ -1425,7 +1829,11 @@
    "11"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】产生5,4,3,2，累加得14。"
+  "explanation": "【答案】C\n【解析】产生5,4,3,2，累加得14。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_103",
@@ -1439,7 +1847,11 @@
    "10"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】s依次加0、1、2、3、4后s=10退出，此时i已加到6，输出6。"
+  "explanation": "【答案】C\n【解析】s依次加0、1、2、3、4后s=10退出，此时i已加到6，输出6。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_104",
@@ -1453,7 +1865,11 @@
    "[2,4]"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】range(1,6,2)产生1,3,5，转为列表即[1,3,5]。"
+  "explanation": "【答案】A\n【解析】range(1,6,2)产生1,3,5，转为列表即[1,3,5]。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_105",
@@ -1467,7 +1883,11 @@
    "无输出"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】x>5不成立，x>3成立，输出2。"
+  "explanation": "【答案】B\n【解析】x>5不成立，x>3成立，输出2。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_106",
@@ -1481,7 +1901,11 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】字符串索引从0开始，索引0对应第一个字符'a'。"
+  "explanation": "【答案】A\n【解析】字符串索引从0开始，索引0对应第一个字符'a'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_107",
@@ -1495,7 +1919,11 @@
    "f"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】索引2对应第三个字符'c'。"
+  "explanation": "【答案】B\n【解析】索引2对应第三个字符'c'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_108",
@@ -1509,7 +1937,11 @@
    "e"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】负索引从末尾开始，-1对应最后一个字符'f'。"
+  "explanation": "【答案】C\n【解析】负索引从末尾开始，-1对应最后一个字符'f'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_109",
@@ -1523,7 +1955,11 @@
    "abcd"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】切片含头不含尾，取索引1、2、3，得'bcd'。"
+  "explanation": "【答案】B\n【解析】切片含头不含尾，取索引1、2、3，得'bcd'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_110",
@@ -1537,7 +1973,11 @@
    "ello"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】取索引0、1，得'he'。"
+  "explanation": "【答案】B\n【解析】取索引0、1，得'he'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_111",
@@ -1551,7 +1991,11 @@
    "abcdabcd"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】'abc'重复2次得'abcabc'，再拼接'd'得'abcabcd'。"
+  "explanation": "【答案】A\n【解析】'abc'重复2次得'abcabc'，再拼接'd'得'abcabcd'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_112",
@@ -1565,7 +2009,11 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】'banana'中字母a出现3次，count统计次数。"
+  "explanation": "【答案】C\n【解析】'banana'中字母a出现3次，count统计次数。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_113",
@@ -1579,7 +2027,11 @@
    "'a b c'"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】split(',')按逗号分割成列表['a','b','c']。"
+  "explanation": "【答案】B\n【解析】split(',')按逗号分割成列表['a','b','c']。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_114",
@@ -1593,7 +2045,11 @@
    "'-abc'"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】join用指定字符串连接列表元素，得'a-b-c'。"
+  "explanation": "【答案】C\n【解析】join用指定字符串连接列表元素，得'a-b-c'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_115",
@@ -1607,7 +2063,11 @@
    "aBc"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】upper()将字符串全部转为大写，得'ABC'。"
+  "explanation": "【答案】C\n【解析】upper()将字符串全部转为大写，得'ABC'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_116",
@@ -1621,7 +2081,11 @@
    "aBC"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】lower()将字符串全部转为小写，得'abc'。"
+  "explanation": "【答案】A\n【解析】lower()将字符串全部转为小写，得'abc'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_117",
@@ -1635,7 +2099,11 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】len([1,2,3])返回元素个数3。"
+  "explanation": "【答案】C\n【解析】len([1,2,3])返回元素个数3。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_118",
@@ -1649,7 +2117,11 @@
    "[1,3]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】append()在列表末尾追加元素，得[1,2,3]。"
+  "explanation": "【答案】B\n【解析】append()在列表末尾追加元素，得[1,2,3]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_119",
@@ -1663,7 +2135,11 @@
    "[1,2]"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】insert(1,2)在索引1处插入2，得[1,2,3]。"
+  "explanation": "【答案】A\n【解析】insert(1,2)在索引1处插入2，得[1,2,3]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_120",
@@ -1677,7 +2153,11 @@
    "[1,2]"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】pop()默认删除并返回最后一个元素3。"
+  "explanation": "【答案】C\n【解析】pop()默认删除并返回最后一个元素3。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_121",
@@ -1691,7 +2171,11 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】max()返回列表中的最大值4。"
+  "explanation": "【答案】B\n【解析】max()返回列表中的最大值4。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_122",
@@ -1705,7 +2189,11 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】min()返回列表中的最小值1。"
+  "explanation": "【答案】A\n【解析】min()返回列表中的最小值1。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_123",
@@ -1719,7 +2207,11 @@
    "12"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】1+2+3+4=10。"
+  "explanation": "【答案】B\n【解析】1+2+3+4=10。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_124",
@@ -1733,7 +2225,11 @@
    "[1,3,2]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】sort()默认按升序排序，得[1,2,3]。"
+  "explanation": "【答案】B\n【解析】sort()默认按升序排序，得[1,2,3]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_125",
@@ -1747,7 +2243,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】索引从0开始，a[1]是第二个元素2。"
+  "explanation": "【答案】B\n【解析】索引从0开始，a[1]是第二个元素2。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_126",
@@ -1761,7 +2261,11 @@
    "[0,1]"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】切片含头不含尾，取索引0、1，得[1,2]。"
+  "explanation": "【答案】A\n【解析】切片含头不含尾，取索引0、1，得[1,2]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_127",
@@ -1775,7 +2279,11 @@
    "[]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】remove(1)删除首个值为1的元素，剩[2]。"
+  "explanation": "【答案】B\n【解析】remove(1)删除首个值为1的元素，剩[2]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_128",
@@ -1789,7 +2297,11 @@
    "[3,1,2]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】reverse()将列表元素顺序颠倒，得[3,2,1]。"
+  "explanation": "【答案】B\n【解析】reverse()将列表元素顺序颠倒，得[3,2,1]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_129",
@@ -1803,7 +2315,11 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】'e'在'Hello'中首次出现的索引是1。"
+  "explanation": "【答案】B\n【解析】'e'在'Hello'中首次出现的索引是1。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_130",
@@ -1817,7 +2333,11 @@
    "PYTHON"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】replace把'p'替换为'P'，得'Python'。"
+  "explanation": "【答案】B\n【解析】replace把'p'替换为'P'，得'Python'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_131",
@@ -1831,7 +2351,11 @@
    "ae"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】步长为2，取索引0,2,4，得'ace'。"
+  "explanation": "【答案】A\n【解析】步长为2，取索引0,2,4，得'ace'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_132",
@@ -1845,7 +2369,11 @@
    "bca"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】步长为-1表示逆序，得'cba'。"
+  "explanation": "【答案】B\n【解析】步长为-1表示逆序，得'cba'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_133",
@@ -1859,7 +2387,11 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】列表有2个元素，len返回2。"
+  "explanation": "【答案】C\n【解析】列表有2个元素，len返回2。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_134",
@@ -1873,7 +2405,11 @@
    "['ab','c']"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】split()不带参数时按空白字符分割，得['a','b','c']。"
+  "explanation": "【答案】B\n【解析】split()不带参数时按空白字符分割，得['a','b','c']。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_135",
@@ -1887,7 +2423,11 @@
    "[8,2,5]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】reverse=True表示降序排序，得[8,5,2]。"
+  "explanation": "【答案】B\n【解析】reverse=True表示降序排序，得[8,5,2]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_136",
@@ -1901,7 +2441,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】空字符串长度为0。"
+  "explanation": "【答案】A\n【解析】空字符串长度为0。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_137",
@@ -1915,7 +2459,11 @@
    "[3]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】b与a指向同一列表，b修改后a也变为[1,2,3]。"
+  "explanation": "【答案】B\n【解析】b与a指向同一列表，b修改后a也变为[1,2,3]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_138",
@@ -1929,7 +2477,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】'abc'是'xxabcxx'的子串，结果为True。"
+  "explanation": "【答案】C\n【解析】'abc'是'xxabcxx'的子串，结果为True。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_139",
@@ -1943,7 +2495,11 @@
    "[0,3]"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】列表乘以整数表示重复，得[0,0,0]。"
+  "explanation": "【答案】C\n【解析】列表乘以整数表示重复，得[0,0,0]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_140",
@@ -1957,7 +2513,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】'1234'全由数字字符组成，isdigit()返回True。"
+  "explanation": "【答案】A\n【解析】'1234'全由数字字符组成，isdigit()返回True。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_141",
@@ -1971,7 +2531,11 @@
    "define"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】Python用def关键字定义函数。"
+  "explanation": "【答案】A\n【解析】Python用def关键字定义函数。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_142",
@@ -1985,7 +2549,11 @@
    "output"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】return语句用于返回函数的结果。"
+  "explanation": "【答案】B\n【解析】return语句用于返回函数的结果。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_143",
@@ -1999,7 +2567,11 @@
    "9"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】f(3)返回3*2=6。"
+  "explanation": "【答案】C\n【解析】f(3)返回3*2=6。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_144",
@@ -2013,7 +2585,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】函数调用后返回5，输出5。"
+  "explanation": "【答案】A\n【解析】函数调用后返回5，输出5。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_145",
@@ -2027,7 +2603,11 @@
    "False"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】未显式return时函数默认返回None。"
+  "explanation": "【答案】B\n【解析】未显式return时函数默认返回None。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_146",
@@ -2041,7 +2621,11 @@
    "load math"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Python用import math导入数学模块。"
+  "explanation": "【答案】B\n【解析】Python用import math导入数学模块。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_147",
@@ -2055,7 +2639,11 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】math.sqrt(16)求16的平方根，得4.0。"
+  "explanation": "【答案】C\n【解析】math.sqrt(16)求16的平方根，得4.0。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_148",
@@ -2069,7 +2657,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】floor向下取整，3.7取整为3。"
+  "explanation": "【答案】B\n【解析】floor向下取整，3.7取整为3。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_149",
@@ -2083,7 +2675,11 @@
    "2,3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】randint(1,3)包含两端，可能产生1、2、3。"
+  "explanation": "【答案】B\n【解析】randint(1,3)包含两端，可能产生1、2、3。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_150",
@@ -2097,7 +2693,11 @@
    "报错"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】b使用默认值2，add(3)=3+2=5。"
+  "explanation": "【答案】C\n【解析】b使用默认值2，add(3)=3+2=5。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_151",
@@ -2111,7 +2711,11 @@
    "20"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】f(4)=4*4=16。"
+  "explanation": "【答案】C\n【解析】f(4)=4*4=16。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_152",
@@ -2125,7 +2729,11 @@
    "2"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】f(2,3)返回2+3=5。"
+  "explanation": "【答案】A\n【解析】f(2,3)返回2+3=5。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_153",
@@ -2139,7 +2747,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】x=-2不满足x>0，返回-1。"
+  "explanation": "【答案】B\n【解析】x=-2不满足x>0，返回-1。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_154",
@@ -2153,7 +2765,11 @@
    "参数必须是数字"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】函数定义时可以有零个或多个参数。"
+  "explanation": "【答案】B\n【解析】函数定义时可以有零个或多个参数。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_155",
@@ -2167,7 +2783,11 @@
    "0"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】ceil向上取整，2.1取整为3。"
+  "explanation": "【答案】B\n【解析】ceil向上取整，2.1取整为3。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_156",
@@ -2181,7 +2801,11 @@
    "结果一定是10"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】seed设定随机种子后，生成的随机序列固定。"
+  "explanation": "【答案】A\n【解析】seed设定随机种子后，生成的随机序列固定。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_157",
@@ -2195,7 +2819,11 @@
    "无关"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】调用时实参个数应与形参匹配，有默认值的参数可省略。"
+  "explanation": "【答案】B\n【解析】调用时实参个数应与形参匹配，有默认值的参数可省略。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_158",
@@ -2209,7 +2837,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】f()返回[1,2]，其索引1元素为2。"
+  "explanation": "【答案】B\n【解析】f()返回[1,2]，其索引1元素为2。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_159",
@@ -2223,7 +2855,11 @@
    "0.618"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】math.pi表示圆周率，约3.14159。"
+  "explanation": "【答案】B\n【解析】math.pi表示圆周率，约3.14159。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_160",
@@ -2237,7 +2873,11 @@
    "2"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】math.pow(2,3)返回2的3次方，为浮点数8.0。"
+  "explanation": "【答案】C\n【解析】math.pow(2,3)返回2的3次方，为浮点数8.0。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_161",
@@ -2251,7 +2891,11 @@
    "use math"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】from math import sqrt可从math模块导入sqrt函数。"
+  "explanation": "【答案】A\n【解析】from math import sqrt可从math模块导入sqrt函数。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_162",
@@ -2265,7 +2909,11 @@
    "2"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】a=f(2)=3，b=f(3)=4。"
+  "explanation": "【答案】B\n【解析】a=f(2)=3，b=f(3)=4。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_163",
@@ -2279,7 +2927,11 @@
    "加大括号"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】Python函数体必须缩进，表示属于该函数。"
+  "explanation": "【答案】B\n【解析】Python函数体必须缩进，表示属于该函数。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_164",
@@ -2293,7 +2945,11 @@
    "6"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】randint(5,5)只能产生5。"
+  "explanation": "【答案】C\n【解析】randint(5,5)只能产生5。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_165",
@@ -2307,7 +2963,11 @@
    "1 2"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】整数不可变，函数内修改a不影响外部x，x仍为1，返回2。"
+  "explanation": "【答案】B\n【解析】整数不可变，函数内修改a不影响外部x，x仍为1，返回2。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_166",
@@ -2321,7 +2981,11 @@
    "无限性"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】算法必须具有有穷性，不能无限执行。"
+  "explanation": "【答案】D\n【解析】算法必须具有有穷性，不能无限执行。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_167",
@@ -2335,7 +2999,11 @@
    "平行四边形"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】菱形表示判断（分支），矩形表示处理。"
+  "explanation": "【答案】B\n【解析】菱形表示判断（分支），矩形表示处理。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_168",
@@ -2349,7 +3017,11 @@
    "三角形"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】起止框通常用圆角矩形或椭圆形表示。"
+  "explanation": "【答案】A\n【解析】起止框通常用圆角矩形或椭圆形表示。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_169",
@@ -2363,7 +3035,11 @@
    "圆形"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】平行四边形表示输入或输出。"
+  "explanation": "【答案】B\n【解析】平行四边形表示输入或输出。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_170",
@@ -2377,7 +3053,11 @@
    "只能计算机执行"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】自然语言通俗易懂，但不够严格，可能有歧义。"
+  "explanation": "【答案】C\n【解析】自然语言通俗易懂，但不够严格，可能有歧义。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_171",
@@ -2391,7 +3071,11 @@
    "只能描述顺序结构"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】伪代码用类似编程语言的格式描述算法，但不能直接执行。"
+  "explanation": "【答案】B\n【解析】伪代码用类似编程语言的格式描述算法，但不能直接执行。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_172",
@@ -2405,7 +3089,11 @@
    "递归查找"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】从头到尾逐个比较是顺序查找（枚举）。"
+  "explanation": "【答案】B\n【解析】从头到尾逐个比较是顺序查找（枚举）。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_173",
@@ -2419,7 +3107,11 @@
    "都是整数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】二分查找要求数据按关键字有序排列。"
+  "explanation": "【答案】B\n【解析】二分查找要求数据按关键字有序排列。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_174",
@@ -2433,7 +3125,11 @@
    "随机变化"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】二分查找每次比较中间元素，将范围缩小一半。"
+  "explanation": "【答案】A\n【解析】二分查找每次比较中间元素，将范围缩小一半。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_175",
@@ -2447,7 +3143,11 @@
    "排序"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】函数调用自身的过程叫递归。"
+  "explanation": "【答案】B\n【解析】函数调用自身的过程叫递归。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_176",
@@ -2461,7 +3161,11 @@
    "分支"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】通过循环不断用新值替代旧值是迭代思想。"
+  "explanation": "【答案】B\n【解析】通过循环不断用新值替代旧值是迭代思想。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_177",
@@ -2475,7 +3179,11 @@
    "随机选取"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】枚举法遍历所有候选解，逐一检验是否满足条件。"
+  "explanation": "【答案】A\n【解析】枚举法遍历所有候选解，逐一检验是否满足条件。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_178",
@@ -2489,7 +3197,11 @@
    "逐个比较"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】二分查找每次折半，效率高于顺序查找。"
+  "explanation": "【答案】B\n【解析】二分查找每次折半，效率高于顺序查找。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_179",
@@ -2503,7 +3215,11 @@
    "输入语句"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】没有终止条件的递归会无限进行，因此必须有递归出口。"
+  "explanation": "【答案】B\n【解析】没有终止条件的递归会无限进行，因此必须有递归出口。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_180",
@@ -2517,7 +3233,11 @@
    "变量名称"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】箭头表示程序执行的先后顺序和控制流向。"
+  "explanation": "【答案】B\n【解析】箭头表示程序执行的先后顺序和控制流向。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_181",
@@ -2531,7 +3251,11 @@
    "必须打印到屏幕"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】算法应至少有一个输出，体现计算结果。"
+  "explanation": "【答案】A\n【解析】算法应至少有一个输出，体现计算结果。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_182",
@@ -2545,7 +3269,11 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】长度为5，中间索引为2，对应元素5。"
+  "explanation": "【答案】B\n【解析】长度为5，中间索引为2，对应元素5。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_183",
@@ -2559,7 +3287,11 @@
    "if、for、while"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】三种基本结构为顺序结构、分支结构、循环结构。"
+  "explanation": "【答案】A\n【解析】三种基本结构为顺序结构、分支结构、循环结构。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_184",
@@ -2573,7 +3305,11 @@
    "代码行数越多越好"
   ],
   "answer": 3,
-  "explanation": "【答案】D\n【解析】代码行数多不代表算法好，通常追求简洁高效。"
+  "explanation": "【答案】D\n【解析】代码行数多不代表算法好，通常追求简洁高效。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_185",
@@ -2587,7 +3323,11 @@
    "log n"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】最坏情况目标在最后或不存在，需比较n次。"
+  "explanation": "【答案】C\n【解析】最坏情况目标在最后或不存在，需比较n次。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_186",
@@ -2601,7 +3341,11 @@
    "计算圆的面积"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】逐一判断100以内每个数能否被3整除，属于枚举。"
+  "explanation": "【答案】B\n【解析】逐一判断100以内每个数能否被3整除，属于枚举。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_187",
@@ -2615,7 +3359,11 @@
    "开始结束"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】矩形处理框表示数据处理，如赋值和运算。"
+  "explanation": "【答案】C\n【解析】矩形处理框表示数据处理，如赋值和运算。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_188",
@@ -2629,7 +3377,11 @@
    "有输入"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】可行性要求每个步骤都能通过有限次基本运算实现。"
+  "explanation": "【答案】B\n【解析】可行性要求每个步骤都能通过有限次基本运算实现。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_189",
@@ -2643,7 +3395,11 @@
    "二进制代码"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】伪代码用简洁的近似编程语言语句描述算法思路。"
+  "explanation": "【答案】B\n【解析】伪代码用简洁的近似编程语言语句描述算法思路。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_190",
@@ -2657,7 +3413,11 @@
    "3"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】长度为8的有序表折半查找，最坏情况约需log2(8)+1=4次比较。"
+  "explanation": "【答案】C\n【解析】长度为8的有序表折半查找，最坏情况约需log2(8)+1=4次比较。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_191",
@@ -2671,7 +3431,11 @@
    "1010"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】bin()把整数转为二进制字符串，前缀0b，10的二进制是1010。"
+  "explanation": "【答案】B\n【解析】bin()把整数转为二进制字符串，前缀0b，10的二进制是1010。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_192",
@@ -2685,7 +3449,11 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】oct()转为八进制，前缀0o，8的八进制是10。"
+  "explanation": "【答案】B\n【解析】oct()转为八进制，前缀0o，8的八进制是10。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_193",
@@ -2699,7 +3467,11 @@
    "255"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】hex()转为十六进制，255对应ff，前缀0x。"
+  "explanation": "【答案】A\n【解析】hex()转为十六进制，255对应ff，前缀0x。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_194",
@@ -2713,7 +3485,11 @@
    "12"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】二进制1010转换为十进制是1*8+0*4+1*2+0=10。"
+  "explanation": "【答案】A\n【解析】二进制1010转换为十进制是1*8+0*4+1*2+0=10。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_195",
@@ -2727,7 +3503,11 @@
    "14"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1*8+1*4+0*2+1=13。"
+  "explanation": "【答案】C\n【解析】1*8+1*4+0*2+1=13。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_196",
@@ -2741,7 +3521,11 @@
    "1001"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】13=8+4+1，二进制为1101。"
+  "explanation": "【答案】B\n【解析】13=8+4+1，二进制为1101。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_197",
@@ -2755,7 +3539,11 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】1*16+A(10)=26。"
+  "explanation": "【答案】B\n【解析】1*16+A(10)=26。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_198",
@@ -2769,7 +3557,11 @@
    "16"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1字节固定等于8个二进制位。"
+  "explanation": "【答案】C\n【解析】1字节固定等于8个二进制位。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_199",
@@ -2783,7 +3575,11 @@
    "2048"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】计算机中1KB=1024字节。"
+  "explanation": "【答案】C\n【解析】计算机中1KB=1024字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_200",
@@ -2797,7 +3593,11 @@
    "512"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1MB=1024KB。"
+  "explanation": "【答案】C\n【解析】1MB=1024KB。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_201",
@@ -2811,7 +3611,11 @@
    "4800"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】像素总数800×600=480000位，除以8得60000字节。"
+  "explanation": "【答案】B\n【解析】像素总数800×600=480000位，除以8得60000字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_202",
@@ -2825,7 +3629,11 @@
    "100000"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】100×100像素，每像素8位即1字节，共10000字节。"
+  "explanation": "【答案】A\n【解析】100×100像素，每像素8位即1字节，共10000字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_203",
@@ -2839,7 +3647,11 @@
    "8.8"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】44100×16×2×10/8=1,764,000字节，约1.76MB。"
+  "explanation": "【答案】B\n【解析】44100×16×2×10/8=1,764,000字节，约1.76MB。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_204",
@@ -2853,7 +3665,11 @@
    "256"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】十六进制ff=15*16+15=255。"
+  "explanation": "【答案】C\n【解析】十六进制ff=15*16+15=255。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_205",
@@ -2867,7 +3683,11 @@
    "0x2a"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】从右每四位分组：0010 1010，即2A，十六进制写作0x2A。"
+  "explanation": "【答案】A\n【解析】从右每四位分组：0010 1010，即2A，十六进制写作0x2A。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_206",
@@ -2881,7 +3701,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】bin(0)返回'0b0'。"
+  "explanation": "【答案】B\n【解析】bin(0)返回'0b0'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_207",
@@ -2895,7 +3719,11 @@
    "11"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】5=4+1，二进制为101。"
+  "explanation": "【答案】A\n【解析】5=4+1，二进制为101。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_208",
@@ -2909,7 +3737,11 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】24位=3字节，每像素占3字节。"
+  "explanation": "【答案】C\n【解析】24位=3字节，每像素占3字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_209",
@@ -2923,7 +3755,11 @@
    "4"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1024×1024×3字节=3,145,728字节，约3MB。"
+  "explanation": "【答案】C\n【解析】1024×1024×3字节=3,145,728字节，约3MB。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_210",
@@ -2937,7 +3773,11 @@
    "14"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】八进制17=1*8+7=15。"
+  "explanation": "【答案】B\n【解析】八进制17=1*8+7=15。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_211",
@@ -2951,7 +3791,11 @@
    "511"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】FF=15×16+15=255。"
+  "explanation": "【答案】A\n【解析】FF=15×16+15=255。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_212",
@@ -2965,7 +3809,11 @@
    "17"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】8+4+2+1=15。"
+  "explanation": "【答案】C\n【解析】8+4+2+1=15。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_213",
@@ -2979,7 +3827,11 @@
    "4"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】二进制101=4+0+1=5。"
+  "explanation": "【答案】A\n【解析】二进制101=4+0+1=5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_214",
@@ -2993,7 +3845,11 @@
    "2048"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】计算机中1GB=1024MB。"
+  "explanation": "【答案】B\n【解析】计算机中1GB=1024MB。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_215",
@@ -3007,7 +3863,11 @@
    "7"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】oct()返回八进制字符串，前缀0o，7的八进制是7。"
+  "explanation": "【答案】B\n【解析】oct()返回八进制字符串，前缀0o，7的八进制是7。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_216",
@@ -3021,7 +3881,11 @@
    "64000"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】8000×8×1×1/8=8000字节。"
+  "explanation": "【答案】B\n【解析】8000×8×1×1/8=8000字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_217",
@@ -3035,7 +3899,11 @@
    "a"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】十进制10对应十六进制A，用Python表示为0xA。"
+  "explanation": "【答案】B\n【解析】十进制10对应十六进制A，用Python表示为0xA。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_218",
@@ -3049,7 +3917,11 @@
    "16000"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】200×100=20000像素，每像素8位=1字节，共20000字节。"
+  "explanation": "【答案】A\n【解析】200×100=20000像素，每像素8位=1字节，共20000字节。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_219",
@@ -3063,7 +3935,11 @@
    "16"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】十六进制中16表示为10，加前缀0x。"
+  "explanation": "【答案】A\n【解析】十六进制中16表示为10，加前缀0x。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_220",
@@ -3077,7 +3953,11 @@
    "256"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】1后面6个0，即2的6次方=64。"
+  "explanation": "【答案】C\n【解析】1后面6个0，即2的6次方=64。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_221",
@@ -3091,7 +3971,11 @@
    "1.3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】22050×16×2×60/8≈5,292,000字节，约5.3MB。"
+  "explanation": "【答案】B\n【解析】22050×16×2×60/8≈5,292,000字节，约5.3MB。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_222",
@@ -3105,7 +3989,11 @@
    "2"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】int(x,2)要求字符串是纯二进制数字，带'0b'前缀会报错。"
+  "explanation": "【答案】C\n【解析】int(x,2)要求字符串是纯二进制数字，带'0b'前缀会报错。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_223",
@@ -3119,7 +4007,11 @@
    "128"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】8位二进制共有2的8次方=256种状态。"
+  "explanation": "【答案】C\n【解析】8位二进制共有2的8次方=256种状态。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_224",
@@ -3133,7 +4025,11 @@
    "10"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】0的二进制就是0，bin(0)为'0b0'。"
+  "explanation": "【答案】B\n【解析】0的二进制就是0，bin(0)为'0b0'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_225",
@@ -3147,7 +4043,11 @@
    "15"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】十六进制10=1×16+0=16。"
+  "explanation": "【答案】B\n【解析】十六进制10=1×16+0=16。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_226",
@@ -3161,7 +4061,11 @@
    "4 0"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】9//2=4，9%2=1。"
+  "explanation": "【答案】A\n【解析】9//2=4，9%2=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_227",
@@ -3175,7 +4079,11 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】先算括号3+2=5，再乘4得20。"
+  "explanation": "【答案】A\n【解析】先算括号3+2=5，再乘4得20。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_228",
@@ -3189,7 +4097,11 @@
    "'5'"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】//运算结果为整数5//2=2；/运算返回浮点数。"
+  "explanation": "【答案】B\n【解析】//运算结果为整数5//2=2；/运算返回浮点数。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_229",
@@ -3203,7 +4115,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】字符串相加表示拼接，得到'78'。"
+  "explanation": "【答案】B\n【解析】字符串相加表示拼接，得到'78'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_230",
@@ -3217,7 +4133,11 @@
    "5"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】4>5为假，and运算结果为False。"
+  "explanation": "【答案】B\n【解析】4>5为假，and运算结果为False。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_231",
@@ -3231,7 +4151,11 @@
    "报错"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】列表乘以2表示元素重复两次，得[1,2,1,2]。"
+  "explanation": "【答案】A\n【解析】列表乘以2表示元素重复两次，得[1,2,1,2]。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_232",
@@ -3245,7 +4169,11 @@
    "True"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】True视为1，False视为0，1+0=1。"
+  "explanation": "【答案】B\n【解析】True视为1，False视为0，1+0=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_233",
@@ -3259,7 +4187,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】str(12)得到'12'，拼接'3'得'123'。"
+  "explanation": "【答案】B\n【解析】str(12)得到'12'，拼接'3'得'123'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_234",
@@ -3273,7 +4205,11 @@
    "1"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】0在布尔上下文中为False，not False为True。"
+  "explanation": "【答案】A\n【解析】0在布尔上下文中为False，not False为True。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_235",
@@ -3287,7 +4223,11 @@
    "(3,0)"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】divmod返回商和余数组成的元组，7//2=3，7%2=1。"
+  "explanation": "【答案】A\n【解析】divmod返回商和余数组成的元组，7//2=3，7%2=1。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 3,
+  "score": 2
  },
  {
   "id": "cp2_236",
@@ -3301,7 +4241,11 @@
    "aBc"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】capitalize()使首字符大写、其余小写，得'Abc'。"
+  "explanation": "【答案】B\n【解析】capitalize()使首字符大写、其余小写，得'Abc'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_237",
@@ -3315,7 +4259,11 @@
    "[1,2,3]"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】del a[1]删除索引1的元素2，剩[1,3]。"
+  "explanation": "【答案】B\n【解析】del a[1]删除索引1的元素2，剩[1,3]。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_238",
@@ -3329,7 +4277,11 @@
    "0"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】4%2=0，等于0成立，返回True。"
+  "explanation": "【答案】A\n【解析】4%2=0，等于0成立，返回True。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_239",
@@ -3343,7 +4295,11 @@
    "枚举排序"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】用循环反复把下一项加到总和中，是迭代累加思想。"
+  "explanation": "【答案】B\n【解析】用循环反复把下一项加到总和中，是迭代累加思想。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_240",
@@ -3357,7 +4313,11 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】判断框通常有条件成立和不成立两个出口。"
+  "explanation": "【答案】B\n【解析】判断框通常有条件成立和不成立两个出口。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 1,
+  "score": 2
  },
  {
   "id": "cp2_241",
@@ -3371,7 +4331,11 @@
    "5"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】二进制110=4+2+0=6。"
+  "explanation": "【答案】A\n【解析】二进制110=4+2+0=6。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_242",
@@ -3385,7 +4349,11 @@
    "9"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】a//=2等价于a=a//2，9//2=4。"
+  "explanation": "【答案】A\n【解析】a//=2等价于a=a//2，9//2=4。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_243",
@@ -3399,7 +4367,11 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】'a b c'包含3个字母和2个空格，共5个字符。"
+  "explanation": "【答案】B\n【解析】'a b c'包含3个字母和2个空格，共5个字符。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_244",
@@ -3413,7 +4385,11 @@
    "3"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】1的平方+2的平方=1+4=5。"
+  "explanation": "【答案】B\n【解析】1的平方+2的平方=1+4=5。",
+  "chapter": 8,
+  "chapterName": "Python分支与循环",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_245",
@@ -3427,7 +4403,11 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】split(',')得['ab','cd']，索引1为'cd'。"
+  "explanation": "【答案】B\n【解析】split(',')得['ab','cd']，索引1为'cd'。",
+  "chapter": 9,
+  "chapterName": "Python字符串与列表",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_246",
@@ -3441,7 +4421,11 @@
    "4"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】factorial(4)=4×3×2×1=24。"
+  "explanation": "【答案】B\n【解析】factorial(4)=4×3×2×1=24。",
+  "chapter": 10,
+  "chapterName": "Python函数与模块",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_247",
@@ -3455,7 +4439,11 @@
    "都是整数"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】只有数据有序，才能根据中间元素大小缩小一半范围。"
+  "explanation": "【答案】B\n【解析】只有数据有序，才能根据中间元素大小缩小一半范围。",
+  "chapter": 11,
+  "chapterName": "算法与流程图",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_248",
@@ -3469,7 +4457,11 @@
    "0x7"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】7的二进制是111，bin()返回'0b111'。"
+  "explanation": "【答案】B\n【解析】7的二进制是111，bin()返回'0b111'。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_249",
@@ -3483,7 +4475,11 @@
    "3"
   ],
   "answer": 0,
-  "explanation": "【答案】A\n【解析】最大5减最小1，得4。"
+  "explanation": "【答案】A\n【解析】最大5减最小1，得4。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  },
  {
   "id": "cp2_250",
@@ -3497,6 +4493,10 @@
    "报错"
   ],
   "answer": 1,
-  "explanation": "【答案】B\n【解析】eval()把字符串当作表达式求值，2+3=5。"
+  "explanation": "【答案】B\n【解析】eval()把字符串当作表达式求值，2+3=5。",
+  "chapter": 7,
+  "chapterName": "Python基础语法",
+  "difficulty": 2,
+  "score": 2
  }
 ]

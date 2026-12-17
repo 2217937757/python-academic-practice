@@ -56,6 +56,26 @@ button{cursor:pointer}
 .apk-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;padding:8px 10px;border-radius:10px;background:#fff;color:#1e3a8a;font-size:.78rem;font-weight:800;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.15);white-space:nowrap}
 .apk-btn:active{transform:scale(.96)}
 
+/* 章节/难度/组卷 */
+.chapter-bar{display:none;gap:7px;overflow-x:auto;padding:9px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);scrollbar-width:none}
+.chapter-bar.show{display:flex}.chapter-bar::-webkit-scrollbar{display:none}
+.chapter-btn{flex:0 0 auto;padding:6px 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.78rem;white-space:nowrap;cursor:pointer}
+.chapter-btn.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.chapter-btn .n{opacity:.6;font-size:.68rem;margin-left:4px}
+.sort-bar{display:none;align-items:center;gap:8px;padding:8px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.sort-bar.show{display:flex}
+.sort-bar button{padding:5px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);font-size:.76rem}
+.sort-bar button.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+.paper-mode .cats,.paper-mode .chapter-bar,.paper-mode .qnav{display:none!important}
+.paper-head{display:none;background:linear-gradient(120deg,#7c3aed,#5b21b6);color:#fff;border-radius:14px;padding:14px;margin-bottom:14px}
+.paper-mode .paper-head{display:block}
+.paper-head h3{margin:0 0 8px;font-size:1rem}
+.paper-progress{height:8px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden;margin-bottom:8px}
+.paper-progress i{display:block;height:100%;background:#fbbf24;transition:width .2s}
+.paper-meta{display:flex;justify-content:space-between;font-size:.8rem;flex-wrap:wrap;gap:6px}
+.paper-score{font-weight:800;font-size:1rem}
+.diff-star{color:#f59e0b;font-size:.7rem;letter-spacing:-1px}
+.score-tag{background:#fef3c7;color:#92400e;border-radius:10px;padding:2px 9px;font-size:.72rem;font-weight:700;margin-left:6px}
 /* 分类：横向滚动 chips */
 .cats{
  position:sticky;top:0;z-index:29;display:flex;gap:7px;overflow-x:auto;
@@ -310,6 +330,8 @@ textarea.editor.lg{font-size:17px}
 </header>
 
 <nav class="cats" id="cats"></nav>
+<nav class="chapter-bar" id="chapterBar"></nav>
+<div class="sort-bar" id="sortBar"><span>排序：</span><button data-sort="diff" class="on">难度 从简到难</button><button data-sort="chapter">按章节</button><button data-sort="none">默认</button></div>
 
 <main class="main">
   <div class="qmeta">
@@ -322,6 +344,17 @@ textarea.editor.lg{font-size:17px}
     <button class="chip-btn enh-btn" id="historyBtn">📈 考试记录</button>
     <button class="chip-btn enh-btn" id="kbBtn">📚 知识库</button>
     <button class="chip-btn enh-btn" id="dataBtn">💾 数据</button>
+    <button class="chip-btn" id="paperBtn" style="background:#7c3aed;color:#fff;border-color:#7c3aed">📝 智能组卷100分</button>
+  </div>
+  <div class="paper-head" id="paperHead">
+   <h3>📝 模拟试卷（100分）</h3>
+   <div class="paper-progress"><i id="paperProg" style="width:0%"></i></div>
+   <div class="paper-meta">
+    <span id="paperPos">第 1 / 29 题</span>
+    <span class="paper-score" id="paperScore">得分 0 / 100</span>
+    <button id="paperFinish" style="padding:5px 12px;border-radius:9px;border:none;background:#fff;color:#5b21b6;font-weight:700;font-size:.78rem">交卷看成绩</button>
+    <button id="paperExit" style="padding:5px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:.78rem">退出</button>
+   </div>
   </div>
   <div class="exam-bar hidden" id="examBar">
     <span class="eb-t" id="examTimer">00:00</span>
@@ -462,6 +495,7 @@ let 只看错题=false, 随机模式=false;
 let 答对=new Set(), 错题=new Set();
 let 考试=null, 考试模式=false, 考试计时=null;
 let 重练模式=false, 知识库=[], 连对次数={};
+let 当前章节=0, 排序方式="diff", 试卷=null;
 const $=id=>document.getElementById(id);
 const qArea=$('qArea'), result=$('result'), solution=$('solution'), solutionBody=$('solutionBody');
 const CATS=[
@@ -528,7 +562,7 @@ async function init(){
    try{d=await fetchWithTimeout('data/bank.json',12000)}catch(e2){}
  }
  if(!d||!d.题库||!d.题库.length){显示加载错误();return}
- 题库=d.题库;
+ 题库=d.题库;window.__chapters=d.chapters||[];
  const st=document.querySelector('.load-status');
  if(st)st.innerHTML=`题库已加载 ${题库.length} 题，正在准备知识库…`;
  // 知识库异步加载，不阻塞题目显示
@@ -538,7 +572,7 @@ async function init(){
   else{kd=await fetch('data/knowledge.json').then(r=>r.ok?r.json():null)}
   if(kd&&kd.知识点)知识库=kd.知识点;
  }catch(e){}
- renderCats();filter();if(列表.length)show(0);
+ renderCats();renderChapters();filter();$('sortBar').classList.add('show');$('chapterBar').classList.add('show');if(列表.length)show(0);
 }
 function save(){
  try{原生写('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题],streak:连对次数}))}catch(e){}
@@ -555,21 +589,31 @@ function renderCats(){
  });
  $('sTotal').textContent=题库.length;$('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
 }
+function renderChapters(){
+ const chapters=window.__chapters||[];
+ if(!chapters.length)return;
+ const counts={};题库.forEach(q=>{const c=q.chapter||0;counts[c]=(counts[c]||0)+1});
+ $('chapterBar').innerHTML='<button class="chapter-btn'+(当前章节===0?' active':'')+'" data-ch="0">全部<span class="n">'+题库.length+'</span></button>'+chapters.map(c=>'<button class="chapter-btn'+(当前章节===c.id?' active':'')+'" data-ch="'+c.id+'">'+esc(c.name)+'<span class="n">'+(counts[c.id]||0)+'</span></button>').join('');
+ $('chapterBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{当前章节=+b.dataset.ch;renderChapters();filter();if(列表.length)show(0)});
+}
 function filter(){
  const kw=($('searchBox').value||'').trim().toLowerCase();
  列表=题库.filter(q=>{
   if(当前分类!=='all'&&catOf(q)!==当前分类)return false;
+   if(当前章节&&q.chapter!==当前章节)return false;
   if(只看错题&&!错题.has(q.id))return false;
   if(kw&&!JSON.stringify(q).toLowerCase().includes(kw))return false;
   return true;
  });
  if(随机模式){for(let i=列表.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[列表[i],列表[j]]=[列表[j],列表[i]]}}
+  else if(排序方式==='diff')列表.sort((a,b)=>(a.difficulty||1)-(b.difficulty||1));
+  else if(排序方式==='chapter')列表.sort((a,b)=>(a.chapter||0)-(b.chapter||0)||(a.difficulty||1)-(b.difficulty||1));
  renderGrid();
 }
 function renderGrid(){
  $('grid').innerHTML=(列表.length===1?'<div style="grid-column:1/-1;font-size:.78rem;color:var(--muted);padding:4px 0">找到 1 道题，点下方题号即可练习</div>':'')+列表.map((q,i)=>{
   const c=考试模式?(考试&&考试.作答[q.id]?'done':''):(答对.has(q.id)?'done':错题.has(q.id)?'wrong':'');
-  return `<button class="${c}${i===索引?' cur':''}" data-i="${i}">${i+1}</button>`;
+  return `<button class="${c}${i===索引?' cur':''}" data-i="${i}" title="${q.score||2}分 难度${q.difficulty||1}">${i+1}</button>`;
  }).join('')||'<p style="color:var(--muted);padding:12px">没有符合条件的题目</p>';
  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{show(+b.dataset.i);$('drawer').classList.remove('show')});
 }
@@ -577,7 +621,7 @@ function show(i){
  if(i<0||i>=列表.length)return;
  索引=i;当前题=列表[i];const q=当前题;
  $('pos').textContent=考试模式?`考试第 ${i+1} / ${列表.length} 题`:`第 ${i+1} / ${列表.length} 题`;
- $('badge').textContent=考试模式?'模拟考试':(重练模式?'错题重练':catName(catOf(q)));
+ $('badge').innerHTML=(考试模式?'模拟考试':(重练模式?'错题重练':catName(catOf(q))))+'<span class="score-tag">'+(q.score||2)+'分</span><span class="diff-star">'+'★'.repeat(q.difficulty||1)+'</span>';
  result.className='result';result.textContent='';
  solution.classList.remove('show','open');solutionBody.innerHTML='';
  let h='';
@@ -652,6 +696,7 @@ function showSolution(q){
  solution.classList.add('show');solution.open=true;
 }
 function record(q,ok){
+ if(试卷){if(ok)试卷.score+=q.score;试卷.done[q.id]=ok;更新试卷进度();renderGrid();return}
  if(考试模式)return;
  if(ok){
    答对.add(q.id);
@@ -864,6 +909,51 @@ function renderKB(kw){
  知识库.forEach(t=>{const m=t.match(/^【(.+)】$/);if(m){flush();group=m[1]}else if(group)items.push(t)});flush();
  $('kbList').innerHTML=html||'<div class="enh-empty">没有匹配的知识点</div>';
 }
+
+/* ===== 智能组卷（江苏合格考100分）===== */
+function examShuffle2(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function buildPaper(){
+ // 25选择(2分=50) + WPS/Access 1题(10分) + Python 2题(10分=20) + 综合 1题(20分) = 100分
+ const pick=(pool,n)=>examShuffle2(pool.slice()).slice(0,n);
+ const choice=题库.filter(q=>!q.type && q.subcategory!=='综合分析题');
+ const office=题库.filter(q=>q.subcategory==='WPS表格'||q.subcategory==='Access数据库');
+ const code=题库.filter(q=>!!q.type);
+ const analysis=题库.filter(q=>q.subcategory==='综合分析题');
+ return examShuffle2(pick(choice,25).concat(pick(office,1)).concat(pick(code,2)).concat(pick(analysis,1)));
+}
+function 更新试卷进度(){
+ if(!试卷)return;
+ const done=Object.keys(试卷.done).length;
+ $('paperPos').textContent=`第 ${Math.min(done+1,试卷.题目.length)} / ${试卷.题目.length} 题 · 已答 ${done}`;
+ $('paperScore').textContent=`得分 ${试卷.score} / 100`;
+ $('paperProg').style.width=(done/试卷.题目.length*100)+'%';
+}
+function startPaper(){
+ 试卷={题目:buildPaper(),done:{},score:0};
+ document.body.classList.add('paper-mode');
+ $('paperBtn').style.display='none';
+ $('chapterBar').classList.remove('show');$('sortBar').classList.remove('show');
+ 列表=试卷.题目;索引=0;show(0);更新试卷进度();
+}
+function exitPaper(){
+ 试卷=null;document.body.classList.remove('paper-mode');$('paperBtn').style.display='';
+ renderCats();renderChapters();filter();$('sortBar').classList.add('show');$('chapterBar').classList.add('show');if(列表.length)show(0);
+}
+function finishPaper(){
+ if(!试卷)return;
+ const done=Object.keys(试卷.done).length;
+ if(done<试卷.题目.length&&!confirm(`还有 ${试卷.题目.length-done} 题未作答，确定交卷吗？`))return;
+ const right=Object.values(试卷.done).filter(Boolean).length;
+ alert(`📊 试卷完成！\n\n得分：${试卷.score} / 100\n答对：${right} / ${试卷.题目.length}\n\n${试卷.score>=90?'🎉 优秀！':试卷.score>=60?'✅ 合格':'💪 继续努力'}`);
+ exitPaper();
+}
+$('paperBtn').onclick=startPaper;
+$('paperFinish').onclick=finishPaper;
+$('paperExit').onclick=()=>{if(confirm('退出将放弃本次试卷，确定吗？'))exitPaper()};
+$('sortBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ $('sortBar').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ 排序方式=b.dataset.sort;filter();if(列表.length)show(0);
+});
 
 /* 事件 */
 $('prevBtn').onclick=()=>{if(索引>0)show(索引-1)};

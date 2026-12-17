@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "oa2_001",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要统计 A1:A10 区域的平均值，应使用的函数是（  ）",
+  "options": [
+   "=AVERAGE(A1:A10)",
+   "=SUM(A1:A10)",
+   "=COUNT(A1:A10)",
+   "=MAX(A1:A10)"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】AVERAGE 函数用于计算区域的平均值；SUM 求和，COUNT 计数，MAX 求最大值。"
+ },
+ {
+  "id": "oa2_002",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式必须以哪个符号开头（  ）",
+  "options": [
+   "+",
+   "=",
+   "-",
+   "@"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Excel 中的公式一律以等号 = 开头，输入以 = 开始的字符序列时会被识别为公式。"
+ },
+ {
+  "id": "oa2_003",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，单元格地址 $A$1 属于哪种引用（  ）",
+  "options": [
+   "相对引用",
+   "混合引用",
+   "绝对引用",
+   "交叉引用"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】$A$1 的行号和列标前都加了 $ 符号，属于绝对引用，复制公式时该地址保持不变。"
+ },
+ {
+  "id": "oa2_004",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，复制公式时若希望列标不变、行号可变，应使用（  ）",
+  "options": [
+   "A1",
+   "$A$1",
+   "A$1",
+   "$A1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】$A1 中列标 A 前有 $，列被绝对引用（不变），行号 1 无 $，行相对引用（可变），属于混合引用。"
+ },
+ {
+  "id": "oa2_005",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，函数 SUM(A1:A5) 的作用是（  ）",
+  "options": [
+   "求 A1 到 A5 各单元格数值之和",
+   "求 A1 到 A5 的平均值",
+   "统计 A1 到 A5 非空单元格个数",
+   "求 A1 到 A5 的最大值"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】SUM 函数用于对其参数中的所有数值求和，SUM(A1:A5) 即求 A1 到 A5 的和。"
+ },
+ {
+  "id": "oa2_006",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "要统计某区域中数值的最大值，应使用的函数是（  ）",
+  "options": [
+   "MIN",
+   "MAX",
+   "COUNT",
+   "AVERAGE"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】MAX 函数返回参数中的最大值；MIN 求最小值，COUNT 计数，AVERAGE 求平均值。"
+ },
+ {
+  "id": "oa2_007",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，MIN 函数的功能是（  ）",
+  "options": [
+   "求和",
+   "求平均",
+   "求最小值",
+   "求最大值"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】MIN 函数返回一组数值中的最小值。"
+ },
+ {
+  "id": "oa2_008",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，函数 COUNT(A1:A10) 的作用是（  ）",
+  "options": [
+   "求 A1:A10 的和",
+   "求 A1:A10 的平均值",
+   "求 A1:A10 的最大值",
+   "统计 A1:A10 中数值型数据的个数"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】COUNT 函数统计区域中含有数字（数值型）的单元格个数，文本和空白不计入。"
+ },
+ {
+  "id": "oa2_009",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要根据条件进行逻辑判断并返回不同结果，应使用（  ）函数。",
+  "options": [
+   "IF",
+   "SUM",
+   "MAX",
+   "COUNT"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】IF 函数根据指定条件的真假返回不同结果，格式为 IF(条件, 真值, 假值)。"
+ },
+ {
+  "id": "oa2_010",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，COUNTIF 函数用于（  ）",
+  "options": [
+   "统计所有单元格个数",
+   "按条件统计单元格个数",
+   "求和",
+   "求平均值"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】COUNTIF 用于统计满足指定条件的单元格个数，例如 COUNTIF(A1:A10,\">60\") 统计大于 60 的个数。"
+ },
+ {
+  "id": "oa2_011",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，SUMIF 函数的功能是（  ）",
+  "options": [
+   "按条件计数",
+   "求最大值",
+   "按条件求和",
+   "求平均值"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】SUMIF 对满足指定条件的单元格求和，语法为 SUMIF(条件区域, 条件, 求和区域)。"
+ },
+ {
+  "id": "oa2_012",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，RANK 函数的作用是（  ）",
+  "options": [
+   "求和",
+   "计数",
+   "求平均值",
+   "返回某数值在区域中的排名"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】RANK 函数返回一个数字在数字列表中的排位，常用于成绩排名。"
+ },
+ {
+  "id": "oa2_013",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "公式 =IF(B2>=60,\"及格\",\"不及格\")，若 B2 为 75，则结果为（  ）",
+  "options": [
+   "及格",
+   "不及格",
+   "75",
+   "TRUE"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】B2=75 满足 B2>=60 的条件，IF 返回条件为真时的值，即及格。"
+ },
+ {
+  "id": "oa2_014",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =COUNTIF(A1:A5,\">60\") 的含义是（  ）",
+  "options": [
+   "求 A1:A5 的和",
+   "统计 A1:A5 中大于 60 的单元格个数",
+   "求 A1:A5 的最大值",
+   "统计 A1:A5 的单元格总数"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】COUNTIF 按条件计数，此处统计 A1:A5 中大于 60 的单元格个数，条件要用双引号括起来。"
+ },
+ {
+  "id": "oa2_015",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要按主要关键字和次要关键字排序，应使用（  ）",
+  "options": [
+   "自动筛选",
+   "数据透视表",
+   "排序对话框中的主要与次要关键字",
+   "分类汇总"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】在排序对话框中可以设置主要关键字、次要关键字及第三关键字，实现多条件排序。"
+ },
+ {
+  "id": "oa2_016",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，自动筛选的功能是（  ）",
+  "options": [
+   "删除不满足条件的记录",
+   "对数据进行求和",
+   "合并单元格",
+   "隐藏不满足条件的记录，只显示满足条件的记录"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】自动筛选通过条件暂时隐藏不符合条件的行，只显示满足条件的记录，不会删除数据。"
+ },
+ {
+  "id": "oa2_017",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，关于高级筛选，下列说法正确的是（  ）",
+  "options": [
+   "可以在工作表的条件区域中设置复杂条件进行筛选",
+   "高级筛选只能按一个条件筛选",
+   "高级筛选会删除不符合条件的数据",
+   "高级筛选不能使用条件区域"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】高级筛选需要先在工作表中建立条件区域，可设置多个以及与或关系的复杂条件，且不删除数据。"
+ },
+ {
+  "id": "oa2_018",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中进行分类汇总之前，必须先（  ）",
+  "options": [
+   "对数据求和",
+   "按分类字段进行排序",
+   "建立图表",
+   "删除空行"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】分类汇总前必须先按分类字段排序，使同类记录相邻，否则汇总结果会分散错误。"
+ },
+ {
+  "id": "oa2_019",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要直观比较各月份销售额的多少，最适合的图表类型是（  ）",
+  "options": [
+   "折线图",
+   "饼图",
+   "柱形图",
+   "散点图"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】柱形图擅长比较不同类别之间的数值大小；折线图看趋势，饼图看占比，散点图看相关关系。"
+ },
+ {
+  "id": "oa2_020",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要表示各部分占总体的比例关系，最适合使用（  ）图表。",
+  "options": [
+   "柱形图",
+   "折线图",
+   "条形图",
+   "饼图"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】饼图用于显示各部分占整体的百分比，表示比例构成关系时最合适。"
+ },
+ {
+  "id": "oa2_021",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要反映数据随时间变化的趋势，通常选用（  ）图表。",
+  "options": [
+   "折线图",
+   "饼图",
+   "柱形图",
+   "面积图"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】折线图适合显示数据随时间变化的趋势和走势。"
+ },
+ {
+  "id": "oa2_022",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，数据透视表的主要作用是（  ）",
+  "options": [
+   "绘制图表",
+   "快速对大量数据进行分类汇总和交叉分析",
+   "美化单元格",
+   "打印表格"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】数据透视表可以对大量数据快速进行分类汇总、交叉分析，并动态调整查看角度。"
+ },
+ {
+  "id": "oa2_023",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要插入一个新的工作表，可单击工作表标签旁的（  ）按钮。",
+  "options": [
+   "删除",
+   "重命名",
+   "新建工作表加号",
+   "移动"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】单击工作表标签右侧的新建工作表按钮可在工作簿中插入新工作表。"
+ },
+ {
+  "id": "oa2_024",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，用于存放数据的文件称为（  ）",
+  "options": [
+   "工作表",
+   "单元格",
+   "工作簿",
+   "区域"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Excel 的文件称为工作簿，一个工作簿可以包含多个工作表，工作表由单元格组成。"
+ },
+ {
+  "id": "oa2_025",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，工作表行号与列标交叉形成的基本单位是（  ）",
+  "options": [
+   "单元格",
+   "工作簿",
+   "图表",
+   "文本框"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】单元格是 Excel 中存储数据的基本单位，由所在列标和行号标识，如 A1。"
+ },
+ {
+  "id": "oa2_026",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "Excel 单元格地址 B3 表示（  ）",
+  "options": [
+   "第 3 列第 B 行",
+   "第 B 列第 3 行",
+   "第 2 列第 3 行",
+   "第 3 行第 3 列"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】单元格地址由列标在前、行号在后组成，B3 表示第 B 列与第 3 行交叉处的单元格。"
+ },
+ {
+  "id": "oa2_027",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，冻结窗格的作用是（  ）",
+  "options": [
+   "隐藏工作表",
+   "锁定单元格不能编辑",
+   "滚动时保持指定行或列始终可见",
+   "合并单元格"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】冻结窗格可在滚动工作表时保持选定的行或列始终显示，方便查看大数据表。"
+ },
+ {
+  "id": "oa2_028",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，设置单元格数字格式（如保留两位小数）应使用（  ）",
+  "options": [
+   "页面布局",
+   "设置单元格格式对话框中的数字选项卡",
+   "视图",
+   "审阅"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】通过设置单元格格式对话框的数字选项卡可设置数值、货币、日期等显示格式。"
+ },
+ {
+  "id": "oa2_029",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要设置打印时的纸张方向为横向，应在（  ）中设置。",
+  "options": [
+   "页面布局中的纸张方向",
+   "开始中的字体",
+   "插入中的图表",
+   "数据中的排序"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】纸张方向的横纵设置在页面布局选项卡（页面设置）中完成。"
+ },
+ {
+  "id": "oa2_030",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，打印预览的作用是（  ）",
+  "options": [
+   "查看并调整打印输出效果",
+   "删除数据",
+   "计算求和",
+   "插入图片"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】打印预览用于在打印前查看页面实际输出效果，便于调整缩放、边距等设置。"
+ },
+ {
+  "id": "oa2_031",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若 A1=10，B1=20，公式 =A1+B1 的结果是（  ）",
+  "options": [
+   "10",
+   "20",
+   "30",
+   "A1+B1"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】公式以 = 开头会进行计算，10+20=30，因此结果为 30。"
+ },
+ {
+  "id": "oa2_032",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若某单元格显示 #DIV/0!，通常表示（  ）",
+  "options": [
+   "数值太大",
+   "除数为 0",
+   "引用无效",
+   "名称错误"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】#DIV/0! 错误表示公式中除数为 0 或引用了空单元格作为除数。"
+ },
+ {
+  "id": "oa2_033",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，复制公式时若希望行号随之改变，应使用（  ）",
+  "options": [
+   "相对引用",
+   "绝对引用",
+   "混合引用 $A$1",
+   "文本引用"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】相对引用（如 A1）在复制公式时行号列标都会随位置自动变化。"
+ },
+ {
+  "id": "oa2_034",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，绝对引用的正确写法是（  ）",
+  "options": [
+   "A1",
+   "$A$1",
+   "$A1",
+   "A$1"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】$A$1 的行、列前均有 $，为绝对引用，复制公式时地址不变。"
+ },
+ {
+  "id": "oa2_035",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =$A1+10 中，对 A 列的引用属于（  ）",
+  "options": [
+   "相对引用",
+   "绝对引用",
+   "混合引用（列绝对、行相对）",
+   "错误引用"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】$A1 中列绝对、行相对，属于混合引用；复制时列不变、行变化。"
+ },
+ {
+  "id": "oa2_036",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，将单元格 A1 的内容移动到 B1，应使用（  ）",
+  "options": [
+   "复制粘贴",
+   "剪切粘贴",
+   "填充",
+   "格式刷"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】剪切后粘贴会移动原内容，原位置不再保留；复制粘贴则两处都保留。"
+ },
+ {
+  "id": "oa2_037",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，函数 AVERAGE(A1:A4)，若 A1 到 A4 分别为 10、20、30、40，结果为（  ）",
+  "options": [
+   "25",
+   "100",
+   "40",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】(10+20+30+40)/4 = 25，AVERAGE 返回平均值。"
+ },
+ {
+  "id": "oa2_038",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要对某字段进行降序排列，应使用排序按钮中的（  ）",
+  "options": [
+   "升序 A 到 Z",
+   "降序 Z 到 A",
+   "筛选",
+   "汇总"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】降序排序使数据由大到小（Z 到 A、9 到 0）排列。"
+ },
+ {
+  "id": "oa2_039",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，自动筛选后，不符合条件的记录会（  ）",
+  "options": [
+   "被删除",
+   "被修改",
+   "被暂时隐藏",
+   "被复制到新表"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】筛选只是隐藏不满足条件的行，取消筛选后仍可恢复显示，数据并未丢失。"
+ },
+ {
+  "id": "oa2_040",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，进行分类汇总时，汇总方式不包括（  ）",
+  "options": [
+   "求和",
+   "平均值",
+   "计数",
+   "插入图表"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】分类汇总的汇总方式常用求和、平均值、计数、最大值、最小值等，不包括插入图表。"
+ },
+ {
+  "id": "oa2_041",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，数据透视表中的行区域用于（  ）",
+  "options": [
+   "放置分类字段，按行展开",
+   "放置数值求和",
+   "设置图表标题",
+   "设置打印区域"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】数据透视表把字段拖到行区域后，该字段的各分类值会在左侧按行列出。"
+ },
+ {
+  "id": "oa2_042",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，图表的数据源发生变化后，图表会（  ）",
+  "options": [
+   "自动不更新",
+   "自动更新（若基于源数据区域）",
+   "被删除",
+   "变成表格"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】图表与源数据相关联，数据变化后图表通常会自动更新。"
+ },
+ {
+  "id": "oa2_043",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，要选取不连续的多个单元格区域，应按住（  ）键依次选择。",
+  "options": [
+   "Shift",
+   "Alt",
+   "Ctrl",
+   "Tab"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】按住 Ctrl 可选取不连续的区域；按住 Shift 选取连续区域。"
+ },
+ {
+  "id": "oa2_044",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，合并居中按钮的作用是（  ）",
+  "options": [
+   "把多个单元格内容相加",
+   "将多个单元格合并为一个并使内容居中",
+   "删除单元格",
+   "给单元格加边框"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】合并后居中会将选定区域合并为一个单元格，并将内容水平居中显示。"
+ },
+ {
+  "id": "oa2_045",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要在单元格输入分数 1/2 且不被识别为日期，应先输入（  ）",
+  "options": [
+   "0 和空格，如 0 1/2",
+   "单引号",
+   "井号",
+   "等号"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】输入 0 后跟空格再输入 1/2，可确保被识别为分数而不是日期。"
+ },
+ {
+  "id": "oa2_046",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，单元格右下角的小方块称为（  ），可用于快速填充序列。",
+  "options": [
+   "控制点",
+   "填充柄",
+   "边框柄",
+   "缩放柄"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】选中单元格后右下角的小黑方块是填充柄，拖动它可以快速复制内容或填充序列。"
+ },
+ {
+  "id": "oa2_047",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若在 A1 输入星期一后拖动填充柄，可能自动生成（  ）",
+  "options": [
+   "全是星期一",
+   "数字序列",
+   "星期一到星期日序列",
+   "空白"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】星期一是内置序列，拖动填充柄会按星期序列自动填充星期二、星期三等。"
+ },
+ {
+  "id": "oa2_048",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =COUNTIF(A1:A5,\"苹果\") 统计的是（  ）",
+  "options": [
+   "A1:A5 的总和",
+   "A1:A5 中大于苹果的个数",
+   "A1:A5 的平均值",
+   "A1:A5 中内容为苹果的单元格个数"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】COUNTIF(A1:A5,\"苹果\") 统计 A1:A5 中等于苹果的单元格个数。"
+ },
+ {
+  "id": "oa2_049",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，函数 SUMIF(A1:A10,\">=60\",B1:B10) 中，第二个参数 >=60 是（  ）",
+  "options": [
+   "条件",
+   "求和区域",
+   "条件区域",
+   "返回值"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】SUMIF 语法为 SUMIF(条件区域, 条件, 求和区域)，第二个参数为判断条件。"
+ },
+ {
+  "id": "oa2_050",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，RANK(E2,$E$2:$E$10,0) 中最后的 0 表示（  ）",
+  "options": [
+   "升序排名",
+   "降序排名",
+   "不排名",
+   "错误参数"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】RANK 第三个参数为 0（或省略）表示按降序排名，非零值表示按升序排名。"
+ },
+ {
+  "id": "oa2_051",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要隐藏某列，可（  ）",
+  "options": [
+   "删除该列",
+   "选中该列右击选择隐藏",
+   "把列宽设为 0 后不能恢复",
+   "合并该列"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】选中整列后右击选择隐藏可隐藏该列，通过取消隐藏可恢复显示，数据不丢失。"
+ },
+ {
+  "id": "oa2_052",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，工作表标签通常位于窗口的（  ）",
+  "options": [
+   "顶部标题栏",
+   "底部",
+   "左侧",
+   "功能区上方"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】工作表标签通常位于工作簿窗口的底部，用于在各工作表间切换。"
+ },
+ {
+  "id": "oa2_053",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，默认新建工作簿时第一张工作表的常见名称是（  ）",
+  "options": [
+   "Sheet1",
+   "表1",
+   "Book1",
+   "文档1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】新建工作簿时默认工作表名为 Sheet1、Sheet2 等，不同语言版本可能显示工作表1。"
+ },
+ {
+  "id": "oa2_054",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若需将工作表中的某部分设置为打印区域，应使用（  ）",
+  "options": [
+   "页面布局中打印区域的设置打印区域",
+   "开始中的字体",
+   "插入中的表格",
+   "视图中的冻结"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】通过页面布局选项卡中的打印区域可指定只打印选定区域。"
+ },
+ {
+  "id": "oa2_055",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =MAX(A1:A10)-MIN(A1:A10) 表示（  ）",
+  "options": [
+   "求和",
+   "平均值",
+   "最大值与最小值之差（极差）",
+   "计数"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】MAX 减 MIN 得到区域内最大值与最小值之差，即极差。"
+ },
+ {
+  "id": "oa2_056",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要对数据按班级汇总各班平均分，正确的操作顺序是（  ）",
+  "options": [
+   "分类汇总后再按班级排序",
+   "直接分类汇总",
+   "先求和再排序",
+   "按班级排序后分类汇总并选择汇总方式为平均值"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】分类汇总必须先按分类字段排序，再执行分类汇总并选择汇总方式为平均值。"
+ },
+ {
+  "id": "oa2_057",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，高级筛选条件区域中，同一行的多个条件之间是（  ）关系。",
+  "options": [
+   "与（AND）",
+   "或（OR）",
+   "非",
+   "异或"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】高级筛选条件区域中，同一行的条件为与关系（同时满足），不同行为或关系。"
+ },
+ {
+  "id": "oa2_058",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，高级筛选条件区域里，不同行的条件之间是（  ）关系。",
+  "options": [
+   "与（AND）",
+   "或（OR）",
+   "非",
+   "无关系"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】条件区域中不同行的条件为或关系，满足其一即可。"
+ },
+ {
+  "id": "oa2_059",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，数据分列功能用于（  ）",
+  "options": [
+   "多个工作表合并",
+   "一列数据按分隔符拆分为多列",
+   "多行变一列",
+   "单元格内容加密"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】分列功能按分隔符或固定宽度把一列中的数据拆分到多列中。"
+ },
+ {
+  "id": "oa2_060",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要给单元格设置货币格式，应在（  ）中操作。",
+  "options": [
+   "页面布局",
+   "设置单元格格式中的数字货币",
+   "数据中的筛选",
+   "视图中的显示"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】通过设置单元格格式的数字选项卡可选择货币格式。"
+ },
+ {
+  "id": "oa2_061",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若 B2 单元格为空，公式 =COUNT(B2) 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "#VALUE!",
+   "空白"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】COUNT 只统计数值，空单元格不计入，故结果为 0。"
+ },
+ {
+  "id": "oa2_062",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，按 Ctrl+S 组合键的作用是（  ）",
+  "options": [
+   "打开文件",
+   "保存文件",
+   "打印文件",
+   "新建文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Ctrl+S 是保存当前工作簿的快捷键。"
+ },
+ {
+  "id": "oa2_063",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，剪切操作的快捷键是（  ）",
+  "options": [
+   "Ctrl+C",
+   "Ctrl+V",
+   "Ctrl+X",
+   "Ctrl+Z"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Ctrl+X 为剪切，Ctrl+C 为复制，Ctrl+V 为粘贴，Ctrl+Z 为撤销。"
+ },
+ {
+  "id": "oa2_064",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，撤销上一步操作的快捷键是（  ）",
+  "options": [
+   "Ctrl+C",
+   "Ctrl+V",
+   "Ctrl+X",
+   "Ctrl+Z"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作。"
+ },
+ {
+  "id": "oa2_065",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要在同一个单元格内换行，可按（  ）",
+  "options": [
+   "Alt+Enter",
+   "Enter",
+   "Ctrl+Enter",
+   "Shift+Enter"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】在编辑单元格时按 Alt+Enter 可在同一单元格内换行。"
+ },
+ {
+  "id": "oa2_066",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，选中整行的操作是单击（  ）",
+  "options": [
+   "列标",
+   "行号",
+   "单元格",
+   "滚动条"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】单击左侧行号可选中整行，单击上方列标可选中整列。"
+ },
+ {
+  "id": "oa2_067",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，选中整列的操作是单击（  ）",
+  "options": [
+   "行号",
+   "工作表标签",
+   "列标",
+   "名称框"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】单击上方的字母列标可选中整列。"
+ },
+ {
+  "id": "oa2_068",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，名称框位于编辑栏的（  ）",
+  "options": [
+   "右侧",
+   "下方",
+   "上方",
+   "左侧"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】名称框位于编辑栏左侧，显示当前单元格地址，也可用于快速定位或定义名称。"
+ },
+ {
+  "id": "oa2_069",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若公式 =IF(A1>=90,\"优秀\",\"合格\")，A1=85，结果为（  ）",
+  "options": [
+   "合格",
+   "优秀",
+   "85",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】85 不满足大于等于 90 的条件，IF 返回条件为假时的值，即合格。"
+ },
+ {
+  "id": "oa2_070",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，SUM(A1:A3) 等价的写法是（  ）",
+  "options": [
+   "A1+A2",
+   "A1+A2+A3",
+   "A1*A3",
+   "AVERAGE(A1:A3)"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】SUM(A1:A3) 等于 A1+A2+A3，即把区域内各数值相加。"
+ },
+ {
+  "id": "oa2_071",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要统计某班成绩中不及格（<60）的人数，可用（  ）",
+  "options": [
+   "SUMIF(成绩区域,\">=60\")",
+   "COUNT(成绩区域)",
+   "COUNTIF(成绩区域,\"<60\")",
+   "MAX(成绩区域)"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】COUNTIF(成绩区域,\"<60\") 统计成绩小于 60 的单元格个数，条件要用双引号括起来。"
+ },
+ {
+  "id": "oa2_072",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式中的单元格区域 A1:A10 表示（  ）",
+  "options": [
+   "A1 和 A10 两个单元格",
+   "第 10 行",
+   "第 A 列全部",
+   "A1 到 A10 的连续单元格区域"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】冒号表示连续区域，A1:A10 指 A1 到 A10 的连续单元格区域，共 10 个单元格。"
+ },
+ {
+  "id": "oa2_073",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，分类汇总的结果通常（  ）",
+  "options": [
+   "出现在数据区域中并可按级别显示或隐藏明细",
+   "出现在原数据上方",
+   "出现在另一个工作簿",
+   "出现在图表区"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】分类汇总在各组数据后插入汇总行，并可通过分级按钮显示或隐藏明细。"
+ },
+ {
+  "id": "oa2_074",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，创建图表时，图表标题通常（  ）",
+  "options": [
+   "不能修改",
+   "可以修改",
+   "只能是数字",
+   "必须删除"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】图表标题可以根据需要编辑修改，以准确描述图表内容。"
+ },
+ {
+  "id": "oa2_075",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要改变已有图表的类型，可（  ）",
+  "options": [
+   "只能删除图表重建",
+   "无法更改",
+   "右击图表选择更改图表类型",
+   "只修改数据"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】选中图表后，通过更改图表类型可以在各类图表间切换。"
+ },
+ {
+  "id": "oa2_076",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，工作表重命名的常用方法是（  ）",
+  "options": [
+   "双击单元格",
+   "右击单元格",
+   "单击标题栏",
+   "双击工作表标签后输入新名称"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】双击工作表标签（或右击选重命名）即可输入新名称。"
+ },
+ {
+  "id": "oa2_077",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，页面设置中可以调整（  ）",
+  "options": [
+   "页边距、纸张大小、缩放比例",
+   "字体颜色",
+   "单元格公式",
+   "图表数据源"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】页面设置包括页边距、纸张方向大小、缩放比例、页眉页脚等打印相关选项。"
+ },
+ {
+  "id": "oa2_078",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，冻结首行的正确操作是（  ）",
+  "options": [
+   "视图中冻结窗格冻结首行",
+   "开始中冻结",
+   "插入中冻结",
+   "数据中冻结"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】在视图选项卡中选择冻结窗格下的冻结首行可锁定标题行。"
+ },
+ {
+  "id": "oa2_079",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，单元格边框设置应在（  ）中操作。",
+  "options": [
+   "页面布局",
+   "数据",
+   "设置单元格格式中的边框",
+   "审阅"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】通过设置单元格格式对话框的边框选项卡可设置边框线型和颜色。"
+ },
+ {
+  "id": "oa2_080",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要查找并替换数据，可使用（  ）",
+  "options": [
+   "插入中的替换",
+   "视图中的查找",
+   "数据中的替换",
+   "开始中查找和选择下的替换"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】开始选项卡中的查找和选择提供查找和替换功能，可批量修改内容。"
+ },
+ {
+  "id": "oa2_081",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若 A1=5，公式 =A1*2 的结果是（  ）",
+  "options": [
+   "10",
+   "5",
+   "7",
+   "52"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】星号是乘法运算符，5 乘 2 等于 10。"
+ },
+ {
+  "id": "oa2_082",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，运算符 / 表示（  ）",
+  "options": [
+   "加法",
+   "减法",
+   "除法",
+   "乘法"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】斜杠为除法运算符，星号为乘法，加号加法，减号减法。"
+ },
+ {
+  "id": "oa2_083",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =10/2 的结果是（  ）",
+  "options": [
+   "2",
+   "20",
+   "5",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】10 除以 2 等于 5。"
+ },
+ {
+  "id": "oa2_084",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =2^3 的结果是（  ）",
+  "options": [
+   "6",
+   "16",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】脱字符为乘方运算符，2^3 表示 2 的 3 次方，结果为 8。"
+ },
+ {
+  "id": "oa2_085",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，比较运算符 >= 表示（  ）",
+  "options": [
+   "大于或等于",
+   "大于",
+   "小于",
+   "不等于"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】>= 表示大于或等于，<= 为小于或等于，<> 为不等于。"
+ },
+ {
+  "id": "oa2_086",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，比较运算符 <> 表示（  ）",
+  "options": [
+   "等于",
+   "不等于",
+   "大于",
+   "小于"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】<> 表示不等于。"
+ },
+ {
+  "id": "oa2_087",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，公式 =\"A\"&\"B\" 的结果是（  ）",
+  "options": [
+   "A",
+   "B",
+   "AB",
+   "A+B"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】& 为文本连接运算符，A 与 B 连接成 AB。"
+ },
+ {
+  "id": "oa2_088",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，数据透视表的数据源发生改变后，需要（  ）才能更新结果。",
+  "options": [
+   "关闭 Excel",
+   "刷新数据透视表",
+   "删除透视表",
+   "重新打开文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】源数据变化后，需对数据透视表执行刷新操作以更新汇总结果。"
+ },
+ {
+  "id": "oa2_089",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要对数据按性别和总分两个字段排序，性别应设为（  ）",
+  "options": [
+   "主要关键字",
+   "次要关键字",
+   "第三关键字",
+   "不需要设置"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】先按重要程度设置关键字，最先考虑的字段作为主要关键字，其次为次要关键字。"
+ },
+ {
+  "id": "oa2_090",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，图表中的图例用于（  ）",
+  "options": [
+   "显示数据系列的名称与颜色对应关系",
+   "显示标题",
+   "显示坐标轴",
+   "显示表格"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】图例用来说明各数据系列的名称和颜色或形状的对应关系。"
+ },
+ {
+  "id": "oa2_091",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要使打印时每页顶端都出现标题行，应设置（  ）",
+  "options": [
+   "页边距",
+   "顶端标题行",
+   "纸张方向",
+   "缩放"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】在页面设置的工作表选项卡中设置顶端标题行，可使每页都打印标题行。"
+ },
+ {
+  "id": "oa2_092",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若某单元格显示一串井号，通常说明（  ）",
+  "options": [
+   "公式错误",
+   "列宽太窄，数值显示不下",
+   "单元格被锁定",
+   "数字为 0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】当列宽不足以显示数值或日期时，单元格显示井号，加宽列即可显示。"
+ },
+ {
+  "id": "oa2_093",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，关于筛选和排序，下列说法正确的是（  ）",
+  "options": [
+   "排序会改变记录的物理顺序，筛选只是隐藏记录",
+   "筛选会删除数据",
+   "排序会删除数据",
+   "两者完全相同"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】排序按关键字重新排列记录顺序；筛选只隐藏不符合条件的记录，不改变顺序也不删除数据。"
+ },
+ {
+  "id": "oa2_094",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，数据透视表命令属于（  ）功能区选项卡。",
+  "options": [
+   "开始",
+   "插入",
+   "视图",
+   "审阅"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】数据透视表命令位于插入选项卡中。"
+ },
+ {
+  "id": "oa2_095",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要引用同一工作簿中另一工作表 Sheet2 的 A1 单元格，正确写法是（  ）",
+  "options": [
+   "A1",
+   "Sheet2!A1",
+   "@A1",
+   "#A1"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】跨工作表引用格式为工作表名加叹号加单元格，如 Sheet2!A1。"
+ },
+ {
+  "id": "oa2_096",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，函数 IF 的三个参数依次是（  ）",
+  "options": [
+   "条件、假值、真值",
+   "真值、条件、假值",
+   "假值、真值、条件",
+   "条件、真值、假值"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】IF 函数格式为 IF(条件, 条件为真时返回的值, 条件为假时返回的值)。"
+ },
+ {
+  "id": "oa2_097",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若对某列数据求和后又修改了其中一个数据，求和结果会（  ）",
+  "options": [
+   "自动重新计算更新",
+   "保持不变",
+   "变为 0",
+   "出错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Excel 会自动重算公式，源数据改变后求和结果随之更新。"
+ },
+ {
+  "id": "oa2_098",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，若要把 A1:A10 区域的数值按从小到大排列，应使用（  ）",
+  "options": [
+   "降序排序",
+   "升序排序",
+   "筛选",
+   "分类汇总"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】升序排序使数据从小到大排列，即 A 到 Z、0 到 9。"
+ },
+ {
+  "id": "oa2_099",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，工作表标签的颜色（  ）",
+  "options": [
+   "随意更改",
+   "不能更改",
+   "只能是黑色",
+   "只能删除"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】右击工作表标签选择标签颜色可为其设置不同颜色，便于分类识别。"
+ },
+ {
+  "id": "oa2_100",
+  "category": "choice",
+  "subcategory": "WPS表格",
+  "stem": "在 Excel 中，关于函数的输入，下列说法错误的是（  ）",
+  "options": [
+   "可以直接在单元格中输入函数名和参数",
+   "可以通过插入函数向导输入",
+   "函数参数中可以使用单元格引用",
+   "函数名前必须加井号"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】函数通过等号加函数名和参数输入，函数名前不需要也不能加井号，故该说法错误。"
+ },
+ {
+  "id": "oa2_101",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，数据库文件的扩展名通常是（  ）",
+  "options": [
+   ".accdb",
+   ".xlsx",
+   ".docx",
+   ".pptx"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Access 2007 及以后版本的数据库文件扩展名为 .accdb，早期版本为 .mdb。"
+ },
+ {
+  "id": "oa2_102",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 数据库中最基本的存储数据的对象是（  ）",
+  "options": [
+   "窗体",
+   "表",
+   "报表",
+   "查询"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】表是 Access 中存储数据的基本对象，其他对象都基于表。"
+ },
+ {
+  "id": "oa2_103",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表中的行称为（  ）",
+  "options": [
+   "字段",
+   "记录",
+   "主键",
+   "窗体"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】表中每一行是一条记录，每一列是一个字段。"
+ },
+ {
+  "id": "oa2_104",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表中的列称为（  ）",
+  "options": [
+   "记录",
+   "表",
+   "字段",
+   "查询"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】表中的列称为字段，用于描述记录的某一属性。"
+ },
+ {
+  "id": "oa2_105",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，用于唯一标识表中每条记录的字段或字段组合称为（  ）",
+  "options": [
+   "主键",
+   "外键",
+   "备注",
+   "索引"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】主键能唯一标识表中的每条记录，不允许重复和空值。"
+ },
+ {
+  "id": "oa2_106",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，自动编号数据类型的作用是（  ）",
+  "options": [
+   "自动产生唯一的顺序号",
+   "存储日期",
+   "存储长文本",
+   "存储图片"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】自动编号类型在添加记录时自动产生唯一的递增或随机数字，常用作主键。"
+ },
+ {
+  "id": "oa2_107",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要存储较长的文字（如备注内容），应选用（  ）数据类型。",
+  "options": [
+   "数字",
+   "备注",
+   "是/否",
+   "日期/时间"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】备注类型可存储较长文本，适合存放详细说明。"
+ },
+ {
+  "id": "oa2_108",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，用于存储只有两种取值的数据（如是否及格），适合的数据类型是（  ）",
+  "options": [
+   "数字",
+   "文本",
+   "是/否",
+   "日期/时间"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】是否类型是布尔型，只有两个值，适合表示真假等二值信息。"
+ },
+ {
+  "id": "oa2_109",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，日期/时间数据类型用于（  ）",
+  "options": [
+   "存储日期和时间",
+   "存储货币",
+   "存储长文本",
+   "存储自动编号"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】日期/时间类型专门用于存放日期和时间值，可设置显示格式。"
+ },
+ {
+  "id": "oa2_110",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要存放学号这类由数字组成但不需要计算的编号，通常选用（  ）",
+  "options": [
+   "数字",
+   "文本",
+   "自动编号",
+   "是/否"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】学号、电话号码等不参与算术运算的编号一般用文本类型保存，避免丢失前导零。"
+ },
+ {
+  "id": "oa2_111",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，创建表结构应在（  ）中进行。",
+  "options": [
+   "数据表视图",
+   "设计视图",
+   "窗体视图",
+   "报表视图"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】表的设计视图用于定义字段名称、数据类型、字段属性及主键。"
+ },
+ {
+  "id": "oa2_112",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，用于输入和浏览表数据的视图是（  ）",
+  "options": [
+   "设计视图",
+   "数据表视图",
+   "SQL 视图",
+   "打印预览"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】数据表视图以行列形式显示记录，方便直接输入、编辑和浏览数据。"
+ },
+ {
+  "id": "oa2_113",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，查询的主要作用是（  ）",
+  "options": [
+   "从一个或多个表中检索满足条件的记录",
+   "打印报表",
+   "绘制图表",
+   "存储图片"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】查询用于按条件检索、筛选和加工表中的数据，结果可像表一样使用。"
+ },
+ {
+  "id": "oa2_114",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，选择查询的设计视图中，用于设置查询条件的行是（  ）",
+  "options": [
+   "字段行",
+   "表行",
+   "条件行",
+   "排序行"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】查询设计网格中的条件行用于输入筛选条件，排序行用于设置排序方式。"
+ },
+ {
+  "id": "oa2_115",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，窗体的主要作用是（  ）",
+  "options": [
+   "存储数据",
+   "建立表间关系",
+   "提供友好界面输入或显示数据",
+   "编写程序"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】窗体为用户提供友好的交互界面，用于输入、编辑和显示表中数据。"
+ },
+ {
+  "id": "oa2_116",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，报表的主要作用是（  ）",
+  "options": [
+   "输入数据",
+   "按格式输出或打印数据",
+   "存储数据",
+   "建立查询"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】报表用于将整理好的数据按指定格式显示或打印输出。"
+ },
+ {
+  "id": "oa2_117",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表间关系中最常见的类型之一是（  ）",
+  "options": [
+   "一对多",
+   "一对一",
+   "多对多",
+   "多对一"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Access 中最常见的是一对多关系：主表一条记录对应相关表多条记录，通过主键与外键关联。"
+ },
+ {
+  "id": "oa2_118",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，建立一对多关系时，一方表通常用（  ）与多方关联。",
+  "options": [
+   "外键",
+   "主键",
+   "备注字段",
+   "普通文本字段"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】一方的表的主键与多方表的外键建立一对多关系。"
+ },
+ {
+  "id": "oa2_119",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，用于从表中查询数据的语句是（  ）",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "SELECT",
+   "DELETE"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】SELECT 用于查询数据；INSERT 插入、UPDATE 更新、DELETE 删除。"
+ },
+ {
+  "id": "oa2_120",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，用于向表中添加新记录的语句是（  ）",
+  "options": [
+   "SELECT",
+   "DELETE",
+   "UPDATE",
+   "INSERT"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】INSERT INTO 表名(字段) VALUES(值) 用于插入新记录。"
+ },
+ {
+  "id": "oa2_121",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，用于修改已有记录的语句是（  ）",
+  "options": [
+   "UPDATE",
+   "SELECT",
+   "INSERT",
+   "DELETE"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】UPDATE 表名 SET 字段=新值 WHERE 条件，用于修改满足条件的记录。"
+ },
+ {
+  "id": "oa2_122",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，用于删除记录的语句是（  ）",
+  "options": [
+   "INSERT",
+   "DELETE",
+   "SELECT",
+   "UPDATE"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】DELETE FROM 表名 WHERE 条件，用于删除满足条件的记录。"
+ },
+ {
+  "id": "oa2_123",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，WHERE 子句的作用是（  ）",
+  "options": [
+   "指定显示字段",
+   "指定排序",
+   "指定查询条件",
+   "指定表名"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】WHERE 子句用于筛选满足条件的记录，如 WHERE 年龄>=18。"
+ },
+ {
+  "id": "oa2_124",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，ORDER BY 子句的作用是（  ）",
+  "options": [
+   "筛选条件",
+   "分组",
+   "指定数据源",
+   "对结果排序"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】ORDER BY 字段名配合 ASC 或 DESC 用于对查询结果排序。"
+ },
+ {
+  "id": "oa2_125",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT * FROM 学生 中，星号表示（  ）",
+  "options": [
+   "所有字段",
+   "所有表",
+   "第一条记录",
+   "无意义"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】星号表示选取表中的所有字段。"
+ },
+ {
+  "id": "oa2_126",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，表示升序排序的关键字是（  ）",
+  "options": [
+   "DESC",
+   "ASC",
+   "WHERE",
+   "ORDER"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】ASC 表示升序（默认），DESC 表示降序。"
+ },
+ {
+  "id": "oa2_127",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，表示降序排序的关键字是（  ）",
+  "options": [
+   "ASC",
+   "WHERE",
+   "DESC",
+   "FROM"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】DESC 表示降序排序，需与 ORDER BY 配合使用。"
+ },
+ {
+  "id": "oa2_128",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT 姓名,成绩 FROM 学生 WHERE 成绩>=60 的含义是（  ）",
+  "options": [
+   "查询所有学生",
+   "只查询姓名",
+   "删除学生记录",
+   "查询成绩及格学生的姓名和成绩"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】该语句从学生表中查询成绩大于等于 60 的记录的姓名和成绩字段。"
+ },
+ {
+  "id": "oa2_129",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要将一个已存在的 Excel 数据导入到 Access，可使用（  ）",
+  "options": [
+   "外部数据中的导入 Excel",
+   "创建中的窗体",
+   "数据库工具中的压缩",
+   "视图中的设计"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】通过外部数据选项卡中的导入功能可把 Excel、文本文件等数据导入 Access。"
+ },
+ {
+  "id": "oa2_130",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，将数据导出为 Excel 文件，应使用（  ）",
+  "options": [
+   "导入",
+   "导出",
+   "复制",
+   "粘贴"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】外部数据中的导出可将 Access 表或查询结果导出为 Excel 等格式。"
+ },
+ {
+  "id": "oa2_131",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，字段大小属性主要适用于（  ）类型字段。",
+  "options": [
+   "日期/时间",
+   "是/否",
+   "文本",
+   "备注"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】字段大小用于限制文本类型字段可输入的字符数，也用于数字类型的取值类型。"
+ },
+ {
+  "id": "oa2_132",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，设置字段必填字段属性为是表示（  ）",
+  "options": [
+   "该字段可为空",
+   "该字段不能为空",
+   "该字段自动编号",
+   "该字段为主键"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】必填字段为是时，该字段必须输入值，不能留空。"
+ },
+ {
+  "id": "oa2_133",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，主键的特点不包括（  ）",
+  "options": [
+   "值可以重复",
+   "不能为空",
+   "唯一标识记录",
+   "可由多个字段组成"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】主键值必须唯一且不能为空，可由一个或多个字段组成，值可以重复不是主键特点。"
+ },
+ {
+  "id": "oa2_134",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，删除一条记录的正确操作是（  ）",
+  "options": [
+   "关闭数据库",
+   "选中记录行后按 Delete 键",
+   "新建窗体",
+   "刷新表"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】在数据表视图中选中要删除的记录行，按 Delete 键即可删除该记录。"
+ },
+ {
+  "id": "oa2_135",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若某字段被设置为自动编号，用户（  ）",
+  "options": [
+   "可以随意修改其值",
+   "必须手动输入",
+   "不能输入也不能修改其值",
+   "只能输入文本"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】自动编号由系统自动生成，用户不能输入或修改其值。"
+ },
+ {
+  "id": "oa2_136",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表之间建立关系的主要目的是（  ）",
+  "options": [
+   "美观",
+   "加快打印",
+   "使多个表的数据能够关联并减少数据冗余",
+   "隐藏字段"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】建立表间关系可把数据分散到相关表中并通过关联字段连接，减少冗余、保证一致性。"
+ },
+ {
+  "id": "oa2_137",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，筛选操作的结果是（  ）",
+  "options": [
+   "只显示满足条件的记录",
+   "删除不满足条件的记录",
+   "修改记录",
+   "复制表"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】筛选只显示满足条件的记录，隐藏其他记录，不删除数据。"
+ },
+ {
+  "id": "oa2_138",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，按某字段升序排列记录，结果会（  ）",
+  "options": [
+   "从大到小",
+   "从小到大",
+   "随机排列",
+   "保持不变"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】升序排序使记录按该字段值从小到大排列，即 A 到 Z、数字从小到大。"
+ },
+ {
+  "id": "oa2_139",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，查询设计视图中的显示复选框用于（  ）",
+  "options": [
+   "决定是否删除记录",
+   "设置字段类型",
+   "决定是否显示该字段",
+   "设置主键"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】显示复选框决定该字段是否出现在查询结果中。"
+ },
+ {
+  "id": "oa2_140",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，SQL 视图可用于（  ）",
+  "options": [
+   "绘制窗体",
+   "直接编写和查看 SQL 语句",
+   "打印报表",
+   "设计表关系"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】在查询设计中切换到 SQL 视图，可直接编写或查看对应的 SQL 语句。"
+ },
+ {
+  "id": "oa2_141",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 UPDATE 学生 SET 年龄=年龄+1 的功能是（  ）",
+  "options": [
+   "把所有学生年龄加 1",
+   "查询学生",
+   "删除学生",
+   "插入学生"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】UPDATE 修改记录，SET 年龄=年龄+1 把所有记录年龄加 1，无 WHERE 则作用于全部记录。"
+ },
+ {
+  "id": "oa2_142",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，若 UPDATE 或 DELETE 语句缺少 WHERE 子句，会（  ）",
+  "options": [
+   "只操作第一条记录",
+   "操作表中所有记录",
+   "报错",
+   "不执行"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】没有 WHERE 条件时，UPDATE 和 DELETE 会作用于表中全部记录，需谨慎使用。"
+ },
+ {
+  "id": "oa2_143",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 DELETE FROM 学生 WHERE 姓名=张三 的作用是（  ）",
+  "options": [
+   "删除整张表",
+   "删除所有学生",
+   "删除姓名为张三的记录",
+   "修改张三信息"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】DELETE FROM 配合 WHERE 删除满足条件的记录，此处删除姓名为张三的记录。"
+ },
+ {
+  "id": "oa2_144",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT COUNT(*) FROM 学生 的作用是（  ）",
+  "options": [
+   "查询所有字段",
+   "求年龄总和",
+   "查询姓名",
+   "统计学生记录总数"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】COUNT 星号用于统计记录行数，此处返回学生表中的记录总数。"
+ },
+ {
+  "id": "oa2_145",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，数字类型字段若要存放整数，字段大小宜选（  ）",
+  "options": [
+   "字节、整型或长整型",
+   "单精度",
+   "双精度",
+   "备注"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】整数可选字节、整型或长整型；单精度、双精度用于小数。"
+ },
+ {
+  "id": "oa2_146",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，备注类型字段与文本类型字段的主要区别是（  ）",
+  "options": [
+   "备注不能输入",
+   "文本能存数字",
+   "备注可存更长文本",
+   "没有区别"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】文本类型最多 255 个字符，备注类型可存储更长的文本。"
+ },
+ {
+  "id": "oa2_147",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，是否类型字段在数据表视图中通常显示为（  ）",
+  "options": [
+   "数字",
+   "日期",
+   "复选框",
+   "文本框"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】是否类型常以复选框形式显示，勾选表示是，不勾选表示否。"
+ },
+ {
+  "id": "oa2_148",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要限制字段输入值为特定列表，可设置字段的（  ）属性。",
+  "options": [
+   "格式",
+   "查阅列表",
+   "默认值",
+   "标题"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】通过查阅选项卡把字段设为组合框或列表框，可限定输入值来自指定列表。"
+ },
+ {
+  "id": "oa2_149",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，有效性规则属性的作用是（  ）",
+  "options": [
+   "限制输入数据必须满足的条件",
+   "改变字体",
+   "设置主键",
+   "导出数据"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】有效性规则用于限定字段允许输入的值，违反时会提示错误。"
+ },
+ {
+  "id": "oa2_150",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，默认值属性的作用是（  ）",
+  "options": [
+   "不允许修改",
+   "新建记录时自动填入的值",
+   "必须是主键",
+   "自动删除"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】默认值在新记录输入时自动填充该值，可提高输入效率。"
+ },
+ {
+  "id": "oa2_151",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要创建基于多张表的查询，应（  ）",
+  "options": [
+   "只选一张表",
+   "把多张表添加到查询设计窗口并建立连接",
+   "无法创建",
+   "使用窗体"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】在查询设计中可添加多张表，通过关联字段连接，从而检索多表数据。"
+ },
+ {
+  "id": "oa2_152",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，参数查询的特点是（  ）",
+  "options": [
+   "不需要任何输入",
+   "只能查询一张表",
+   "运行时弹出对话框要求输入条件值",
+   "不能保存"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】参数查询在运行时会提示用户输入参数值，从而动态改变查询条件。"
+ },
+ {
+  "id": "oa2_153",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，操作查询不包括（  ）",
+  "options": [
+   "选择查询",
+   "生成表查询",
+   "更新查询",
+   "删除查询"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】操作查询包括生成表、追加、更新、删除查询；选择查询只检索数据，不属于操作查询。"
+ },
+ {
+  "id": "oa2_154",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，窗体的数据来源可以是（  ）",
+  "options": [
+   "只能是表",
+   "只能是查询",
+   "表或查询",
+   "报表"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】窗体可以基于表或查询作为记录源，用于交互式输入显示数据。"
+ },
+ {
+  "id": "oa2_155",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，报表与窗体的主要区别之一是（  ）",
+  "options": [
+   "报表能输入数据而窗体不能",
+   "二者完全相同",
+   "报表主要用于打印输出，窗体主要用于交互输入",
+   "报表不能基于表"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】窗体侧重交互输入与浏览，报表侧重按格式打印输出数据。"
+ },
+ {
+  "id": "oa2_156",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，数据库压缩和修复的目的通常是（  ）",
+  "options": [
+   "删除所有记录",
+   "更改数据类型",
+   "新建表",
+   "减小数据库文件体积并修复错误"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】压缩和修复数据库可回收空间、减小文件体积并修复损坏，属于数据库工具功能。"
+ },
+ {
+  "id": "oa2_157",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，SELECT 语句的 FROM 子句用于指定（  ）",
+  "options": [
+   "数据源表",
+   "查询条件",
+   "排序方式",
+   "显示字段"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】FROM 指定要查询的表，即数据源。"
+ },
+ {
+  "id": "oa2_158",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT 姓名 FROM 学生 ORDER BY 成绩 DESC 的功能是（  ）",
+  "options": [
+   "按成绩升序显示姓名",
+   "按成绩降序显示姓名",
+   "删除记录",
+   "统计人数"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】ORDER BY 成绩 DESC 按成绩降序排列，查询只显示姓名字段。"
+ },
+ {
+  "id": "oa2_159",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 INSERT INTO 学生(学号,姓名) VALUES(01,李四) 会（  ）",
+  "options": [
+   "修改记录",
+   "删除记录",
+   "添加一条新记录",
+   "查询记录"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】INSERT INTO 配合 VALUES 用于向表中插入一条新记录。"
+ },
+ {
+  "id": "oa2_160",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，链接表与导入表的区别是（  ）",
+  "options": [
+   "没有区别",
+   "链接表不能打开",
+   "导入表不能修改",
+   "链接表数据仍在外部源，导入表数据存入当前数据库"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】链接表保留与外部数据源的连接，数据不复制；导入表则把数据复制到当前数据库中。"
+ },
+ {
+  "id": "oa2_161",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，一个数据库可以包含（  ）",
+  "options": [
+   "多张表",
+   "只能一张表",
+   "不能包含表",
+   "只能是查询"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Access 数据库可包含多张表以及查询、窗体、报表、宏、模块等对象。"
+ },
+ {
+  "id": "oa2_162",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，宏的主要作用是（  ）",
+  "options": [
+   "存储数据",
+   "自动执行一系列操作",
+   "打印报表",
+   "建立关系"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】宏是由一个或多个操作组成的集合，可自动完成常用任务。"
+ },
+ {
+  "id": "oa2_163",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要在表中快速找到某条记录，可使用（  ）",
+  "options": [
+   "查找功能",
+   "删除功能",
+   "新建表",
+   "压缩数据库"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】查找功能可在数据表视图中快速定位符合内容的记录。"
+ },
+ {
+  "id": "oa2_164",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，冻结字段功能类似于 Excel 的（  ）",
+  "options": [
+   "隐藏列",
+   "合并单元格",
+   "筛选",
+   "冻结窗格"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Access 数据表视图中的冻结字段使指定列在水平滚动时保持可见，类似 Excel 冻结窗格。"
+ },
+ {
+  "id": "oa2_165",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，字段的格式属性用于（  ）",
+  "options": [
+   "设置数据的显示样式",
+   "改变数据类型",
+   "删除数据",
+   "建立主键"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】格式属性控制字段值的显示方式，不改变实际存储值。"
+ },
+ {
+  "id": "oa2_166",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，主键字段的值（  ）",
+  "options": [
+   "可以重复",
+   "不能重复且不能为空",
+   "必须为文本",
+   "必须自动编号"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】主键值必须唯一且不能为空，但不一定非得是自动编号或文本类型。"
+ },
+ {
+  "id": "oa2_167",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，复合主键是指（  ）",
+  "options": [
+   "多个表的主键",
+   "自动编号主键",
+   "由两个或以上字段共同组成的主键",
+   "没有主键"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】当单个字段不能唯一标识记录时，可用多个字段联合作为主键，称复合主键。"
+ },
+ {
+  "id": "oa2_168",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，索引的主要作用是（  ）",
+  "options": [
+   "美化界面",
+   "备份数据",
+   "加快查询和排序速度",
+   "打印数据"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】索引类似书本目录，可提高按该字段查询和排序的效率。"
+ },
+ {
+  "id": "oa2_169",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，在数据表视图下新建记录应（  ）",
+  "options": [
+   "在最后一行（带星号）直接输入",
+   "修改字段类型",
+   "删除一行",
+   "关闭表"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】数据表视图末尾带星号的行为新记录行，直接输入即可添加记录。"
+ },
+ {
+  "id": "oa2_170",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，为保证多方表中每条记录都能在一方找到对应记录，可设置（  ）",
+  "options": [
+   "参照完整性",
+   "有效性规则",
+   "默认值",
+   "格式"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】建立关系时启用实施参照完整性可保证相关表之间的数据一致性。"
+ },
+ {
+  "id": "oa2_171",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，导入 Excel 数据时，若第一行是字段名，应勾选（  ）",
+  "options": [
+   "全部导入为文本",
+   "第一行包含字段名称",
+   "不导入",
+   "覆盖原表"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】导入向导中勾选第一行包含字段名称，可把 Excel 首行作为 Access 字段名。"
+ },
+ {
+  "id": "oa2_172",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT AVG(成绩) FROM 学生 的功能是（  ）",
+  "options": [
+   "求最高分",
+   "求最低分",
+   "统计人数",
+   "求成绩平均值"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】AVG 函数返回某字段的平均值，此处求所有学生成绩的平均分。"
+ },
+ {
+  "id": "oa2_173",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，SUM 函数的作用是（  ）",
+  "options": [
+   "求和",
+   "求平均值",
+   "计数",
+   "求最大值"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】SUM 返回某数值字段的总和。"
+ },
+ {
+  "id": "oa2_174",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，MAX 函数的作用是（  ）",
+  "options": [
+   "求最小值",
+   "求最大值",
+   "求平均值",
+   "求和"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】MAX 返回某字段的最大值；MIN 返回最小值。"
+ },
+ {
+  "id": "oa2_175",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，按功能分类最常用的基本查询类型是（  ）",
+  "options": [
+   "操作查询",
+   "SQL 查询",
+   "选择查询",
+   "交叉表查询"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】选择查询是最常用的查询类型，用于从表中检索显示记录。"
+ },
+ {
+  "id": "oa2_176",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，交叉表查询通常用于（  ）",
+  "options": [
+   "删除数据",
+   "像数据透视表一样交叉汇总数据",
+   "输入数据",
+   "建立表"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】交叉表查询对记录进行分组汇总，行列交叉显示，类似 Excel 数据透视表。"
+ },
+ {
+  "id": "oa2_177",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，窗体的文本框控件主要用于（  ）",
+  "options": [
+   "输入或显示数据",
+   "显示图片",
+   "画图表",
+   "打印表格"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】文本框是最常用的控件，用于输入和显示字段或表达式的值。"
+ },
+ {
+  "id": "oa2_178",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，报表的页眉和页脚通常（  ）",
+  "options": [
+   "不打印",
+   "在每页顶部和底部显示",
+   "只能有一页",
+   "是数据的一部分"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】报表的页眉页脚在每页的顶部和底部打印，常用于标题、页码、日期。"
+ },
+ {
+  "id": "oa2_179",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要按班级分组统计人数并输出打印，最适合使用（  ）",
+  "options": [
+   "表",
+   "查询",
+   "报表（含分组汇总）",
+   "宏"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】报表支持分组、汇总和排序，适合按班级分组统计并打印输出。"
+ },
+ {
+  "id": "oa2_180",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，查询的结果集（  ）",
+  "options": [
+   "不能作为窗体数据源",
+   "不能排序",
+   "必须保存为表",
+   "可以像表一样被查看和使用"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】查询结果以数据表形式显示，可作为窗体、报表的数据源，操作类似表。"
+ },
+ {
+  "id": "oa2_181",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，条件成绩 BETWEEN 60 AND 80 表示（  ）",
+  "options": [
+   "成绩在 60 到 80 之间（含边界）",
+   "成绩小于 60 或大于 80",
+   "成绩等于 60",
+   "成绩大于 80"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】BETWEEN 与 AND 搭配选取介于两个值之间的记录，包含边界值。"
+ },
+ {
+  "id": "oa2_182",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，用于模糊匹配的运算符是（  ）",
+  "options": [
+   "AND",
+   "LIKE",
+   "OR",
+   "NOT"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】LIKE 用于模糊匹配，常与通配符配合使用，Access 中星号表示任意多个字符，问号表示一个字符。"
+ },
+ {
+  "id": "oa2_183",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，成绩>60 AND 成绩<80 表示成绩（  ）",
+  "options": [
+   "大于等于 60",
+   "在 60 到 80 之间（含边界）",
+   "大于 60 且小于 80",
+   "小于 80"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】AND 表示两个条件同时满足，即成绩大于 60 并且小于 80，不含边界。"
+ },
+ {
+  "id": "oa2_184",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若两表通过学号字段建立一对多关系，则学号在一方表中通常是（  ）",
+  "options": [
+   "外键",
+   "主键",
+   "备注",
+   "普通文本字段"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】一方表中的学号是主键，用来唯一标识学生；在多方表中作为外键。"
+ },
+ {
+  "id": "oa2_185",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，导出操作可以把数据保存为（  ）",
+  "options": [
+   "Excel、文本文件等格式",
+   "只能是图片",
+   "只能是 Word",
+   "不能导出"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Access 可把表、查询等对象导出为 Excel、文本、PDF 等多种格式。"
+ },
+ {
+  "id": "oa2_186",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，筛选与查询的区别是（  ）",
+  "options": [
+   "二者完全相同",
+   "筛选针对当前数据表临时显示，查询可保存并基于多表",
+   "查询只能一张表",
+   "筛选不能按条件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】筛选是对当前视图的临时条件显示；查询是保存的数据库对象，可基于多表、可重复运行。"
+ },
+ {
+  "id": "oa2_187",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，数字类型字段默认的字段大小是（  ）",
+  "options": [
+   "字节",
+   "整型",
+   "长整型",
+   "双精度"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Access 中数字类型字段的默认字段大小是长整型。"
+ },
+ {
+  "id": "oa2_188",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表的字段属性设置应在（  ）中完成。",
+  "options": [
+   "数据表视图",
+   "打印预览",
+   "设计视图",
+   "报表视图"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】在设计视图中可设置字段名称、数据类型及字段大小、格式、默认值等属性。"
+ },
+ {
+  "id": "oa2_189",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT DISTINCT 班级 FROM 学生 的作用是（  ）",
+  "options": [
+   "显示不重复的班级值",
+   "显示所有记录",
+   "删除重复记录",
+   "统计班级数"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】DISTINCT 用于去除重复值，只显示不重复的班级。"
+ },
+ {
+  "id": "oa2_190",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，运行查询时若提示输入参数值，说明该查询是（  ）",
+  "options": [
+   "选择查询",
+   "参数查询",
+   "生成表查询",
+   "删除查询"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】参数查询运行时会弹出对话框要求输入条件值。"
+ },
+ {
+  "id": "oa2_191",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，记录导航按钮位于数据表视图的（  ）",
+  "options": [
+   "顶部",
+   "左侧",
+   "底部",
+   "右侧"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】数据表视图底部的记录导航栏可切换首记录、上一条、下一条、末记录和新记录。"
+ },
+ {
+  "id": "oa2_192",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，标志新记录的按钮图标通常是（  ）",
+  "options": [
+   "向左箭头",
+   "向右箭头",
+   "双竖线",
+   "带星号的三角形"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】记录导航栏中带星号的按钮用于跳转到新记录行。"
+ },
+ {
+  "id": "oa2_193",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，对查询结果用 ORDER BY 排序时，默认是（  ）",
+  "options": [
+   "升序",
+   "降序",
+   "随机",
+   "不排序"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】ORDER BY 默认按升序排序。"
+ },
+ {
+  "id": "oa2_194",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，数据库是指（  ）",
+  "options": [
+   "一个 Word 文档",
+   "按一定结构组织、存储在计算机中的相关数据集合",
+   "一张 Excel 表",
+   "一个图片文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】数据库是长期存储在计算机内、有组织、可共享的数据集合，Access 用数据库文件统一管理各类对象。"
+ },
+ {
+  "id": "oa2_195",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，表之间的关系可以在（  ）中查看和编辑。",
+  "options": [
+   "窗体设计",
+   "报表设计",
+   "关系窗口（数据库工具中的关系）",
+   "打印预览"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】通过数据库工具中的关系打开关系窗口，可建立、查看和编辑表间关系。"
+ },
+ {
+  "id": "oa2_196",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 语句 SELECT * FROM 学生 WHERE 性别=男 返回的是（  ）",
+  "options": [
+   "全部学生",
+   "只有姓名字段",
+   "空结果",
+   "性别为男的学生所有字段"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】WHERE 条件筛选性别为男的记录，星号返回所有字段。"
+ },
+ {
+  "id": "oa2_197",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，若要在数据表视图中按成绩从高到低快速排序，可单击成绩字段下拉箭头选择（  ）",
+  "options": [
+   "降序",
+   "升序",
+   "筛选",
+   "删除"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】单击字段右侧下拉箭头选择降序，可按成绩从高到低排序。"
+ },
+ {
+  "id": "oa2_198",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，宏在导航窗格中属于（  ）对象。",
+  "options": [
+   "表",
+   "模块",
+   "宏",
+   "查询"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Access 数据库对象包括表、查询、窗体、报表、宏和模块，宏是其中之一。"
+ },
+ {
+  "id": "oa2_199",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "Access 中，报表的数据源可以是（  ）",
+  "options": [
+   "只能是表",
+   "只能是窗体",
+   "表或查询",
+   "只能是宏"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】报表可以基于表或查询作为记录源来生成输出。"
+ },
+ {
+  "id": "oa2_200",
+  "category": "choice",
+  "subcategory": "Access数据库",
+  "stem": "SQL 中，若要把学生表中所有记录的年龄增加 1，正确的语句是（  ）",
+  "options": [
+   "SELECT 学生 SET 年龄=年龄+1",
+   "INSERT INTO 学生(年龄) VALUES(年龄+1)",
+   "DELETE FROM 学生 WHERE 年龄=年龄+1",
+   "UPDATE 学生 SET 年龄=年龄+1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】UPDATE 表名 SET 字段=表达式 用于更新记录，此处把所有学生年龄加 1。"
+ }
+]

@@ -1991,7 +1991,7 @@
   "id": "oa2_143",
   "category": "choice",
   "subcategory": "Access数据库",
-  "stem": "SQL 语句 DELETE FROM 学生 WHERE 姓名=张三 的作用是（  ）",
+  "stem": "SQL 语句 DELETE FROM 学生 WHERE 姓名=\"张三\" 的作用是（  ）",
   "options": [
    "删除整张表",
    "删除所有学生",
@@ -1999,7 +1999,7 @@
    "修改张三信息"
   ],
   "answer": 2,
-  "explanation": "【答案】C\n【解析】DELETE FROM 配合 WHERE 删除满足条件的记录，此处删除姓名为张三的记录。"
+  "explanation": "【答案】C\n【解析】DELETE FROM ... WHERE ... 删除满足条件的记录，此处删除姓名为“张三”的记录；如果不带WHERE会删除全部记录。"
  },
  {
   "id": "oa2_144",

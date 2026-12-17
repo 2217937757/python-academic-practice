@@ -76,6 +76,14 @@ button{cursor:pointer}
 .paper-score{font-weight:800;font-size:1rem}
 .diff-star{color:#f59e0b;font-size:.7rem;letter-spacing:-1px}
 .score-tag{background:#fef3c7;color:#92400e;border-radius:10px;padding:2px 9px;font-size:.72rem;font-weight:700;margin-left:6px}
+/* exam card */
+.exam-card-mode .list-tools{display:none!important}
+.exam-card-mode .grid button.unanswered{border-style:dashed;opacity:.78}
+.exam-card-mode .grid button.answered{background:#dcfce7;border-color:#86efac;color:#166534}
+.exam-card-mode .grid button.wrongans{background:#fee2e2;border-color:#fca5a5;color:#991b1b}
+.card-legend{display:none;font-size:.76rem;color:var(--muted);margin-bottom:10px;gap:12px;flex-wrap:wrap}
+.exam-card-mode .card-legend{display:flex}
+.card-legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:4px;vertical-align:middle}
 /* exam isolation */
 .exam-mode .cats,.exam-mode .chapter-bar,.exam-mode .sort-bar,
 .exam-mode .qmeta .chip-btn,
@@ -393,14 +401,20 @@ textarea.editor.lg{font-size:17px}
 
 <div class="drawer" id="drawer">
   <div class="drawer-body">
-    <div class="drawer-head"><h3>📋 题目列表</h3><button id="drawerClose">关闭 ✕</button></div>
-    <div class="list-tools">
+    <div class="drawer-head"><h3 id="drawerTitle">📋 题目列表</h3><button id="drawerClose">关闭 ✕</button></div>
+    <div class="list-tools" id="drawerTools">
       <div class="search-wrap">
         <input id="searchBox" type="search" enterkeyhint="search" placeholder="🔍 搜索题干 / 答案" autocomplete="off">
         <button class="search-go" id="searchGo">搜索</button>
       </div>
       <button id="filterWrong">只看错题</button>
       <button id="showAll">显示全部</button>
+    </div>
+    <div class="card-legend">
+      <span><i style="background:#dcfce7;border:1px solid #86efac"></i>已答对</span>
+      <span><i style="background:#fee2e2;border:1px solid #fca5a5"></i>答错</span>
+      <span><i style="border:1px dashed #94a3b8"></i>未作答</span>
+      <span><i style="box-shadow:inset 0 0 0 3px var(--primary)"></i>当前题</span>
     </div>
     <div class="grid" id="grid"></div>
   </div>
@@ -618,8 +632,11 @@ function filter(){
  renderGrid();
 }
 function renderGrid(){
- $('grid').innerHTML=(列表.length===1?'<div style="grid-column:1/-1;font-size:.78rem;color:var(--muted);padding:4px 0">找到 1 道题，点下方题号即可练习</div>':'')+列表.map((q,i)=>{
-  const c=考试模式?(考试&&考试.作答[q.id]?'done':''):(答对.has(q.id)?'done':错题.has(q.id)?'wrong':'');
+ $('grid').innerHTML=((列表.length===1&&!考试模式&&!试卷)?'<div style="grid-column:1/-1;font-size:.78rem;color:var(--muted);padding:4px 0">找到 1 道题，点下方题号即可练习</div>':'')+列表.map((q,i)=>{
+   let c;
+   if(考试模式){const a=考试&&考试.作答[q.id];c=a?(a.ok?'answered':'wrongans'):'unanswered'}
+   else if(试卷){const a=试卷.done[q.id];c=a===undefined?'unanswered':(a?'answered':'wrongans')}
+   else{c=答对.has(q.id)?'done':错题.has(q.id)?'wrong':''}
   return `<button class="${c}${i===索引?' cur':''}" data-i="${i}" title="${q.score||2}分 难度${q.difficulty||1}">${i+1}</button>`;
  }).join('')||'<p style="color:var(--muted);padding:12px">没有符合条件的题目</p>';
  $('grid').querySelectorAll('button').forEach(b=>b.onclick=()=>{show(+b.dataset.i);$('drawer').classList.remove('show')});
@@ -966,8 +983,12 @@ $('sortBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{
 /* 事件 */
 $('prevBtn').onclick=()=>{if(索引>0)show(索引-1)};
 $('nextBtn').onclick=()=>{if(重练模式&&索引>=列表.length-1){alert('重练完成！连对2次的题已移出错题本');结束重练();return}if(索引<列表.length-1)show(索引+1)};
-$('listBtn').onclick=()=>{$('drawer').classList.add('show');renderGrid()};
-$('drawerClose').onclick=()=>$('drawer').classList.remove('show');
+$('listBtn').onclick=()=>{
+ $('drawerTitle').textContent=试卷?'📋 答题卡（本次试卷 '+试卷.题目.length+' 题）':'📋 题目列表';
+ document.body.classList.toggle('exam-card-mode',!!试卷);
+ renderGrid();$('drawer').classList.add('show');
+};
+$('drawerClose').onclick=()=>{$('drawer').classList.remove('show');document.body.classList.remove('exam-card-mode')};
 $('drawer').onclick=e=>{if(e.target===$('drawer'))$('drawer').classList.remove('show')};
 function 确认搜索(){
  filter();
@@ -1040,7 +1061,7 @@ function 退出考试(){
  if(!confirm('确定退出考试吗？本次作答将不会保存。'))return;
  clearInterval(考试计时);
  考试=null;考试模式=false;
- document.body.classList.remove('exam-mode');
+ document.body.classList.remove('exam-mode');document.body.classList.remove('exam-card-mode');
  $('examBar').classList.add('hidden');
  $('cats').classList.remove('hidden');
  $('examBtn').style.display='';
@@ -1048,7 +1069,11 @@ function 退出考试(){
  列表=题库.slice();索引=0;renderCats();renderChapters();filter();if(列表.length)show(0);
 }
 $('examQuit').onclick=退出考试;
-$('examGridBtn').onclick=()=>$('drawer').classList.add('show');
+$('examGridBtn').onclick=()=>{
+ $('drawerTitle').textContent='📋 答题卡（本次考试 '+考试.题目.length+' 题）';
+ document.body.classList.add('exam-card-mode');
+ renderGrid();$('drawer').classList.add('show');
+};
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;
 $('dataBtn').onclick=()=>{刷新数据面板();$('dataPanel').classList.add('show')};

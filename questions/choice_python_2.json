@@ -1,0 +1,3502 @@
+[
+ {
+  "id": "cp2_001",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 s=0; for i in range(1,5): s+=i; print(s) 的结果是（  ）",
+  "options": [
+   "10",
+   "15",
+   "14",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】range(1,5)产生1,2,3,4，累加得10。"
+ },
+ {
+  "id": "cp2_002",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "下列可以作为Python变量名的是（  ）",
+  "options": [
+   "2a",
+   "_name",
+   "a-b",
+   "class"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】变量名只能含字母、数字和下划线，且不能以数字开头，也不能用关键字class；_name合法。"
+ },
+ {
+  "id": "cp2_003",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python中表示单行注释的符号是（  ）",
+  "options": [
+   "//",
+   "/* */",
+   "#",
+   "--"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Python用#表示单行注释；//是整除运算符。"
+ },
+ {
+  "id": "cp2_004",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(2**3) 的结果是（  ）",
+  "options": [
+   "6",
+   "16",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】**表示乘方，2的3次方为8。"
+ },
+ {
+  "id": "cp2_005",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a=3; b=5; a,b=b,a; print(a,b) 的结果是（  ）",
+  "options": [
+   "5 3",
+   "3 5",
+   "5 5",
+   "3 3"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】该语句交换两个变量的值，a=5，b=3，输出5 3。"
+ },
+ {
+  "id": "cp2_006",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "以下哪个是Python关键字（  ）",
+  "options": [
+   "print",
+   "if",
+   "input",
+   "len"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】if是关键字；print、input、len是内置函数名，不是关键字。"
+ },
+ {
+  "id": "cp2_007",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print('hello'+'world') 的结果是（  ）",
+  "options": [
+   "hello world",
+   "hello",
+   "helloworld",
+   "worldhello"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】加号连接两个字符串，得到'helloworld'。"
+ },
+ {
+  "id": "cp2_008",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 x=5; x+=3; print(x) 的结果是（  ）",
+  "options": [
+   "5",
+   "3",
+   "15",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】x+=3等价于x=x+3，结果为8。"
+ },
+ {
+  "id": "cp2_009",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python中一条语句的结束通常用（  ）",
+  "options": [
+   "换行",
+   "分号",
+   "大括号",
+   "逗号"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Python以换行作为语句结束标志，一般不需要分号。"
+ },
+ {
+  "id": "cp2_010",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(len('Python')) 的结果是（  ）",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】'Python'共有6个字符，len()返回其长度6。"
+ },
+ {
+  "id": "cp2_011",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a='3'; b='4'; print(a+b) 的结果是（  ）",
+  "options": [
+   "7",
+   "12",
+   "34",
+   "ab"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】字符串相加表示拼接，得到'34'，不是数值相加。"
+ },
+ {
+  "id": "cp2_012",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "input()函数默认返回的数据类型是（  ）",
+  "options": [
+   "int",
+   "float",
+   "list",
+   "str"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】input()读入的内容默认是字符串类型str。"
+ },
+ {
+  "id": "cp2_013",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(7//2) 的结果是（  ）",
+  "options": [
+   "3",
+   "3.5",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】//为整除（向下取整），7//2=3。"
+ },
+ {
+  "id": "cp2_014",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(7%2) 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】%取余数，7除以2余1。"
+ },
+ {
+  "id": "cp2_015",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "下列表达式结果为True的是（  ）",
+  "options": [
+   "3>5",
+   "2==3",
+   "5>=5",
+   "1<0"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】5>=5成立，结果为True；其余均不成立。"
+ },
+ {
+  "id": "cp2_016",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 x=True; print(x+1) 的结果是（  ）",
+  "options": [
+   "True",
+   "1",
+   "报错",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】True在数值运算中当作1，1+1=2。"
+ },
+ {
+  "id": "cp2_017",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(3*'ab') 的结果是（  ）",
+  "options": [
+   "ababab",
+   "3ab",
+   "ab3",
+   "aab"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】字符串乘以整数表示重复，'ab'重复3次得'ababab'。"
+ },
+ {
+  "id": "cp2_018",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python标识符区分大小写，所以abc和Abc是（  ）",
+  "options": [
+   "同一个变量",
+   "不同的变量",
+   "都会报错",
+   "第一个非法"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】大小写不同即为不同的标识符，代表不同变量。"
+ },
+ {
+  "id": "cp2_019",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(2==2.0) 的结果是（  ）",
+  "options": [
+   "False",
+   "0",
+   "True",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】数值比较时2与2.0相等，结果为True。"
+ },
+ {
+  "id": "cp2_020",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "下列赋值语句不合法的是（  ）",
+  "options": [
+   "x=5",
+   "x=y=5",
+   "x+=1",
+   "3x=5"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】变量名不能以数字开头，3x不是合法变量名。"
+ },
+ {
+  "id": "cp2_021",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a,b=1,2; print(a+b) 的结果是（  ）",
+  "options": [
+   "3",
+   "12",
+   "2",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】a=1，b=2，两数之和为3。"
+ },
+ {
+  "id": "cp2_022",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "关于print()函数，下列说法正确的是（  ）",
+  "options": [
+   "只能输出一个值",
+   "可以用逗号分隔输出多个值",
+   "必须传入字符串",
+   "不能输出数字"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】print()可用逗号分隔多个值，默认以空格隔开输出。"
+ },
+ {
+  "id": "cp2_023",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(10/4) 的结果是（  ）",
+  "options": [
+   "2",
+   "3",
+   "2.5",
+   "2.0"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】/为普通除法，10/4=2.5。"
+ },
+ {
+  "id": "cp2_024",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(10//4) 的结果是（  ）",
+  "options": [
+   "2.5",
+   "3",
+   "2.0",
+   "2"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】整除向下取整，10//4=2。"
+ },
+ {
+  "id": "cp2_025",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python中表示代码块缩进通常使用（  ）",
+  "options": [
+   "空格",
+   "大括号",
+   "分号",
+   "圆括号"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Python用空格（或Tab）缩进来表示代码块，而不是大括号。"
+ },
+ {
+  "id": "cp2_026",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 x=2; print(x**x) 的结果是（  ）",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】x**x即2的2次方，结果为4。"
+ },
+ {
+  "id": "cp2_027",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python程序源文件的扩展名通常是（  ）",
+  "options": [
+   ".txt",
+   ".doc",
+   ".py",
+   ".exe"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Python源文件扩展名是.py。"
+ },
+ {
+  "id": "cp2_028",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a=10; a%=3; print(a) 的结果是（  ）",
+  "options": [
+   "0",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】a%=3等价于a=a%3，10%3=1。"
+ },
+ {
+  "id": "cp2_029",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "下列合法的赋值语句是（  ）",
+  "options": [
+   "x = 1",
+   "1 = x",
+   "x + 1 = 2",
+   "= x"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】赋值号左边必须是变量，只有x=1合法。"
+ },
+ {
+  "id": "cp2_030",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print('ab', 'cd') 的输出是（  ）",
+  "options": [
+   "abcd",
+   "ab cd",
+   "ab,cd",
+   "cdab"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】print用逗号分隔多个值，默认以空格隔开，输出'ab cd'。"
+ },
+ {
+  "id": "cp2_031",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(1,2,3,sep='-') 的输出是（  ）",
+  "options": [
+   "1 2 3",
+   "123",
+   "1-2-3",
+   "1,2,3"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】参数sep指定分隔符为'-'，输出'1-2-3'。"
+ },
+ {
+  "id": "cp2_032",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a=5; b=2; print(a//b, a%b) 的结果是（  ）",
+  "options": [
+   "2 2",
+   "2.5 1",
+   "3 1",
+   "2 1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】5//2=2，5%2=1，输出'2 1'。"
+ },
+ {
+  "id": "cp2_033",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "语句 print(1+2) 输出的是（  ）",
+  "options": [
+   "3",
+   "1+2",
+   "12",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】print输出表达式的计算结果3。"
+ },
+ {
+  "id": "cp2_034",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 x=3; y=x; x=5; print(y) 的结果是（  ）",
+  "options": [
+   "5",
+   "3",
+   "8",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】y=x时y得到值3，之后x改变不影响y，y仍为3。"
+ },
+ {
+  "id": "cp2_035",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "Python中的赋值运算符是（  ）",
+  "options": [
+   "==",
+   "!=",
+   "=",
+   "<="
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】=是赋值运算符，==、!=、<=是比较运算符。"
+ },
+ {
+  "id": "cp2_036",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 n=5; print(n-1) 的结果是（  ）",
+  "options": [
+   "5",
+   "6",
+   "1",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】5-1=4。"
+ },
+ {
+  "id": "cp2_037",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(type(5)) 的结果是（  ）",
+  "options": [
+   "<class 'int'>",
+   "<class 'float'>",
+   "<class 'str'>",
+   "<class 'bool'>"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】整数5的类型是int，type()返回其类型。"
+ },
+ {
+  "id": "cp2_038",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(int('12')) 的结果是（  ）",
+  "options": [
+   "12.0",
+   "12",
+   "字符串12",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】int('12')把数字字符串转换成整数12。"
+ },
+ {
+  "id": "cp2_039",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(float(3)) 的结果是（  ）",
+  "options": [
+   "3",
+   "30",
+   "3.0",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】float(3)转换成浮点数，结果为3.0。"
+ },
+ {
+  "id": "cp2_040",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 str(12) 后结果的数据类型是（  ）",
+  "options": [
+   "int",
+   "float",
+   "bool",
+   "str"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】str()把数据转换成字符串类型。"
+ },
+ {
+  "id": "cp2_041",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 3 + 4 * 2 的值是（  ）",
+  "options": [
+   "11",
+   "14",
+   "10",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】先乘后加：4*2=8，3+8=11。"
+ },
+ {
+  "id": "cp2_042",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 (3+4)*2 的值是（  ）",
+  "options": [
+   "11",
+   "14",
+   "10",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】先算括号得7，再乘2得14。"
+ },
+ {
+  "id": "cp2_043",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(2**3**2) 的结果是（  ）",
+  "options": [
+   "64",
+   "81",
+   "512",
+   "18"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】乘方运算右结合，先算3**2=9，再算2**9=512。"
+ },
+ {
+  "id": "cp2_044",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 10 % 3 的值是（  ）",
+  "options": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】10除以3商3余1，所以10%3=1。"
+ },
+ {
+  "id": "cp2_045",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "逻辑表达式 3>2 and 5>6 的结果是（  ）",
+  "options": [
+   "False",
+   "True",
+   "1",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】前者为真、后者为假，and运算结果为False。"
+ },
+ {
+  "id": "cp2_046",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "逻辑表达式 not(3>5) 的结果是（  ）",
+  "options": [
+   "False",
+   "True",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】3>5为False，not取反后为True。"
+ },
+ {
+  "id": "cp2_047",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 2 in [1,2,3] 的结果是（  ）",
+  "options": [
+   "False",
+   "2",
+   "True",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】2在列表中，成员运算in返回True。"
+ },
+ {
+  "id": "cp2_048",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(bool('')) 的结果是（  ）",
+  "options": [
+   "True",
+   "0",
+   "空字符串",
+   "False"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】空字符串转换成布尔值为False。"
+ },
+ {
+  "id": "cp2_049",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 a=int('56'); print(a+1) 的结果是（  ）",
+  "options": [
+   "57",
+   "561",
+   "56",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】int('56')得到整数56，加1后为57。"
+ },
+ {
+  "id": "cp2_050",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(float('3.5')+1) 的结果是（  ）",
+  "options": [
+   "3.5",
+   "4.5",
+   "4",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】float('3.5')得3.5，加1得4.5。"
+ },
+ {
+  "id": "cp2_051",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 5//2 == 2 的结果是（  ）",
+  "options": [
+   "False",
+   "2",
+   "True",
+   "2.5"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】5//2=2，所以2==2成立，结果为True。"
+ },
+ {
+  "id": "cp2_052",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 x=7; print(x/2, x//2) 的结果是（  ）",
+  "options": [
+   "3 3",
+   "3.5 4",
+   "3 3.5",
+   "3.5 3"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】7/2=3.5，7//2=3，输出'3.5 3'。"
+ },
+ {
+  "id": "cp2_053",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(int(3.9)) 的结果是（  ）",
+  "options": [
+   "3",
+   "4",
+   "3.9",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】int()截取整数部分，得3，不是四舍五入。"
+ },
+ {
+  "id": "cp2_054",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(round(3.6)) 的结果是（  ）",
+  "options": [
+   "3",
+   "4",
+   "3.6",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】round()四舍五入，3.6取整得4。"
+ },
+ {
+  "id": "cp2_055",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 abs(-5) 的值是（  ）",
+  "options": [
+   "-5",
+   "0",
+   "5",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】abs()求绝对值，|-5|=5。"
+ },
+ {
+  "id": "cp2_056",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(max(3,7,2)) 的结果是（  ）",
+  "options": [
+   "2",
+   "3",
+   "12",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】max()返回最大值，三个数中最大为7。"
+ },
+ {
+  "id": "cp2_057",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 1 < 2 < 3 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "1",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】链式比较等价于1<2且2<3，均成立，结果为True。"
+ },
+ {
+  "id": "cp2_058",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(pow(2,4)) 的结果是（  ）",
+  "options": [
+   "8",
+   "16",
+   "32",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】pow(2,4)表示2的4次方，结果为16。"
+ },
+ {
+  "id": "cp2_059",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(int(True)) 的结果是（  ）",
+  "options": [
+   "0",
+   "True",
+   "1",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】布尔值True转换成整数是1。"
+ },
+ {
+  "id": "cp2_060",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 'a' in 'cat' 的结果是（  ）",
+  "options": [
+   "False",
+   "a",
+   "cat",
+   "True"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】'a'是'cat'的子串，in运算返回True。"
+ },
+ {
+  "id": "cp2_061",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "下列数据类型中表示整数的是（  ）",
+  "options": [
+   "int",
+   "float",
+   "str",
+   "bool"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】int表示整数类型，float为浮点，str为字符串。"
+ },
+ {
+  "id": "cp2_062",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(type(3.14)) 的结果是（  ）",
+  "options": [
+   "<class 'int'>",
+   "<class 'float'>",
+   "<class 'str'>",
+   "<class 'bool'>"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】3.14是浮点数，类型为float。"
+ },
+ {
+  "id": "cp2_063",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(type([1,2])) 的结果是（  ）",
+  "options": [
+   "<class 'tuple'>",
+   "<class 'dict'>",
+   "<class 'list'>",
+   "<class 'set'>"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】[1,2]是列表，类型为list。"
+ },
+ {
+  "id": "cp2_064",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(type(True)) 的结果是（  ）",
+  "options": [
+   "<class 'int'>",
+   "<class 'float'>",
+   "<class 'str'>",
+   "<class 'bool'>"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】True是布尔类型，类型为bool。"
+ },
+ {
+  "id": "cp2_065",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 2 != 3 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】2不等于3成立，结果为True。"
+ },
+ {
+  "id": "cp2_066",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 5>=5 and 4<=3 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】4<=3不成立，and运算结果为False。"
+ },
+ {
+  "id": "cp2_067",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(3.0 == 3) 的结果是（  ）",
+  "options": [
+   "False",
+   "3",
+   "True",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】浮点数与整数数值相等，比较结果为True。"
+ },
+ {
+  "id": "cp2_068",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 100 - 20 * 3 的值是（  ）",
+  "options": [
+   "240",
+   "60",
+   "100",
+   "40"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】先算乘法20*3=60，再算100-60=40。"
+ },
+ {
+  "id": "cp2_069",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 a=5; a*=2; a-=3; print(a) 的结果是（  ）",
+  "options": [
+   "7",
+   "10",
+   "5",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】a*=2后a=10，a-=3后a=7。"
+ },
+ {
+  "id": "cp2_070",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 (2+3)%4 的值是（  ）",
+  "options": [
+   "5",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】2+3=5，5%4=1。"
+ },
+ {
+  "id": "cp2_071",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(len(str(12345))) 的结果是（  ）",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】str(12345)得到'12345'，长度为5。"
+ },
+ {
+  "id": "cp2_072",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 x=8; print(x%3==2) 的结果是（  ）",
+  "options": [
+   "False",
+   "2",
+   "8",
+   "True"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】8%3=2，2==2成立，结果为True。"
+ },
+ {
+  "id": "cp2_073",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 for i in range(5): print(i,end=' ') 依次输出的整数是（  ）",
+  "options": [
+   "0 1 2 3 4",
+   "1 2 3 4 5",
+   "0 1 2 3",
+   "1 2 3 4"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】range(5)产生0到4，依次输出0 1 2 3 4。"
+ },
+ {
+  "id": "cp2_074",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "range(2,6) 产生的整数序列是（  ）",
+  "options": [
+   "2,3,4,5,6",
+   "2,3,4,5",
+   "1,2,3,4,5",
+   "2,4,6"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】range左闭右开，产生2,3,4,5，不包含6。"
+ },
+ {
+  "id": "cp2_075",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "range(1,10,2) 产生的整数个数是（  ）",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】步长为2，产生1,3,5,7,9，共5个数。"
+ },
+ {
+  "id": "cp2_076",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for i in range(1,4): s+=i; print(s) 的结果是（  ）",
+  "options": [
+   "3",
+   "5",
+   "10",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】累加1+2+3=6。"
+ },
+ {
+  "id": "cp2_077",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "if 语句中，当条件不成立时执行的分支是（  ）",
+  "options": [
+   "else",
+   "if",
+   "elif",
+   "for"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】else分支处理条件不成立时的情况。"
+ },
+ {
+  "id": "cp2_078",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 x=5; if x>3: print('A') else: print('B') 输出的是（  ）",
+  "options": [
+   "B",
+   "A",
+   "AB",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】5>3成立，执行if分支，输出'A'。"
+ },
+ {
+  "id": "cp2_079",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; i=1; while i<=3: s+=i; i+=1; print(s) 的结果是（  ）",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】循环累加1+2+3=6。"
+ },
+ {
+  "id": "cp2_080",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "break 语句的作用是（  ）",
+  "options": [
+   "继续下一次循环",
+   "结束整个程序",
+   "跳过本次循环",
+   "跳出当前循环"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】break用于跳出所在的循环，提前结束循环。"
+ },
+ {
+  "id": "cp2_081",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "continue 语句的作用是（  ）",
+  "options": [
+   "跳出整个循环",
+   "跳过本次循环剩余语句",
+   "结束程序",
+   "暂停程序"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】continue跳过本次循环后面的语句，直接进入下一轮循环。"
+ },
+ {
+  "id": "cp2_082",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; i=1; while i<5: if i==3: break; s+=i; i+=1; print(s) 的结果是（  ）",
+  "options": [
+   "3",
+   "6",
+   "10",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】i=1、2时累加得3，i=3时break跳出，输出3。"
+ },
+ {
+  "id": "cp2_083",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for i in range(1,6): if i%2==0: continue; s+=i; print(s) 的结果是（  ）",
+  "options": [
+   "6",
+   "15",
+   "9",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】只累加奇数1、3、5，得9。"
+ },
+ {
+  "id": "cp2_084",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 for i in range(3): print(i,end='') 的输出是（  ）",
+  "options": [
+   "012",
+   "123",
+   "0123",
+   "0012"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】range(3)产生0,1,2，end=''表示不换行，输出'012'。"
+ },
+ {
+  "id": "cp2_085",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 x=2; while x<6: x+=2; print(x) 最后一次输出的是（  ）",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】x依次为4、6，当x=6时条件不成立，最后一次输出6。"
+ },
+ {
+  "id": "cp2_086",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=1; for i in range(1,5): s*=i; print(s) 的结果是（  ）",
+  "options": [
+   "10",
+   "24",
+   "12",
+   "120"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】s=1*1*2*3*4=24。"
+ },
+ {
+  "id": "cp2_087",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "多重分支结构中用于判断第二种情况的语句是（  ）",
+  "options": [
+   "if",
+   "elif",
+   "else",
+   "while"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】elif用于在前一个条件不成立时判断新的条件。"
+ },
+ {
+  "id": "cp2_088",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 x=-3; if x>0: print('正') elif x<0: print('负') else: print('零') 输出（  ）",
+  "options": [
+   "正",
+   "负",
+   "零",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】x=-3满足x<0，输出'负'。"
+ },
+ {
+  "id": "cp2_089",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 n=5; while n>0: n-=1; print(n) 第一次输出的是（  ）",
+  "options": [
+   "0",
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】进入循环先n=n-1得4，再输出4。"
+ },
+ {
+  "id": "cp2_090",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "range(10,0,-2) 产生的数列是（  ）",
+  "options": [
+   "10,8,6,4,2",
+   "10,8,6,4,2,0",
+   "9,7,5,3,1",
+   "10到1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】从10开始步长为-2，到2结束，不含0。"
+ },
+ {
+  "id": "cp2_091",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for i in range(0,10,3): s+=i; print(s) 的结果是（  ）",
+  "options": [
+   "18",
+   "12",
+   "9",
+   "10"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】产生0,3,6,9，累加得18。"
+ },
+ {
+  "id": "cp2_092",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "for 循环遍历列表 [1,2,3] 时，变量 i 依次取的值是（  ）",
+  "options": [
+   "1,2,3",
+   "0,1,2",
+   "1,2",
+   "3,2,1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】直接遍历列表元素，i依次取1、2、3。"
+ },
+ {
+  "id": "cp2_093",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; i=1; while i<=10: s+=i; i+=1; print(s) 的结果是（  ）",
+  "options": [
+   "45",
+   "50",
+   "55",
+   "54"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】累加1到10，和为55。"
+ },
+ {
+  "id": "cp2_094",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 for i in range(2): for j in range(2): print(i+j,end=',') 输出的是（  ）",
+  "options": [
+   "0,1,1,2,",
+   "0,1,2,3,",
+   "1,2,2,3,",
+   "0,1,1,2"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】i,j依次为(0,0),(0,1),(1,0),(1,1)，输出0,1,1,2,。"
+ },
+ {
+  "id": "cp2_095",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "表达式 range(5) 中循环执行的次数是（  ）",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】range(5)产生0到4共5个数，循环执行5次。"
+ },
+ {
+  "id": "cp2_096",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 x=10; if x%2==0: print('偶') else: print('奇') 输出（  ）",
+  "options": [
+   "奇",
+   "偶",
+   "10",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】10除以2余数为0，是偶数，输出'偶'。"
+ },
+ {
+  "id": "cp2_097",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "在 while 循环中，若不慎使条件永远为真，会导致（  ）",
+  "options": [
+   "死循环",
+   "语法错误",
+   "自动退出",
+   "报错中止"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】条件永真时循环无法结束，形成死循环。"
+ },
+ {
+  "id": "cp2_098",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for c in 'abc': s+=1; print(s) 的结果是（  ）",
+  "options": [
+   "abc",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】遍历字符串的每个字符，共3次，s累加3次得3。"
+ },
+ {
+  "id": "cp2_099",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 for i in range(1,6): if i==3: continue; print(i,end='') 输出的是（  ）",
+  "options": [
+   "1245",
+   "12345",
+   "125",
+   "124"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】i=3时被continue跳过，输出1、2、4、5，即'1245'。"
+ },
+ {
+  "id": "cp2_100",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "elif 必须与下列哪个语句搭配使用（  ）",
+  "options": [
+   "for",
+   "while",
+   "if",
+   "def"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】elif必须跟在if（或elif）之后，不能单独使用。"
+ },
+ {
+  "id": "cp2_101",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 a=1; b=2; if a<b: a,b=b,a; print(a) 的结果是（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】1<2成立，交换后a=2，输出2。"
+ },
+ {
+  "id": "cp2_102",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for i in range(5,1,-1): s+=i; print(s) 的结果是（  ）",
+  "options": [
+   "9",
+   "12",
+   "14",
+   "11"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】产生5,4,3,2，累加得14。"
+ },
+ {
+  "id": "cp2_103",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 i=0; s=0; while s<10: s+=i; i+=1; print(i) 的结果是（  ）",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】s依次加0、1、2、3、4后s=10退出，此时i已加到6，输出6。"
+ },
+ {
+  "id": "cp2_104",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 print(list(range(1,6,2))) 的结果是（  ）",
+  "options": [
+   "[1,3,5]",
+   "[1,2,3,4,5]",
+   "[1,3,5,7]",
+   "[2,4]"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】range(1,6,2)产生1,3,5，转为列表即[1,3,5]。"
+ },
+ {
+  "id": "cp2_105",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "若 x=4，执行 if x>5: print(1) elif x>3: print(2) else: print(3)，输出（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "无输出"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】x>5不成立，x>3成立，输出2。"
+ },
+ {
+  "id": "cp2_106",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "字符串 'abcdef' 中索引为 0 的字符是（  ）",
+  "options": [
+   "a",
+   "b",
+   "f",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】字符串索引从0开始，索引0对应第一个字符'a'。"
+ },
+ {
+  "id": "cp2_107",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abcdef'[2]) 的结果是（  ）",
+  "options": [
+   "b",
+   "c",
+   "d",
+   "f"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】索引2对应第三个字符'c'。"
+ },
+ {
+  "id": "cp2_108",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abcdef'[-1]) 的结果是（  ）",
+  "options": [
+   "a",
+   "b",
+   "f",
+   "e"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】负索引从末尾开始，-1对应最后一个字符'f'。"
+ },
+ {
+  "id": "cp2_109",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abcdef'[1:4]) 的结果是（  ）",
+  "options": [
+   "abc",
+   "bcd",
+   "bcde",
+   "abcd"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】切片含头不含尾，取索引1、2、3，得'bcd'。"
+ },
+ {
+  "id": "cp2_110",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('hello'[0:2]) 的结果是（  ）",
+  "options": [
+   "h",
+   "he",
+   "hel",
+   "ello"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】取索引0、1，得'he'。"
+ },
+ {
+  "id": "cp2_111",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abc'*2+'d') 的结果是（  ）",
+  "options": [
+   "abcabcd",
+   "abcabc",
+   "abcd",
+   "abcdabcd"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】'abc'重复2次得'abcabc'，再拼接'd'得'abcabcd'。"
+ },
+ {
+  "id": "cp2_112",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 s='banana'; print(s.count('a')) 的结果是（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】'banana'中字母a出现3次，count统计次数。"
+ },
+ {
+  "id": "cp2_113",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('a,b,c'.split(',')) 的结果是（  ）",
+  "options": [
+   "['a,b,c']",
+   "['a','b','c']",
+   "['ab','c']",
+   "'a b c'"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】split(',')按逗号分割成列表['a','b','c']。"
+ },
+ {
+  "id": "cp2_114",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('-'.join(['a','b','c'])) 的结果是（  ）",
+  "options": [
+   "a,b,c",
+   "abc",
+   "a-b-c",
+   "'-abc'"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】join用指定字符串连接列表元素，得'a-b-c'。"
+ },
+ {
+  "id": "cp2_115",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abc'.upper()) 的结果是（  ）",
+  "options": [
+   "abc",
+   "Abc",
+   "ABC",
+   "aBc"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】upper()将字符串全部转为大写，得'ABC'。"
+ },
+ {
+  "id": "cp2_116",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('ABC'.lower()) 的结果是（  ）",
+  "options": [
+   "abc",
+   "ABC",
+   "Abc",
+   "aBC"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】lower()将字符串全部转为小写，得'abc'。"
+ },
+ {
+  "id": "cp2_117",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "列表 [1,2,3] 的长度是（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】len([1,2,3])返回元素个数3。"
+ },
+ {
+  "id": "cp2_118",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2]; a.append(3); print(a) 的结果是（  ）",
+  "options": [
+   "[1,2]",
+   "[1,2,3]",
+   "[3,1,2]",
+   "[1,3]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】append()在列表末尾追加元素，得[1,2,3]。"
+ },
+ {
+  "id": "cp2_119",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,3]; a.insert(1,2); print(a) 的结果是（  ）",
+  "options": [
+   "[1,2,3]",
+   "[1,3,2]",
+   "[2,1,3]",
+   "[1,2]"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】insert(1,2)在索引1处插入2，得[1,2,3]。"
+ },
+ {
+  "id": "cp2_120",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2,3]; print(a.pop()) 的结果是（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "[1,2]"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】pop()默认删除并返回最后一个元素3。"
+ },
+ {
+  "id": "cp2_121",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print(max([3,1,4,2])) 的结果是（  ）",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】max()返回列表中的最大值4。"
+ },
+ {
+  "id": "cp2_122",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print(min([3,1,4,2])) 的结果是（  ）",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】min()返回列表中的最小值1。"
+ },
+ {
+  "id": "cp2_123",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print(sum([1,2,3,4])) 的结果是（  ）",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】1+2+3+4=10。"
+ },
+ {
+  "id": "cp2_124",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[3,1,2]; a.sort(); print(a) 的结果是（  ）",
+  "options": [
+   "[3,1,2]",
+   "[1,2,3]",
+   "[3,2,1]",
+   "[1,3,2]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】sort()默认按升序排序，得[1,2,3]。"
+ },
+ {
+  "id": "cp2_125",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2,3]; print(a[1]) 的结果是（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】索引从0开始，a[1]是第二个元素2。"
+ },
+ {
+  "id": "cp2_126",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2,3]; print(a[0:2]) 的结果是（  ）",
+  "options": [
+   "[1,2]",
+   "[1,2,3]",
+   "[2,3]",
+   "[0,1]"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】切片含头不含尾，取索引0、1，得[1,2]。"
+ },
+ {
+  "id": "cp2_127",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2]; a.remove(1); print(a) 的结果是（  ）",
+  "options": [
+   "[1,2]",
+   "[2]",
+   "[1]",
+   "[]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】remove(1)删除首个值为1的元素，剩[2]。"
+ },
+ {
+  "id": "cp2_128",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2,3]; a.reverse(); print(a) 的结果是（  ）",
+  "options": [
+   "[1,2,3]",
+   "[3,2,1]",
+   "[2,1,3]",
+   "[3,1,2]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】reverse()将列表元素顺序颠倒，得[3,2,1]。"
+ },
+ {
+  "id": "cp2_129",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('Hello'.find('e')) 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】'e'在'Hello'中首次出现的索引是1。"
+ },
+ {
+  "id": "cp2_130",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('python'.replace('p','P')) 的结果是（  ）",
+  "options": [
+   "python",
+   "Python",
+   "pYthon",
+   "PYTHON"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】replace把'p'替换为'P'，得'Python'。"
+ },
+ {
+  "id": "cp2_131",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 s='abcde'; print(s[::2]) 的结果是（  ）",
+  "options": [
+   "ace",
+   "bd",
+   "abcde",
+   "ae"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】步长为2，取索引0,2,4，得'ace'。"
+ },
+ {
+  "id": "cp2_132",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 s='abc'; print(s[::-1]) 的结果是（  ）",
+  "options": [
+   "abc",
+   "cba",
+   "acb",
+   "bca"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】步长为-1表示逆序，得'cba'。"
+ },
+ {
+  "id": "cp2_133",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=['x','y']; print(len(a)) 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】列表有2个元素，len返回2。"
+ },
+ {
+  "id": "cp2_134",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('a b c'.split()) 的结果是（  ）",
+  "options": [
+   "['a b c']",
+   "['a','b','c']",
+   "'abc'",
+   "['ab','c']"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】split()不带参数时按空白字符分割，得['a','b','c']。"
+ },
+ {
+  "id": "cp2_135",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[5,2,8]; a.sort(reverse=True); print(a) 的结果是（  ）",
+  "options": [
+   "[2,5,8]",
+   "[8,5,2]",
+   "[5,2,8]",
+   "[8,2,5]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】reverse=True表示降序排序，得[8,5,2]。"
+ },
+ {
+  "id": "cp2_136",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print(len('')) 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】空字符串长度为0。"
+ },
+ {
+  "id": "cp2_137",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2]; b=a; b.append(3); print(a) 的结果是（  ）",
+  "options": [
+   "[1,2]",
+   "[1,2,3]",
+   "报错",
+   "[3]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】b与a指向同一列表，b修改后a也变为[1,2,3]。"
+ },
+ {
+  "id": "cp2_138",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abc' in 'xxabcxx') 的结果是（  ）",
+  "options": [
+   "False",
+   "abc",
+   "True",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】'abc'是'xxabcxx'的子串，结果为True。"
+ },
+ {
+  "id": "cp2_139",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[0]*3; print(a) 的结果是（  ）",
+  "options": [
+   "[0]",
+   "[3]",
+   "[0,0,0]",
+   "[0,3]"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】列表乘以整数表示重复，得[0,0,0]。"
+ },
+ {
+  "id": "cp2_140",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('1234'.isdigit()) 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "1234",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】'1234'全由数字字符组成，isdigit()返回True。"
+ },
+ {
+  "id": "cp2_141",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "定义函数使用的关键字是（  ）",
+  "options": [
+   "def",
+   "func",
+   "function",
+   "define"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Python用def关键字定义函数。"
+ },
+ {
+  "id": "cp2_142",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "函数中返回结果使用的语句是（  ）",
+  "options": [
+   "print",
+   "return",
+   "break",
+   "output"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】return语句用于返回函数的结果。"
+ },
+ {
+  "id": "cp2_143",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(x): return x*2; print(f(3)) 的结果是（  ）",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】f(3)返回3*2=6。"
+ },
+ {
+  "id": "cp2_144",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(): return 5; print(f()) 的结果是（  ）",
+  "options": [
+   "5",
+   "0",
+   "None",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】函数调用后返回5，输出5。"
+ },
+ {
+  "id": "cp2_145",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "没有return语句的函数，默认返回（  ）",
+  "options": [
+   "0",
+   "None",
+   "空字符串",
+   "False"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】未显式return时函数默认返回None。"
+ },
+ {
+  "id": "cp2_146",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "导入数学模块的正确语句是（  ）",
+  "options": [
+   "include math",
+   "import math",
+   "using math",
+   "load math"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Python用import math导入数学模块。"
+ },
+ {
+  "id": "cp2_147",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import math; print(math.sqrt(16)) 的结果是（  ）",
+  "options": [
+   "8",
+   "2",
+   "4",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】math.sqrt(16)求16的平方根，得4.0。"
+ },
+ {
+  "id": "cp2_148",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import math; print(math.floor(3.7)) 的结果是（  ）",
+  "options": [
+   "4",
+   "3",
+   "3.7",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】floor向下取整，3.7取整为3。"
+ },
+ {
+  "id": "cp2_149",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import random; x=random.randint(1,3); x的取值范围是（  ）",
+  "options": [
+   "1,2",
+   "1,2,3",
+   "0,1,2,3",
+   "2,3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】randint(1,3)包含两端，可能产生1、2、3。"
+ },
+ {
+  "id": "cp2_150",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def add(a,b=2): return a+b; print(add(3)) 的结果是（  ）",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "报错"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】b使用默认值2，add(3)=3+2=5。"
+ },
+ {
+  "id": "cp2_151",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(n): return n*n; print(f(4)) 的结果是（  ）",
+  "options": [
+   "8",
+   "12",
+   "16",
+   "20"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】f(4)=4*4=16。"
+ },
+ {
+  "id": "cp2_152",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(a,b): return a+b; print(f(2,3)) 的结果是（  ）",
+  "options": [
+   "5",
+   "6",
+   "23",
+   "2"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】f(2,3)返回2+3=5。"
+ },
+ {
+  "id": "cp2_153",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(x): if x>0: return 1 else: return -1; print(f(-2)) 的结果是（  ）",
+  "options": [
+   "1",
+   "-1",
+   "2",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】x=-2不满足x>0，返回-1。"
+ },
+ {
+  "id": "cp2_154",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "关于函数参数，下列说法正确的是（  ）",
+  "options": [
+   "函数只能有一个参数",
+   "函数可以有多个参数",
+   "函数不能有参数",
+   "参数必须是数字"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】函数定义时可以有零个或多个参数。"
+ },
+ {
+  "id": "cp2_155",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import math; print(math.ceil(2.1)) 的结果是（  ）",
+  "options": [
+   "2",
+   "3",
+   "2.1",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】ceil向上取整，2.1取整为3。"
+ },
+ {
+  "id": "cp2_156",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import random; random.seed(1); a=random.randint(1,10); 下列说法正确的是（  ）",
+  "options": [
+   "每次运行结果相同",
+   "每次运行结果不同",
+   "结果一定是1",
+   "结果一定是10"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】seed设定随机种子后，生成的随机序列固定。"
+ },
+ {
+  "id": "cp2_157",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "函数调用时，实参的个数一般应（  ）形参个数",
+  "options": [
+   "多于",
+   "等于（默认参数除外）",
+   "少于",
+   "无关"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】调用时实参个数应与形参匹配，有默认值的参数可省略。"
+ },
+ {
+  "id": "cp2_158",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(): return [1,2]; print(f()[1]) 的结果是（  ）",
+  "options": [
+   "1",
+   "2",
+   "[1,2]",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】f()返回[1,2]，其索引1元素为2。"
+ },
+ {
+  "id": "cp2_159",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "math.pi 的值约是（  ）",
+  "options": [
+   "2.718",
+   "3.14",
+   "1.414",
+   "0.618"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】math.pi表示圆周率，约3.14159。"
+ },
+ {
+  "id": "cp2_160",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import math; print(math.pow(2,3)) 的结果是（  ）",
+  "options": [
+   "6",
+   "9",
+   "8.0",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】math.pow(2,3)返回2的3次方，为浮点数8.0。"
+ },
+ {
+  "id": "cp2_161",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "下列可以导入模块中指定函数的语句是（  ）",
+  "options": [
+   "from math import sqrt",
+   "import sqrt from math",
+   "get math.sqrt",
+   "use math"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】from math import sqrt可从math模块导入sqrt函数。"
+ },
+ {
+  "id": "cp2_162",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(x): return x+1; a=f(2); b=f(a); print(b) 的结果是（  ）",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】a=f(2)=3，b=f(3)=4。"
+ },
+ {
+  "id": "cp2_163",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "函数体相对于def语句需要（  ）",
+  "options": [
+   "顶格写",
+   "缩进",
+   "空一行",
+   "加大括号"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Python函数体必须缩进，表示属于该函数。"
+ },
+ {
+  "id": "cp2_164",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import random; print(random.randint(5,5)) 的结果是（  ）",
+  "options": [
+   "0",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】randint(5,5)只能产生5。"
+ },
+ {
+  "id": "cp2_165",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(a): a=a+1; return a; x=1; print(f(x),x) 的结果是（  ）",
+  "options": [
+   "2 2",
+   "2 1",
+   "1 1",
+   "1 2"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】整数不可变，函数内修改a不影响外部x，x仍为1，返回2。"
+ },
+ {
+  "id": "cp2_166",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "算法的五个特征中，不包括（  ）",
+  "options": [
+   "有穷性",
+   "确定性",
+   "可行性",
+   "无限性"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】算法必须具有有穷性，不能无限执行。"
+ },
+ {
+  "id": "cp2_167",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "流程图中表示判断的图形是（  ）",
+  "options": [
+   "矩形",
+   "菱形",
+   "椭圆",
+   "平行四边形"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】菱形表示判断（分支），矩形表示处理。"
+ },
+ {
+  "id": "cp2_168",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "流程图中表示开始和结束的图形是（  ）",
+  "options": [
+   "椭圆（圆角框）",
+   "矩形",
+   "菱形",
+   "三角形"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】起止框通常用圆角矩形或椭圆形表示。"
+ },
+ {
+  "id": "cp2_169",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "流程图中表示输入输出的图形是（  ）",
+  "options": [
+   "矩形",
+   "平行四边形",
+   "菱形",
+   "圆形"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】平行四边形表示输入或输出。"
+ },
+ {
+  "id": "cp2_170",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "算法描述中，自然语言的特点是（  ）",
+  "options": [
+   "图形直观",
+   "精确无歧义",
+   "通俗易懂但可能有歧义",
+   "只能计算机执行"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】自然语言通俗易懂，但不够严格，可能有歧义。"
+ },
+ {
+  "id": "cp2_171",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "伪代码的特点是（  ）",
+  "options": [
+   "可被计算机直接执行",
+   "介于自然语言和编程语言之间",
+   "是流程图的一种",
+   "只能描述顺序结构"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】伪代码用类似编程语言的格式描述算法，但不能直接执行。"
+ },
+ {
+  "id": "cp2_172",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "在有序列表中逐个检查每个元素查找目标，这种查找是（  ）",
+  "options": [
+   "二分查找",
+   "顺序查找",
+   "哈希查找",
+   "递归查找"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】从头到尾逐个比较是顺序查找（枚举）。"
+ },
+ {
+  "id": "cp2_173",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "二分查找的前提是数据必须（  ）",
+  "options": [
+   "无序",
+   "有序",
+   "数量很少",
+   "都是整数"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】二分查找要求数据按关键字有序排列。"
+ },
+ {
+  "id": "cp2_174",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "二分查找每次将查找范围（  ）",
+  "options": [
+   "缩小一半",
+   "增加一个",
+   "保持不变",
+   "随机变化"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】二分查找每次比较中间元素，将范围缩小一半。"
+ },
+ {
+  "id": "cp2_175",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "函数直接或间接调用自身，称为（  ）",
+  "options": [
+   "迭代",
+   "递归",
+   "枚举",
+   "排序"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】函数调用自身的过程叫递归。"
+ },
+ {
+  "id": "cp2_176",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "用循环结构反复执行同一计算，这种方式称为（  ）",
+  "options": [
+   "递归",
+   "迭代",
+   "枚举",
+   "分支"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】通过循环不断用新值替代旧值是迭代思想。"
+ },
+ {
+  "id": "cp2_177",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "枚举算法的核心思想是（  ）",
+  "options": [
+   "逐一列举所有可能并判断",
+   "每次减半范围",
+   "调用自身",
+   "随机选取"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】枚举法遍历所有候选解，逐一检验是否满足条件。"
+ },
+ {
+  "id": "cp2_178",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "下列算法中，时间复杂度最低的查找方式是（  ）（在有序大数据中）",
+  "options": [
+   "顺序查找",
+   "二分查找",
+   "枚举查找",
+   "逐个比较"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】二分查找每次折半，效率高于顺序查找。"
+ },
+ {
+  "id": "cp2_179",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "递归算法必须包含（  ）",
+  "options": [
+   "循环语句",
+   "递归出口（终止条件）",
+   "全局变量",
+   "输入语句"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】没有终止条件的递归会无限进行，因此必须有递归出口。"
+ },
+ {
+  "id": "cp2_180",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "流程图中，流程线（箭头）表示（  ）",
+  "options": [
+   "数据内容",
+   "控制流向",
+   "计算结果",
+   "变量名称"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】箭头表示程序执行的先后顺序和控制流向。"
+ },
+ {
+  "id": "cp2_181",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "算法的输出是指（  ）",
+  "options": [
+   "必须有至少一个输出",
+   "不能有输出",
+   "只能输出一个值",
+   "必须打印到屏幕"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】算法应至少有一个输出，体现计算结果。"
+ },
+ {
+  "id": "cp2_182",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "排序后列表 [1,3,5,7,9] 用二分查找 7，第一次比较的中间元素是（  ）",
+  "options": [
+   "1",
+   "5",
+   "3",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】长度为5，中间索引为2，对应元素5。"
+ },
+ {
+  "id": "cp2_183",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "程序设计的三种基本结构是（  ）",
+  "options": [
+   "顺序、分支、循环",
+   "输入、处理、输出",
+   "定义、调用、返回",
+   "if、for、while"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】三种基本结构为顺序结构、分支结构、循环结构。"
+ },
+ {
+  "id": "cp2_184",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "衡量算法好坏的重要指标不包括（  ）",
+  "options": [
+   "正确性",
+   "时间复杂度",
+   "空间复杂度",
+   "代码行数越多越好"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】代码行数多不代表算法好，通常追求简洁高效。"
+ },
+ {
+  "id": "cp2_185",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "对 n 个无序数据进行顺序查找，最坏情况下比较次数为（  ）",
+  "options": [
+   "1",
+   "n/2",
+   "n",
+   "log n"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】最坏情况目标在最后或不存在，需比较n次。"
+ },
+ {
+  "id": "cp2_186",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "下列问题中适合用枚举算法解决的是（  ）",
+  "options": [
+   "求1到100内所有偶数之和",
+   "找出100以内所有能被3整除的数",
+   "在有序表中查一个数",
+   "计算圆的面积"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】逐一判断100以内每个数能否被3整除，属于枚举。"
+ },
+ {
+  "id": "cp2_187",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "流程图中处理框（矩形）通常表示（  ）",
+  "options": [
+   "输入输出",
+   "判断",
+   "赋值或计算",
+   "开始结束"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】矩形处理框表示数据处理，如赋值和运算。"
+ },
+ {
+  "id": "cp2_188",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "算法的可行性是指（  ）",
+  "options": [
+   "步骤有限",
+   "每一步都可执行",
+   "结果唯一",
+   "有输入"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】可行性要求每个步骤都能通过有限次基本运算实现。"
+ },
+ {
+  "id": "cp2_189",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "用伪代码描述算法时，通常采用（  ）",
+  "options": [
+   "严格的Python语法",
+   "接近自然语言的简洁语句",
+   "图形符号",
+   "二进制代码"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】伪代码用简洁的近似编程语言语句描述算法思路。"
+ },
+ {
+  "id": "cp2_190",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "二分查找在长度为8的有序表中，最多比较次数约为（  ）",
+  "options": [
+   "8",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】长度为8的有序表折半查找，最坏情况约需log2(8)+1=4次比较。"
+ },
+ {
+  "id": "cp2_191",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(bin(10)) 的结果是（  ）",
+  "options": [
+   "0o12",
+   "0b1010",
+   "0xa",
+   "1010"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】bin()把整数转为二进制字符串，前缀0b，10的二进制是1010。"
+ },
+ {
+  "id": "cp2_192",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(oct(8)) 的结果是（  ）",
+  "options": [
+   "0b1000",
+   "0o10",
+   "0x8",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】oct()转为八进制，前缀0o，8的八进制是10。"
+ },
+ {
+  "id": "cp2_193",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(hex(255)) 的结果是（  ）",
+  "options": [
+   "0xff",
+   "0b11111111",
+   "0o377",
+   "255"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】hex()转为十六进制，255对应ff，前缀0x。"
+ },
+ {
+  "id": "cp2_194",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(int('1010',2)) 的结果是（  ）",
+  "options": [
+   "10",
+   "1010",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】二进制1010转换为十进制是1*8+0*4+1*2+0=10。"
+ },
+ {
+  "id": "cp2_195",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "二进制数 1101 转换为十进制是（  ）",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1*8+1*4+0*2+1=13。"
+ },
+ {
+  "id": "cp2_196",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十进制数 13 转换为二进制是（  ）",
+  "options": [
+   "1011",
+   "1101",
+   "1110",
+   "1001"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】13=8+4+1，二进制为1101。"
+ },
+ {
+  "id": "cp2_197",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十六进制数 1A 转换为十进制是（  ）",
+  "options": [
+   "16",
+   "26",
+   "25",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】1*16+A(10)=26。"
+ },
+ {
+  "id": "cp2_198",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1 字节（Byte）等于（  ）位（bit）",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1字节固定等于8个二进制位。"
+ },
+ {
+  "id": "cp2_199",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1 KB 约等于（  ）字节",
+  "options": [
+   "100",
+   "1000",
+   "1024",
+   "2048"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】计算机中1KB=1024字节。"
+ },
+ {
+  "id": "cp2_200",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1 MB 等于（  ）KB",
+  "options": [
+   "100",
+   "1000",
+   "1024",
+   "512"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1MB=1024KB。"
+ },
+ {
+  "id": "cp2_201",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "一幅 800×600 像素的黑白（1位色深）图像，存储所需字节数约为（  ）",
+  "options": [
+   "480000",
+   "60000",
+   "120000",
+   "4800"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】像素总数800×600=480000位，除以8得60000字节。"
+ },
+ {
+  "id": "cp2_202",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "一幅 100×100 像素、颜色深度为 8 位的图像，未压缩存储约为（  ）字节",
+  "options": [
+   "10000",
+   "80000",
+   "800000",
+   "100000"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】100×100像素，每像素8位即1字节，共10000字节。"
+ },
+ {
+  "id": "cp2_203",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "采样频率为 44.1 kHz、16 位量化、双声道、时长 10 秒的音频，未压缩数据量约为（  ）MB（按1MB≈100万字节估算）",
+  "options": [
+   "0.88",
+   "1.76",
+   "3.5",
+   "8.8"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】44100×16×2×10/8=1,764,000字节，约1.76MB。"
+ },
+ {
+  "id": "cp2_204",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(int('ff',16)) 的结果是（  ）",
+  "options": [
+   "15",
+   "16",
+   "255",
+   "256"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】十六进制ff=15*16+15=255。"
+ },
+ {
+  "id": "cp2_205",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "二进制数 101010 转换成十六进制是（  ）",
+  "options": [
+   "0x2A",
+   "0xA2",
+   "0x52",
+   "0x2a"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】从右每四位分组：0010 1010，即2A，十六进制写作0x2A。"
+ },
+ {
+  "id": "cp2_206",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(bin(0)) 的结果是（  ）",
+  "options": [
+   "0",
+   "0b0",
+   "0o0",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】bin(0)返回'0b0'。"
+ },
+ {
+  "id": "cp2_207",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十进制 5 的二进制表示是（  ）",
+  "options": [
+   "101",
+   "110",
+   "100",
+   "11"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】5=4+1，二进制为101。"
+ },
+ {
+  "id": "cp2_208",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "一个 24 位真彩色的图像，每个像素占用（  ）字节",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】24位=3字节，每像素占3字节。"
+ },
+ {
+  "id": "cp2_209",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1024×1024 像素、24位色深的图像，其数据量约为（  ）MB",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1024×1024×3字节=3,145,728字节，约3MB。"
+ },
+ {
+  "id": "cp2_210",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(int('17',8)) 的结果是（  ）",
+  "options": [
+   "17",
+   "15",
+   "16",
+   "14"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】八进制17=1*8+7=15。"
+ },
+ {
+  "id": "cp2_211",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十六进制数 FF 对应的十进制数是（  ）",
+  "options": [
+   "255",
+   "256",
+   "254",
+   "511"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】FF=15×16+15=255。"
+ },
+ {
+  "id": "cp2_212",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "二进制 1111 对应的十进制是（  ）",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】8+4+2+1=15。"
+ },
+ {
+  "id": "cp2_213",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(int('101',2)) 的结果是（  ）",
+  "options": [
+   "5",
+   "6",
+   "101",
+   "4"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】二进制101=4+0+1=5。"
+ },
+ {
+  "id": "cp2_214",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1 GB 约等于（  ）MB",
+  "options": [
+   "1000",
+   "1024",
+   "100",
+   "2048"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】计算机中1GB=1024MB。"
+ },
+ {
+  "id": "cp2_215",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(oct(7)) 的结果是（  ）",
+  "options": [
+   "0b111",
+   "0o7",
+   "0x7",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】oct()返回八进制字符串，前缀0o，7的八进制是7。"
+ },
+ {
+  "id": "cp2_216",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "一段时长1秒、采样频率8000Hz、8位单声道音频，未压缩数据量约为（  ）字节",
+  "options": [
+   "4000",
+   "8000",
+   "16000",
+   "64000"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】8000×8×1×1/8=8000字节。"
+ },
+ {
+  "id": "cp2_217",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十进制 10 转换成十六进制是（  ）",
+  "options": [
+   "A",
+   "0xA",
+   "10",
+   "a"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】十进制10对应十六进制A，用Python表示为0xA。"
+ },
+ {
+  "id": "cp2_218",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "一幅 200×100 像素、8位色深的图像，所需存储字节数为（  ）",
+  "options": [
+   "20000",
+   "160000",
+   "2000",
+   "16000"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】200×100=20000像素，每像素8位=1字节，共20000字节。"
+ },
+ {
+  "id": "cp2_219",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(hex(16)) 的结果是（  ）",
+  "options": [
+   "0x10",
+   "0b10000",
+   "0o20",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】十六进制中16表示为10，加前缀0x。"
+ },
+ {
+  "id": "cp2_220",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "二进制数 1000000 转换为十进制是（  ）",
+  "options": [
+   "32",
+   "128",
+   "64",
+   "256"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1后面6个0，即2的6次方=64。"
+ },
+ {
+  "id": "cp2_221",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "存储1分钟、采样频率22050Hz、16位双声道音频，未压缩数据量约为（  ）MB（按1MB≈100万字节）",
+  "options": [
+   "2.6",
+   "5.3",
+   "10.6",
+   "1.3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】22050×16×2×60/8≈5,292,000字节，约5.3MB。"
+ },
+ {
+  "id": "cp2_222",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 int('0b101',2) 的结果是（  ）",
+  "options": [
+   "5",
+   "101",
+   "报错",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】int(x,2)要求字符串是纯二进制数字，带'0b'前缀会报错。"
+ },
+ {
+  "id": "cp2_223",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "1 个字节可以表示的不同状态数是（  ）",
+  "options": [
+   "8",
+   "16",
+   "256",
+   "128"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】8位二进制共有2的8次方=256种状态。"
+ },
+ {
+  "id": "cp2_224",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十进制数 0 的二进制表示是（  ）",
+  "options": [
+   "1",
+   "0",
+   "00",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】0的二进制就是0，bin(0)为'0b0'。"
+ },
+ {
+  "id": "cp2_225",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "十六进制 10 对应的十进制是（  ）",
+  "options": [
+   "10",
+   "16",
+   "20",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】十六进制10=1×16+0=16。"
+ },
+ {
+  "id": "cp2_226",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(9//2, 9%2) 的结果是（  ）",
+  "options": [
+   "4 1",
+   "4.5 1",
+   "5 1",
+   "4 0"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】9//2=4，9%2=1。"
+ },
+ {
+  "id": "cp2_227",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print((3+2)*4) 的结果是（  ）",
+  "options": [
+   "20",
+   "14",
+   "11",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】先算括号3+2=5，再乘4得20。"
+ },
+ {
+  "id": "cp2_228",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "下列表达式中，值为整数的是（  ）",
+  "options": [
+   "5/2",
+   "5//2",
+   "5.0",
+   "'5'"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】//运算结果为整数5//2=2；/运算返回浮点数。"
+ },
+ {
+  "id": "cp2_229",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print('7'+'8') 的结果是（  ）",
+  "options": [
+   "15",
+   "78",
+   "'78'",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】字符串相加表示拼接，得到'78'。"
+ },
+ {
+  "id": "cp2_230",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(2<3 and 4>5) 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】4>5为假，and运算结果为False。"
+ },
+ {
+  "id": "cp2_231",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 a=[1,2]; print(a*2) 的结果是（  ）",
+  "options": [
+   "[1,2,1,2]",
+   "[2,4]",
+   "[1,2,1,2,1]",
+   "报错"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】列表乘以2表示元素重复两次，得[1,2,1,2]。"
+ },
+ {
+  "id": "cp2_232",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 True + False 的结果是（  ）",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "True"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】True视为1，False视为0，1+0=1。"
+ },
+ {
+  "id": "cp2_233",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(str(12)+'3') 的结果是（  ）",
+  "options": [
+   "15",
+   "123",
+   "12+3",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】str(12)得到'12'，拼接'3'得'123'。"
+ },
+ {
+  "id": "cp2_234",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 not 0 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】0在布尔上下文中为False，not False为True。"
+ },
+ {
+  "id": "cp2_235",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "执行 print(divmod(7,2)) 的结果是（  ）",
+  "options": [
+   "(3,1)",
+   "(3,2)",
+   "(4,1)",
+   "(3,0)"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】divmod返回商和余数组成的元组，7//2=3，7%2=1。"
+ },
+ {
+  "id": "cp2_236",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('abc'.capitalize()) 的结果是（  ）",
+  "options": [
+   "abc",
+   "Abc",
+   "ABC",
+   "aBc"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】capitalize()使首字符大写、其余小写，得'Abc'。"
+ },
+ {
+  "id": "cp2_237",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 a=[1,2,3]; del a[1]; print(a) 的结果是（  ）",
+  "options": [
+   "[1,2]",
+   "[1,3]",
+   "[2,3]",
+   "[1,2,3]"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】del a[1]删除索引1的元素2，剩[1,3]。"
+ },
+ {
+  "id": "cp2_238",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 def f(x): return x%2==0; print(f(4)) 的结果是（  ）",
+  "options": [
+   "True",
+   "False",
+   "4",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】4%2=0，等于0成立，返回True。"
+ },
+ {
+  "id": "cp2_239",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "计算 1+2+...+100 时，用循环实现属于（  ）",
+  "options": [
+   "递归",
+   "迭代累加",
+   "二分查找",
+   "枚举排序"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】用循环反复把下一项加到总和中，是迭代累加思想。"
+ },
+ {
+  "id": "cp2_240",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "在流程图中，判断框一般有几个出口（  ）",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】判断框通常有条件成立和不成立两个出口。"
+ },
+ {
+  "id": "cp2_241",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(int('110',2)) 的结果是（  ）",
+  "options": [
+   "6",
+   "7",
+   "110",
+   "5"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】二进制110=4+2+0=6。"
+ },
+ {
+  "id": "cp2_242",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 a=9; a//=2; print(a) 的结果是（  ）",
+  "options": [
+   "4",
+   "4.5",
+   "5",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】a//=2等价于a=a//2，9//2=4。"
+ },
+ {
+  "id": "cp2_243",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 len('a b c') 的结果是（  ）",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】'a b c'包含3个字母和2个空格，共5个字符。"
+ },
+ {
+  "id": "cp2_244",
+  "category": "choice",
+  "subcategory": "分支与循环",
+  "stem": "执行 s=0; for i in range(1,3): s+=i**2; print(s) 的结果是（  ）",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】1的平方+2的平方=1+4=5。"
+ },
+ {
+  "id": "cp2_245",
+  "category": "choice",
+  "subcategory": "字符串与列表",
+  "stem": "执行 print('ab,cd'.split(',')[1]) 的结果是（  ）",
+  "options": [
+   "ab",
+   "cd",
+   "ab,cd",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】split(',')得['ab','cd']，索引1为'cd'。"
+ },
+ {
+  "id": "cp2_246",
+  "category": "choice",
+  "subcategory": "函数与模块",
+  "stem": "执行 import math; print(math.factorial(4)) 的结果是（  ）",
+  "options": [
+   "12",
+   "24",
+   "16",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】factorial(4)=4×3×2×1=24。"
+ },
+ {
+  "id": "cp2_247",
+  "category": "choice",
+  "subcategory": "算法与流程图",
+  "stem": "二分查找每次取中间元素比较，依据的是数据的（  ）",
+  "options": [
+   "随机性",
+   "有序性",
+   "数量少",
+   "都是整数"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】只有数据有序，才能根据中间元素大小缩小一半范围。"
+ },
+ {
+  "id": "cp2_248",
+  "category": "choice",
+  "subcategory": "进制与存储计算",
+  "stem": "执行 print(bin(7)) 的结果是（  ）",
+  "options": [
+   "0b110",
+   "0b111",
+   "0o7",
+   "0x7"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】7的二进制是111，bin()返回'0b111'。"
+ },
+ {
+  "id": "cp2_249",
+  "category": "choice",
+  "subcategory": "数据类型与运算",
+  "stem": "表达式 max(1, 5, 3) - min(1, 5, 3) 的结果是（  ）",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】最大5减最小1，得4。"
+ },
+ {
+  "id": "cp2_250",
+  "category": "choice",
+  "subcategory": "Python基础语法",
+  "stem": "执行 print(eval('2+3')) 的结果是（  ）",
+  "options": [
+   "'2+3'",
+   "5",
+   "23",
+   "报错"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】eval()把字符串当作表达式求值，2+3=5。"
+ }
+]

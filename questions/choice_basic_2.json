@@ -1,0 +1,3474 @@
+[
+ {
+  "id": "cb2_001",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列关于信息特征的描述，正确的是（  ）",
+  "options": [
+   "信息可以脱离载体独立存在",
+   "信息可以被多次加工和传递",
+   "信息一旦产生就不会变化",
+   "信息对所有人的价值都相同"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】信息必须依附于载体，可被存储、加工、传递并多次使用；信息会随时间变化，价值也因人而异。"
+ },
+ {
+  "id": "cb2_002",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "信息的（  ）是指信息可以被多个用户同时使用而不会损耗。",
+  "options": [
+   "共享性",
+   "依附性",
+   "时效性",
+   "可处理性"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】共享性指同一信息可被多人同时使用而不减少；依附性指信息需依附载体；时效性指信息会随时间失效。"
+ },
+ {
+  "id": "cb2_003",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "同一份学习资料可以同时被全班同学使用而不会减少，这体现了信息的（  ）",
+  "options": [
+   "共享性",
+   "依附性",
+   "时效性",
+   "独占性"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】信息可被多个使用者同时使用且不会损耗，称为共享性；物质则会被消耗。"
+ },
+ {
+  "id": "cb2_004",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "“今晚有暴雨”这条消息到第二天就失去意义，这体现了信息的（  ）",
+  "options": [
+   "共享性",
+   "依附性",
+   "时效性",
+   "客观性"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】信息的价值会随时间变化，过时信息的价值大大降低，这就是时效性。"
+ },
+ {
+  "id": "cb2_005",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "同样一条招聘信息对不同需求的人价值不同，这体现了信息的（  ）",
+  "options": [
+   "时效性",
+   "共享性",
+   "价值性",
+   "传递性"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】信息价值取决于使用者的需求和所处情境，因人而异，这就是价值性。"
+ },
+ {
+  "id": "cb2_006",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "古代人们用语言、书信传递消息，说明信息具有（  ）",
+  "options": [
+   "传递性",
+   "存储性",
+   "可处理性",
+   "价值性"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】信息可以借助语言、文字、网络等通道从一处传到另一处，这就是传递性。"
+ },
+ {
+  "id": "cb2_007",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "关于数据与信息的关系，下列说法正确的是（  ）",
+  "options": [
+   "数据与信息毫无关系",
+   "数据就是信息，二者完全相同",
+   "信息不能转化为数据",
+   "数据是信息的载体，信息是数据经过解释后的含义"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】数据是对客观事物的符号记录，经过加工并赋予意义后成为信息；数据是载体，信息是内涵。"
+ },
+ {
+  "id": "cb2_008",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列属于获取信息行为的是（  ）",
+  "options": [
+   "把文件另存为另一名称",
+   "上网查询明天的天气预报",
+   "用公式求出总分",
+   "把作业发送给老师"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】获取是根据需求寻找并收集信息；另存为属存储，求和属加工，发送属传递。"
+ },
+ {
+  "id": "cb2_009",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "对收集来的信息进行分类、排序、计算，属于信息处理中的哪个环节（  ）",
+  "options": [
+   "信息获取",
+   "信息存储",
+   "信息传递",
+   "信息加工"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】分类、排序、计算都是对信息的加工处理，目的是让信息更有序、更有价值。"
+ },
+ {
+  "id": "cb2_010",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列设备中，主要用于存储信息的是（  ）",
+  "options": [
+   "显示器",
+   "打印机",
+   "移动硬盘",
+   "音箱"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】移动硬盘是外存储器；显示器、打印机、音箱都是输出设备。"
+ },
+ {
+  "id": "cb2_011",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "“IT”是下列哪一术语的英文缩写（  ）",
+  "options": [
+   "人工智能",
+   "信息技术",
+   "因特网",
+   "中央处理器"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】IT 即 Information Technology（信息技术）；AI 是人工智能，Internet 是因特网，CPU 是中央处理器。"
+ },
+ {
+  "id": "cb2_012",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列不属于信息技术核心技术的是（  ）",
+  "options": [
+   "传感技术",
+   "通信技术",
+   "计算机技术",
+   "雕刻技术"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】信息技术的核心包括传感、通信、计算机和微电子技术，雕刻属于传统工艺。"
+ },
+ {
+  "id": "cb2_013",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "计算机内部采用二进制表示信息，主要原因是（  ）",
+  "options": [
+   "物理上容易实现且运算规则简单",
+   "二进制书写比十进制美观",
+   "二进制比十进制位数更少",
+   "二进制更符合人的日常习惯"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】电子元件容易表示 0 和 1 两种状态，二进制运算规则简单、可靠性高。"
+ },
+ {
+  "id": "cb2_014",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "一位二进制数能表示的状态有（  ）",
+  "options": [
+   "1 种",
+   "2 种",
+   "8 种",
+   "10 种"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】二进制只有 0 和 1 两个数码，因此一位二进制数只能表示两种状态。"
+ },
+ {
+  "id": "cb2_015",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "标准 ASCII 码用几位二进制数编码（  ）",
+  "options": [
+   "8 位",
+   "16 位",
+   "7 位",
+   "4 位"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】标准 ASCII 码用 7 位二进制编码，共可表示 128 个字符；存储时占 1 字节，最高位为 0。"
+ },
+ {
+  "id": "cb2_016",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "标准 ASCII 码最多可以表示多少个字符（  ）",
+  "options": [
+   "64 个",
+   "100 个",
+   "256 个",
+   "128 个"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】7 位二进制共有 2 的 7 次方即 128 种组合，标准 ASCII 码定义了 128 个字符。"
+ },
+ {
+  "id": "cb2_017",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "在计算机中存储一个标准 ASCII 字符通常占用（  ）",
+  "options": [
+   "1 位",
+   "2 字节",
+   "1 字节",
+   "4 字节"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】计算机以字节为基本存储单位，ASCII 码虽为 7 位，存储时仍占 1 字节。"
+ },
+ {
+  "id": "cb2_018",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "用拼音输入“王”字时所使用的编码属于（  ）",
+  "options": [
+   "机内码",
+   "字形码",
+   "条形码",
+   "输入码"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】拼音码、五笔码等属于输入码（外码），用于把汉字输入计算机。"
+ },
+ {
+  "id": "cb2_019",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "汉字在计算机内部存储和处理时使用的编码是（  ）",
+  "options": [
+   "机内码",
+   "输入码",
+   "字形码",
+   "条形码"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】机内码用于汉字在计算机内部的存储与处理，常用汉字机内码占用 2 个字节。"
+ },
+ {
+  "id": "cb2_020",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "汉字要在屏幕上显示，需要用到（  ）",
+  "options": [
+   "输入码",
+   "字形码",
+   "机内码",
+   "ASCII 码"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】字形码又称输出码，描述汉字的点阵或矢量形状，用于显示和打印。"
+ },
+ {
+  "id": "cb2_021",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "能够统一表示世界上多种语言文字字符的编码是（  ）",
+  "options": [
+   "ASCII",
+   "Unicode",
+   "GB2312",
+   "区位码"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Unicode（统一码）为各国字符分配统一编码，解决了不同编码体系互不兼容的问题。"
+ },
+ {
+  "id": "cb2_022",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "图像数字化的两个基本步骤是（  ）",
+  "options": [
+   "压缩和解压",
+   "加密和解密",
+   "输入和输出",
+   "采样和量化"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】先按一定间隔采样得到像素点，再对每个像素的颜色或亮度进行量化并用二进制表示。"
+ },
+ {
+  "id": "cb2_023",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列哪一项不是音频数字化的主要参数（  ）",
+  "options": [
+   "屏幕分辨率",
+   "采样频率",
+   "量化位数",
+   "声道数"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】声音数字化的参数是采样频率、量化位数和声道数；分辨率是图像或屏幕的参数。"
+ },
+ {
+  "id": "cb2_024",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "关于有损压缩，下列说法正确的是（  ）",
+  "options": [
+   "可以完全还原原数据",
+   "压缩后文件一定变大",
+   "压缩比高但不能完全还原原数据",
+   "只能用于文本文件"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】有损压缩舍弃部分不易察觉的信息，压缩比高但不可逆；无损压缩才能完全还原。"
+ },
+ {
+  "id": "cb2_025",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列图像文件格式中，通常采用有损压缩的是（  ）",
+  "options": [
+   "BMP",
+   "PNG",
+   "JPEG",
+   "TXT"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】JPEG 是常见的有损压缩图像格式；BMP、PNG 一般为无损存储，TXT 是纯文本。"
+ },
+ {
+  "id": "cb2_026",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "MP3 是哪种类型文件的格式（  ）",
+  "options": [
+   "音频",
+   "图像",
+   "视频",
+   "文本"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】MP3 是常见的音频压缩格式，采用有损压缩来减小文件体积。"
+ },
+ {
+  "id": "cb2_027",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "能有效获取、评价和利用信息解决问题的能力称为（  ）",
+  "options": [
+   "信息速度",
+   "信息容量",
+   "信息数量",
+   "信息素养"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】信息素养包括信息意识、信息知识和信息能力，核心是能有效获取、评价并利用信息。"
+ },
+ {
+  "id": "cb2_028",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "在作业中引用网上资料时，正确的做法是（  ）",
+  "options": [
+   "直接复制当作自己的成果",
+   "注明作者和出处",
+   "不注明任何来源",
+   "随意改动作者姓名"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】引用他人成果应注明作者和出处，这是尊重知识产权、遵守信息道德的基本要求。"
+ },
+ {
+  "id": "cb2_029",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "未经授权复制并出售他人软件，侵犯了他人的（  ）",
+  "options": [
+   "肖像权",
+   "名誉权",
+   "隐私权",
+   "知识产权"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】软件受著作权（版权）保护，未经授权复制、传播或出售他人软件属于侵犯知识产权。"
+ },
+ {
+  "id": "cb2_030",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列行为中符合信息道德规范的是（  ）",
+  "options": [
+   "随意公开同学的电话号码",
+   "盗用他人的网络账号",
+   "不传播未经证实的消息",
+   "转发未经核实的谣言"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】不传谣、尊重隐私、合法使用是信息道德的基本要求。"
+ },
+ {
+  "id": "cb2_031",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "信息处理的一般过程依次是（  ）",
+  "options": [
+   "加工、获取、传递、存储、利用",
+   "获取、加工、存储、传递、利用",
+   "存储、获取、加工、利用、传递",
+   "传递、加工、获取、存储、利用"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】一般先获取信息，再加工处理，然后存储，按需传递，最后加以利用。"
+ },
+ {
+  "id": "cb2_032",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列属于信息传递的是（  ）",
+  "options": [
+   "发送电子邮件给同学",
+   "用 Excel 统计成绩",
+   "把文件保存到 U 盘",
+   "给文件重新命名"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】发送邮件是把信息传给他人，属于传递；统计是加工，保存和重命名属于存储与管理。"
+ },
+ {
+  "id": "cb2_033",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "将模拟信号转换为数字信号的过程称为（  ）",
+  "options": [
+   "数字化",
+   "模拟化",
+   "编码",
+   "解码"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】把连续的模拟信号转成离散数字信号的过程叫数字化，通常经过采样、量化、编码。"
+ },
+ {
+  "id": "cb2_034",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "面对网络上的海量信息，正确的做法是（  ）",
+  "options": [
+   "全部照单接收",
+   "有目的地筛选和辨别",
+   "看到什么就转发什么",
+   "只看标题不看内容"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】应根据需要筛选、甄别和评价信息，避免被虚假或无关信息误导。"
+ },
+ {
+  "id": "cb2_035",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "判断一条信息是否真实可靠，较有效的方法是（  ）",
+  "options": [
+   "只看第一条信息",
+   "选择标题最吸引人的",
+   "查找多个权威来源交叉验证",
+   "相信转发次数最多的"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】通过多个独立、权威的来源核对同一事实，能显著提高信息的可信度。"
+ },
+ {
+  "id": "cb2_036",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "与手工管理相比，用数据库管理信息的优势是（  ）",
+  "options": [
+   "完全不需要录入数据",
+   "完全不需要维护",
+   "一定比手工更便宜",
+   "共享性好、冗余低、检索方便"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】数据库可减少数据重复、实现共享并支持快速检索，但仍需录入和维护数据。"
+ },
+ {
+  "id": "cb2_037",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "把复杂数据用图形、图表直观呈现的技术称为（  ）",
+  "options": [
+   "信息加密",
+   "信息压缩",
+   "信息可视化",
+   "信息隐藏"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】信息可视化把抽象数据转换为图表、图形，便于人们理解和分析其中的规律。"
+ },
+ {
+  "id": "cb2_038",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "在计算机中，一个汉字采用GBK编码通常占（  ）字节。",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】GBK编码中一个汉字占2字节；ASCII中英文字符占1字节；UTF-8中汉字通常占3字节。"
+ },
+ {
+  "id": "cb2_039",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "信息技术对社会的影响是（  ）",
+  "options": [
+   "既有积极作用也可能带来问题",
+   "只有积极作用",
+   "只有消极作用",
+   "完全没有影响"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】信息技术提高效率、便利生活，同时也会带来信息泛滥、隐私泄露等问题，应辩证看待。"
+ },
+ {
+  "id": "cb2_040",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列存储容量单位中，最大的是（  ）",
+  "options": [
+   "KB",
+   "MB",
+   "GB",
+   "TB"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】换算关系：1TB=1024GB，1GB=1024MB，1MB=1024KB，故TB最大。"
+ },
+ {
+  "id": "cb2_041",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中负责解释和执行指令的部件是（  ）",
+  "options": [
+   "运算器",
+   "控制器",
+   "存储器",
+   "输入设备"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】控制器负责取指令、分析指令并发出控制信号；运算器负责算术和逻辑运算；二者合称CPU。"
+ },
+ {
+  "id": "cb2_042",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "在信息系统生命周期中，确定系统“做什么”的阶段是（  ）",
+  "options": [
+   "需求分析",
+   "概要设计",
+   "编码实现",
+   "运行维护"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】需求分析明确系统要解决的问题和功能，即“做什么”；概要设计解决“怎么做”。"
+ },
+ {
+  "id": "cb2_043",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "ROM的特点是（  ）",
+  "options": [
+   "断电后数据丢失",
+   "断电后数据不丢失",
+   "只能写入不能读出",
+   "读写速度比RAM慢很多"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】ROM只读存储器断电后数据不丢失；RAM断电后数据丢失。"
+ },
+ {
+  "id": "cb2_044",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列行为中体现了合理利用信息技术的是（  ）",
+  "options": [
+   "通宵沉迷网络游戏",
+   "随意转发未经核实的消息",
+   "利用网络课程自主拓展学习",
+   "用软件攻击他人电脑"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】利用网络课程学习是信息技术的积极应用；沉迷游戏、传谣、攻击他人都是不当行为。"
+ },
+ {
+  "id": "cb2_045",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "信息与物质、能量的一个重要区别是（  ）",
+  "options": [
+   "信息一定比物质重",
+   "信息不能传递",
+   "信息可以被多次使用而不会消耗掉",
+   "信息不能存储"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】物质和能量使用后会被消耗，而信息可反复使用和共享，不会因使用而减少。"
+ },
+ {
+  "id": "cb2_046",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "在计算机中，1字节可以表示的不同状态数是（  ）",
+  "options": [
+   "8",
+   "16",
+   "128",
+   "256"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】1字节=8位二进制，可表示2^8=256种不同状态。"
+ },
+ {
+  "id": "cb2_047",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "在搜索引擎中输入带英文双引号的短语，其作用是（  ）",
+  "options": [
+   "扩大搜索范围",
+   "只搜索图片",
+   "关闭搜索功能",
+   "要求精确匹配该短语"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】双引号表示精确检索，搜索引擎按完整短语匹配，从而缩小范围、提高准确性。"
+ },
+ {
+  "id": "cb2_048",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "按检索原理划分，搜索引擎主要分为（  ）",
+  "options": [
+   "国内搜索和国外搜索",
+   "全文搜索和目录索引类搜索",
+   "免费搜索和收费搜索",
+   "文字搜索和图片搜索"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】全文（关键词）搜索与目录（分类）搜索是搜索引擎的两大类型。"
+ },
+ {
+  "id": "cb2_049",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "使用搜索引擎时，为提高检索准确性通常应（  ）",
+  "options": [
+   "尽可能输入整句话",
+   "只输入一个字母",
+   "随意更换网站",
+   "提炼恰当的关键词"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】准确、简洁的关键词能显著提高检索命中率；整句话或过短字母都会降低效果。"
+ },
+ {
+  "id": "cb2_050",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列哪一项属于信息技术带来的负面影响（  ）",
+  "options": [
+   "提高办事效率",
+   "方便远程学习",
+   "个人隐私容易泄露",
+   "促进资源共享"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】隐私泄露是信息技术带来的问题之一，其余选项都是积极影响。"
+ },
+ {
+  "id": "cb2_051",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "冯·诺依曼体系结构的核心思想是（  ）",
+  "options": [
+   "程序和数据必须分开存储",
+   "程序和数据都以二进制形式存储在存储器中，计算机按程序自动执行",
+   "计算机内部只能使用十进制",
+   "计算机不需要存储器"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】冯·诺依曼提出“存储程序”原理：程序与数据统一存储，计算机按程序自动执行。"
+ },
+ {
+  "id": "cb2_052",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "冯·诺依曼体系结构的计算机由几大基本部件组成（  ）",
+  "options": [
+   "5 个",
+   "3 个",
+   "4 个",
+   "6 个"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】五大部件是运算器、控制器、存储器、输入设备和输出设备。"
+ },
+ {
+  "id": "cb2_053",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "中央处理器（CPU）主要由哪两部分组成（  ）",
+  "options": [
+   "运算器和控制器",
+   "存储器和输入设备",
+   "硬盘和内存",
+   "显示器和键盘"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】CPU 由运算器和控制器组成，是计算机的核心部件。"
+ },
+ {
+  "id": "cb2_054",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中负责算术运算和逻辑运算的部件是（  ）",
+  "options": [
+   "控制器",
+   "运算器",
+   "存储器",
+   "输入设备"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】运算器负责执行算术运算和逻辑运算。"
+ },
+ {
+  "id": "cb2_055",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中指挥、协调各部件工作的部件是（  ）",
+  "options": [
+   "运算器",
+   "存储器",
+   "控制器",
+   "输出设备"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】控制器发出控制信号，指挥各部件协同工作。"
+ },
+ {
+  "id": "cb2_056",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "CPU 的主要性能指标之一是（  ）",
+  "options": [
+   "显示器尺寸",
+   "键盘按键数",
+   "鼠标分辨率",
+   "主频"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】主频（时钟频率）反映 CPU 的运算速度，常用 GHz 作单位。"
+ },
+ {
+  "id": "cb2_057",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中“字长”是指（  ）",
+  "options": [
+   "文件的长度",
+   "屏幕的宽度",
+   "CPU 一次能处理的二进制位数",
+   "键盘的位数"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】字长越长，CPU 一次能处理的数据越多，处理能力通常越强。"
+ },
+ {
+  "id": "cb2_058",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中信息存储的最小单位是（  ）",
+  "options": [
+   "字节（Byte）",
+   "千字节（KB）",
+   "字（Word）",
+   "位（bit）"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】位是最小的信息单位，取值只有 0 或 1；8 位组成一个字节。"
+ },
+ {
+  "id": "cb2_059",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中信息存储的基本单位是（  ）",
+  "options": [
+   "字节（Byte）",
+   "位（bit）",
+   "字",
+   "兆（MB）"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】字节是信息存储的基本单位，1 字节等于 8 位。"
+ },
+ {
+  "id": "cb2_060",
+  "category": "choice",
+  "subcategory": "信息与信息技术",
+  "stem": "下列指标中，衡量算法“输出项”特征的是（  ）",
+  "options": [
+   "算法必须有0个或多个输入",
+   "算法必须有1个或多个输出",
+   "算法必须在有限步骤内结束",
+   "算法每一步必须明确"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】算法的五个特征：有穷性、确切性、输入项(0个或多个)、输出项(1个或多个)、可行性。"
+ },
+ {
+  "id": "cb2_061",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "1KB 约等于多少字节（  ）",
+  "options": [
+   "1000",
+   "1024",
+   "512",
+   "2048"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】计算机内部按二进制换算，1KB = 2 的 10 次方 = 1024 字节。"
+ },
+ {
+  "id": "cb2_062",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "1MB 等于多少 KB（  ）",
+  "options": [
+   "1000",
+   "512",
+   "2048",
+   "1024"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】1MB = 2 的 20 次方字节 = 1024KB。"
+ },
+ {
+  "id": "cb2_063",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "1GB 等于多少 MB（  ）",
+  "options": [
+   "1024",
+   "1000",
+   "512",
+   "2048"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】1GB = 1024MB，存储单位按 1024 逐级换算。"
+ },
+ {
+  "id": "cb2_064",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列存储容量最大的是（  ）",
+  "options": [
+   "1GB",
+   "1MB",
+   "1TB",
+   "1KB"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1TB = 1024GB，远大于 1GB、1MB 和 1KB。"
+ },
+ {
+  "id": "cb2_065",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "一个常用汉字的机内码通常占用（  ）",
+  "options": [
+   "1 字节",
+   "4 字节",
+   "2 字节",
+   "1 位"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】常用汉字机内码用 2 个字节存储，以区别于一字节的 ASCII 字符。"
+ },
+ {
+  "id": "cb2_066",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中属于输入设备的是（  ）",
+  "options": [
+   "键盘",
+   "显示器",
+   "打印机",
+   "音箱"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】键盘用于向计算机输入信息；显示器、打印机、音箱都是输出设备。"
+ },
+ {
+  "id": "cb2_067",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中属于输出设备的是（  ）",
+  "options": [
+   "鼠标",
+   "扫描仪",
+   "键盘",
+   "打印机"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】打印机把计算机中的信息输出到纸张；鼠标、扫描仪、键盘是输入设备。"
+ },
+ {
+  "id": "cb2_068",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中既可作为输入设备又可作为输出设备的是（  ）",
+  "options": [
+   "键盘",
+   "触摸屏",
+   "显示器",
+   "打印机"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】触摸屏既能显示信息（输出），又能通过触碰输入指令。"
+ },
+ {
+  "id": "cb2_069",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "用于把纸质图片转换为数字图像的设备是（  ）",
+  "options": [
+   "打印机",
+   "音箱",
+   "键盘",
+   "扫描仪"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】扫描仪是输入设备，能把纸质材料数字化后送入计算机。"
+ },
+ {
+  "id": "cb2_070",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "超市收银台用于读取商品条形码的设备是（  ）",
+  "options": [
+   "打印机",
+   "显示器",
+   "条码阅读器",
+   "麦克风"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】条码阅读器（扫描枪）是输入设备，用于读取条形码头信息。"
+ },
+ {
+  "id": "cb2_071",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中属于外存储器的是（  ）",
+  "options": [
+   "内存（RAM）",
+   "U 盘",
+   "高速缓存（Cache）",
+   "寄存器"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】U 盘、硬盘、光盘属于外存；内存、Cache、寄存器属于内部高速存储。"
+ },
+ {
+  "id": "cb2_072",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "RAM 的主要特点是（  ）",
+  "options": [
+   "断电后信息丢失",
+   "断电后信息不丢失",
+   "只能读不能写",
+   "容量可以无限大"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】RAM 可读可写，但断电后其中的数据会丢失。"
+ },
+ {
+  "id": "cb2_073",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "ROM 的主要特点是（  ）",
+  "options": [
+   "断电后信息不丢失",
+   "断电后信息丢失",
+   "只能写不能读",
+   "存取速度最快"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】ROM 中的信息只能读出，断电后仍然保留，如存放 BIOS 的芯片。"
+ },
+ {
+  "id": "cb2_074",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列存储器中存取速度最快的是（  ）",
+  "options": [
+   "硬盘",
+   "寄存器",
+   "内存",
+   "光盘"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】速度由快到慢大致为：寄存器、Cache、内存、外存（硬盘、光盘）。"
+ },
+ {
+  "id": "cb2_075",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机断电后，其中信息不会丢失的存储器是（  ）",
+  "options": [
+   "RAM",
+   "Cache",
+   "硬盘",
+   "寄存器"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】硬盘是外存储器，断电后数据仍保留；RAM、Cache、寄存器断电后信息丢失。"
+ },
+ {
+  "id": "cb2_076",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "主板上用于连接各部件、传输信息的公共通道称为（  ）",
+  "options": [
+   "网址",
+   "协议",
+   "端口",
+   "总线"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】总线是 CPU 与其他部件之间传输信息的公共通道。"
+ },
+ {
+  "id": "cb2_077",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中负责连接显示器并输出图像的是（  ）",
+  "options": [
+   "声卡",
+   "网卡",
+   "显卡",
+   "调制解调器"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】显卡处理图形数据并输出到显示器；声卡处理声音，网卡负责联网。"
+ },
+ {
+  "id": "cb2_078",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中，用于计算机接入网络的是（  ）",
+  "options": [
+   "显卡",
+   "声卡",
+   "扫描仪",
+   "网卡"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】网卡（网络接口卡）是计算机连接网络的必备设备。"
+ },
+ {
+  "id": "cb2_079",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机启动时负责基本硬件检测和引导的固件是（  ）",
+  "options": [
+   "BIOS",
+   "操作系统",
+   "显卡驱动",
+   "应用软件"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】BIOS 固化在 ROM 中，开机时进行自检并引导操作系统启动。"
+ },
+ {
+  "id": "cb2_080",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在Windows中，用于查看和管理正在运行程序的工具是（  ）",
+  "options": [
+   "资源管理器",
+   "任务管理器",
+   "记事本",
+   "画图"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】任务管理器可查看进程、性能并结束无响应程序；资源管理器管理文件。"
+ },
+ {
+  "id": "cb2_081",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "个人使用的台式机、笔记本电脑通常属于（  ）",
+  "options": [
+   "巨型机",
+   "微型计算机",
+   "大型机",
+   "巨型计算机"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】个人电脑属于微型计算机，简称微机。"
+ },
+ {
+  "id": "cb2_082",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "“程序存储”思想是指（  ）",
+  "options": [
+   "程序存放在人的大脑中",
+   "程序存放在打印机里",
+   "程序不需要存储",
+   "程序和数据都存放在存储器中"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】存储程序原理是冯·诺依曼结构的核心，程序与数据统一存放在存储器中。"
+ },
+ {
+  "id": "cb2_083",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "一条计算机指令通常包括（  ）",
+  "options": [
+   "操作码和操作数",
+   "标题和正文",
+   "文件名和扩展名",
+   "输入和输出"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】指令一般由操作码（指明做什么）和操作数（指明对谁操作）两部分组成。"
+ },
+ {
+  "id": "cb2_084",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "文件扩展名 .xlsx 通常表示（  ）",
+  "options": [
+   "文本文档",
+   "表格文件",
+   "演示文稿",
+   "图片文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】.xlsx是Excel/WPS表格文件；.docx是文档，.pptx是演示文稿，.jpg是图片。"
+ },
+ {
+  "id": "cb2_085",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "将高级语言编写的源程序翻译成机器指令的程序是（  ）",
+  "options": [
+   "操作系统",
+   "杀毒软件",
+   "编译程序",
+   "浏览器"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】编译程序把源程序翻译成计算机可执行的目标程序。"
+ },
+ {
+  "id": "cb2_087",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "用于把语音输入计算机的设备是（  ）",
+  "options": [
+   "音箱",
+   "显示器",
+   "打印机",
+   "麦克风"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】麦克风是输入设备，把声音输入计算机；音箱是输出设备。"
+ },
+ {
+  "id": "cb2_088",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中用来长期保存大量数据的部件是（  ）",
+  "options": [
+   "内存",
+   "硬盘",
+   "高速缓存",
+   "寄存器"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】硬盘容量大、断电后数据保留，适合长期保存数据。"
+ },
+ {
+  "id": "cb2_089",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列存储容量换算正确的是（  ）",
+  "options": [
+   "1GB = 1000MB",
+   "1MB = 1024GB",
+   "1KB = 1000B",
+   "1GB = 1024MB"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】计算机存储按 2 的幂换算：1KB=1024B，1MB=1024KB，1GB=1024MB。"
+ },
+ {
+  "id": "cb2_090",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "运算器和控制器合称为（  ）",
+  "options": [
+   "内存",
+   "主板",
+   "CPU",
+   "外存"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】运算器与控制器集成在一起构成中央处理器 CPU。"
+ },
+ {
+  "id": "cb2_091",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列设备中属于计算机外部设备的是（  ）",
+  "options": [
+   "CPU",
+   "打印机",
+   "内存",
+   "主板"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】打印机是外部设备；CPU、内存、主板是主机内部部件。"
+ },
+ {
+  "id": "cb2_092",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "衡量硬盘性能的常见指标是（  ）",
+  "options": [
+   "容量和转速",
+   "像素和分辨率",
+   "主频和字长",
+   "带宽和协议"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】硬盘通常看容量、转速、接口等指标；主频、字长是 CPU 指标。"
+ },
+ {
+  "id": "cb2_093",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "某计算机主频为 3.0GHz，这里的 GHz 是（  ）的单位",
+  "options": [
+   "频率",
+   "存储容量",
+   "长度",
+   "质量"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】主频是时钟频率，单位有 Hz、MHz、GHz。"
+ },
+ {
+  "id": "cb2_094",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在Windows中，彻底删除文件而不进入回收站，可使用（  ）",
+  "options": [
+   "Delete键",
+   "Shift+Delete",
+   "Ctrl+C",
+   "Alt+F4"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Shift+Delete可永久删除文件，不经过回收站；单独Delete移到回收站。"
+ },
+ {
+  "id": "cb2_095",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中“位”的英文是（  ）",
+  "options": [
+   "Byte",
+   "KB",
+   "bit",
+   "MB"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】bit 表示位，Byte 表示字节，1Byte = 8bit。"
+ },
+ {
+  "id": "cb2_096",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中用于表示信息的最小单位“位”，其取值只能是（  ）",
+  "options": [
+   "0 到 9",
+   "0 到 7",
+   "任意数字",
+   "0 或 1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】二进制位只能取 0 或 1 两个值。"
+ },
+ {
+  "id": "cb2_097",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "下列存储器中容量通常最大的是（  ）",
+  "options": [
+   "寄存器",
+   "高速缓存",
+   "硬盘",
+   "内存"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】作为外存的硬盘容量通常远大于寄存器、Cache 和内存。"
+ },
+ {
+  "id": "cb2_098",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机开机时首先执行的是（  ）",
+  "options": [
+   "游戏程序",
+   "浏览器程序",
+   "Word 程序",
+   "BIOS 中的自检程序"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】开机后先运行 BIOS 自检（POST），再引导操作系统。"
+ },
+ {
+  "id": "cb2_100",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "计算机中信息的最小单位“位”用英文表示为 bit，而基本存储单位是（  ）",
+  "options": [
+   "bit（位）",
+   "Byte（字节）",
+   "KB",
+   "MB"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】字节是基本存储单位，由 8 个位组成。"
+ },
+ {
+  "id": "cb2_101",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "计算机网络最主要的功能是（  ）",
+  "options": [
+   "只用于打印文档",
+   "数据通信和资源共享",
+   "只用于玩网络游戏",
+   "只用于存放文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】计算机网络实现数据通信、资源共享和分布式处理。"
+ },
+ {
+  "id": "cb2_102",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "按覆盖范围划分，局域网的英文缩写是（  ）",
+  "options": [
+   "WAN",
+   "MAN",
+   "Internet",
+   "LAN"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】LAN 是局域网，MAN 是城域网，WAN 是广域网。"
+ },
+ {
+  "id": "cb2_103",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "覆盖一个城市范围的网络通常称为（  ）",
+  "options": [
+   "城域网",
+   "局域网",
+   "广域网",
+   "个人局域网"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】MAN（城域网）覆盖一个城市，LAN 覆盖较小范围，WAN 跨越更大区域。"
+ },
+ {
+  "id": "cb2_104",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "因特网（Internet）按覆盖范围属于（  ）",
+  "options": [
+   "局域网",
+   "城域网",
+   "广域网",
+   "蓝牙网"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Internet 是全球性的广域网。"
+ },
+ {
+  "id": "cb2_105",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "用一台中心设备连接所有节点，单个节点故障不影响其他节点的拓扑结构是（  ）",
+  "options": [
+   "总线型拓扑",
+   "环型拓扑",
+   "星型拓扑",
+   "网状型拓扑"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】星型拓扑以中心设备为核心，某节点故障一般不影响全网。"
+ },
+ {
+  "id": "cb2_106",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "所有节点共用一条传输线的网络拓扑是（  ）",
+  "options": [
+   "总线型",
+   "星型",
+   "环型",
+   "树型"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】总线型拓扑中所有节点连接到同一条总线上。"
+ },
+ {
+  "id": "cb2_107",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "节点首尾相连形成闭合回路的网络拓扑是（  ）",
+  "options": [
+   "星型",
+   "总线型",
+   "网状型",
+   "环型"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】环型拓扑中节点连成环，信息沿环传递。"
+ },
+ {
+  "id": "cb2_108",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列网络拓扑中可靠性较高、节点间路径较多的是（  ）",
+  "options": [
+   "星型",
+   "网状型",
+   "总线型",
+   "环型"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】网状拓扑节点间有多条路径，可靠性高，常用于广域网。"
+ },
+ {
+  "id": "cb2_109",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "IPv4 地址由多少位二进制数组成（  ）",
+  "options": [
+   "16 位",
+   "64 位",
+   "128 位",
+   "32 位"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】IPv4 地址是 32 位二进制数，常写成点分十进制四段；128 位是 IPv6。"
+ },
+ {
+  "id": "cb2_110",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "IPv6 地址由多少位二进制数组成（  ）",
+  "options": [
+   "32 位",
+   "64 位",
+   "128 位",
+   "16 位"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】IPv6 使用 128 位地址，用于解决 IPv4 地址不足的问题。"
+ },
+ {
+  "id": "cb2_111",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "IPv4 地址通常采用的表示形式是（  ）",
+  "options": [
+   "冒号分隔的十六进制",
+   "点分十进制",
+   "纯二进制",
+   "八进制"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】IPv4 写成四段十进制数，如 192.168.1.1，每段取值 0~255。"
+ },
+ {
+  "id": "cb2_112",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "IP 地址 192.168.1.1 中，每段数值的取值范围是（  ）",
+  "options": [
+   "0~255",
+   "0~128",
+   "1~100",
+   "0~1024"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】每段由 8 位二进制组成，最大为 255。"
+ },
+ {
+  "id": "cb2_113",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "IP 地址主要由哪两部分组成（  ）",
+  "options": [
+   "网络号和主机号",
+   "用户名和密码",
+   "文件名和扩展名",
+   "协议和端口"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】IP 地址包含网络号（标识网络）和主机号（标识主机）。"
+ },
+ {
+  "id": "cb2_114",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "子网掩码的主要作用是（  ）",
+  "options": [
+   "提高网络速度",
+   "区分 IP 地址中的网络号和主机号",
+   "加密传输数据",
+   "查杀网络病毒"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】子网掩码与 IP 地址按位运算可得到网络地址，用于判断主机所在子网。"
+ },
+ {
+  "id": "cb2_115",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列 IP 地址中属于 C 类地址的是（  ）",
+  "options": [
+   "10.0.0.1",
+   "127.0.0.1",
+   "192.168.1.1",
+   "172.16.0.1"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】C 类地址首字节为 192~223；10 开头为 A 类私有，172.16 开头为 B 类私有。"
+ },
+ {
+  "id": "cb2_116",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列 IP 地址中属于 A 类私有地址的是（  ）",
+  "options": [
+   "192.168.1.1",
+   "172.16.0.1",
+   "8.8.8.8",
+   "10.0.0.1"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】10.0.0.0~10.255.255.255 是 A 类私有地址段。"
+ },
+ {
+  "id": "cb2_117",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "常用的本地回环地址是（  ）",
+  "options": [
+   "192.168.1.1",
+   "10.0.0.1",
+   "127.0.0.1",
+   "0.0.0.0"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】127.0.0.1 指向本机，常用于本机测试。"
+ },
+ {
+  "id": "cb2_118",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列IP地址中，属于合法IPv4地址的是（  ）",
+  "options": [
+   "256.1.1.1",
+   "192.168.1.1",
+   "300.300.300.300",
+   "1.2.3"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】IPv4每段必须是0-255且共4段；192.168.1.1合法，其余超出范围或段数不足。"
+ },
+ {
+  "id": "cb2_119",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "DHCP 的主要功能是（  ）",
+  "options": [
+   "自动为网络中的主机分配 IP 地址",
+   "解析域名",
+   "传输文件",
+   "加密数据"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】DHCP 自动为主机分配 IP 等网络参数，免去手工配置。"
+ },
+ {
+  "id": "cb2_120",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "HTTP 协议主要用于（  ）",
+  "options": [
+   "收发电子邮件",
+   "浏览网页时浏览器与服务器之间的通信",
+   "上传下载文件",
+   "远程登录主机"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】HTTP 是超文本传输协议，用于访问 Web 网页。"
+ },
+ {
+  "id": "cb2_121",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "DNS的主要功能是（  ）",
+  "options": [
+   "分配IP地址",
+   "解析域名到IP地址",
+   "传输文件",
+   "发送电子邮件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】DNS把域名解析为IP地址；DHCP自动分配IP；FTP传文件；SMTP发邮件。"
+ },
+ {
+  "id": "cb2_122",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "收发电子邮件常用的协议是（  ）",
+  "options": [
+   "HTTP 和 FTP",
+   "DNS 和 DHCP",
+   "TCP 和 IP",
+   "SMTP 和 POP3"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】SMTP 用于发送邮件，POP3（或 IMAP）用于接收邮件。"
+ },
+ {
+  "id": "cb2_123",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "TCP/IP 协议簇中负责可靠传输的是（  ）",
+  "options": [
+   "TCP",
+   "IP",
+   "UDP",
+   "HTTP"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】TCP 面向连接、提供可靠传输；IP 负责寻址和路由。"
+ },
+ {
+  "id": "cb2_124",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "在网址 URL 中，“http”表示（  ）",
+  "options": [
+   "网站名称",
+   "文件名",
+   "使用的协议",
+   "服务器位置"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】URL 中的 http 指明使用的协议，后面是域名和路径。"
+ },
+ {
+  "id": "cb2_125",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "将局域网接入互联网，负责路径选择的设备是（  ）",
+  "options": [
+   "交换机",
+   "路由器",
+   "集线器",
+   "网卡"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】路由器连接不同网络并负责路径选择；交换机用于同一局域网内设备互联。"
+ },
+ {
+  "id": "cb2_126",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "用于浏览网页的软件是（  ）",
+  "options": [
+   "浏览器",
+   "编译程序",
+   "数据库管理系统",
+   "文字处理软件"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】浏览器（如 Chrome、Edge）用于访问和显示 Web 资源。"
+ },
+ {
+  "id": "cb2_127",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列网络类型中，覆盖范围最小的是（  ）",
+  "options": [
+   "WAN",
+   "MAN",
+   "LAN",
+   "Internet"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】LAN局域网覆盖范围最小（如一间教室、一栋楼）；MAN城域网；WAN广域网。"
+ },
+ {
+  "id": "cb2_128",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "双绞线通常用于（  ）",
+  "options": [
+   "卫星通信",
+   "局域网布线",
+   "光纤主干",
+   "无线广播"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】双绞线（网线）是局域网中最常用的传输介质。"
+ },
+ {
+  "id": "cb2_129",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "用于在局域网内连接多台计算机的设备是（  ）",
+  "options": [
+   "调制解调器",
+   "路由器",
+   "扫描仪",
+   "交换机"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】交换机用于局域网内部连接多台主机并转发数据。"
+ },
+ {
+  "id": "cb2_130",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "用于连接不同网络并选择数据传送路径的设备是（  ）",
+  "options": [
+   "交换机",
+   "集线器",
+   "路由器",
+   "网卡"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】路由器根据 IP 地址进行路由选择，连接局域网与广域网。"
+ },
+ {
+  "id": "cb2_131",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "调制解调器（Modem）的作用是（  ）",
+  "options": [
+   "放大网络信号",
+   "实现数字信号与模拟信号的相互转换",
+   "分配 IP 地址",
+   "存储上网数据"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】调制解调器把数字信号调制成模拟信号以便在线路上传输，接收时再解调。"
+ },
+ {
+  "id": "cb2_132",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "家庭通过宽带上网时，常用来进行信号转换的设备是（  ）",
+  "options": [
+   "调制解调器（光猫）",
+   "扫描仪",
+   "打印机",
+   "显卡"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】光猫/调制解调器实现信号转换，使用户能接入宽带网络。"
+ },
+ {
+  "id": "cb2_133",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列 IP 地址中合法的是（  ）",
+  "options": [
+   "202.96.128.68",
+   "300.1.1.1",
+   "192.168.1.256",
+   "1.2.3"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】IPv4 每段必须是 0~255 且共四段；300、256 超范围，1.2.3 只有三段。"
+ },
+ {
+  "id": "cb2_134",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "把域名转换为 IP 地址的系统称为（  ）",
+  "options": [
+   "文件传输系统",
+   "域名系统（DNS）",
+   "邮件系统",
+   "动态主机配置系统"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】DNS 负责完成域名到 IP 地址的解析。"
+ },
+ {
+  "id": "cb2_135",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "在浏览器中访问网站通常使用的协议是（  ）",
+  "options": [
+   "FTP",
+   "SMTP",
+   "HTTP 或 HTTPS",
+   "DNS"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】网页访问使用 HTTP，HTTPS 是在其基础上的加密版本。"
+ },
+ {
+  "id": "cb2_136",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列属于无线局域网技术的是（  ）",
+  "options": [
+   "FTP",
+   "DNS",
+   "HTTP",
+   "Wi-Fi"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Wi-Fi 基于无线标准实现局域网接入；FTP、DNS、HTTP 是网络协议。"
+ },
+ {
+  "id": "cb2_137",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "蓝牙技术主要用于（  ）",
+  "options": [
+   "远距离广域网通信",
+   "卫星通信",
+   "短距离无线连接设备",
+   "光纤主干传输"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】蓝牙用于几米范围内的设备间无线通信，如耳机与手机连接。"
+ },
+ {
+  "id": "cb2_138",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "衡量网络带宽的常用单位是（  ）",
+  "options": [
+   "字节",
+   "赫兹",
+   "像素",
+   "bps（比特每秒）"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】带宽表示单位时间内传输的数据位数，单位是 bps。"
+ },
+ {
+  "id": "cb2_139",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "在网络中 IP 地址的作用是（  ）",
+  "options": [
+   "唯一标识网络中的主机",
+   "标识网站名称",
+   "加密传输数据",
+   "查杀网络病毒"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】IP 地址用于在网络中定位和标识主机。"
+ },
+ {
+  "id": "cb2_140",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列设备中工作在网络层的是（  ）",
+  "options": [
+   "交换机",
+   "路由器",
+   "集线器",
+   "网卡"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】路由器工作在网络层，依据 IP 地址转发数据。"
+ },
+ {
+  "id": "cb2_141",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "集线器（Hub）的特点是（  ）",
+  "options": [
+   "按 MAC 地址精确转发",
+   "向所有端口广播转发收到的数据",
+   "进行路由选择",
+   "加密传输数据"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】集线器工作在物理层，收到数据会向所有端口广播。"
+ },
+ {
+  "id": "cb2_142",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "校园网内计算机要访问 Internet，通常需要通过（  ）",
+  "options": [
+   "交换机",
+   "集线器",
+   "声卡",
+   "网关（路由器）"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】网关/路由器连接内部网络与外部网络。"
+ },
+ {
+  "id": "cb2_143",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列哪一项不是网络协议（  ）",
+  "options": [
+   "Word",
+   "HTTP",
+   "FTP",
+   "TCP/IP"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Word 是文字处理软件，其余都是网络协议。"
+ },
+ {
+  "id": "cb2_144",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "网络拓扑结构是指（  ）",
+  "options": [
+   "网络的覆盖范围",
+   "使用的通信协议",
+   "网络中设备的连接布局形式",
+   "传输介质的材料"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】拓扑描述节点与链路的排列方式，如星型、总线型、环型。"
+ },
+ {
+  "id": "cb2_145",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "广域网（WAN）的特点是（  ）",
+  "options": [
+   "覆盖范围很小",
+   "只在一栋楼内使用",
+   "覆盖范围广，常借助公共通信网络",
+   "只能使用双绞线"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】WAN 跨越城市、国家，常借助电信等公共网络。"
+ },
+ {
+  "id": "cb2_146",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "在因特网中负责将数据包送到目的主机的主要设备是（  ）",
+  "options": [
+   "路由器",
+   "交换机",
+   "打印机",
+   "扫描仪"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】路由器负责路径选择和数据包转发。"
+ },
+ {
+  "id": "cb2_147",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "网址 http://www.example.com/index.html 中的 www.example.com 是（  ）",
+  "options": [
+   "协议",
+   "文件路径",
+   "端口号",
+   "域名"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】域名标识服务器；http 是协议，index.html 是路径。"
+ },
+ {
+  "id": "cb2_148",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "FTP 服务默认使用的端口号是（  ）",
+  "options": [
+   "80",
+   "21",
+   "25",
+   "53"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】FTP 控制连接默认端口为 21；HTTP 为 80，SMTP 为 25，DNS 为 53。"
+ },
+ {
+  "id": "cb2_149",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "下列行为中利用了网络进行信息交流的是（  ）",
+  "options": [
+   "用 Word 写文章",
+   "用 Excel 统计数据",
+   "用画图软件绘画",
+   "使用即时通讯软件与同学聊天"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】即时通讯是网络信息交流；其余是本地软件应用。"
+ },
+ {
+  "id": "cb2_150",
+  "category": "choice",
+  "subcategory": "计算机网络",
+  "stem": "计算机网络从逻辑功能上可分为（  ）",
+  "options": [
+   "硬件和软件",
+   "有线和无线",
+   "通信子网和资源子网",
+   "局域网和广域网"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】通信子网负责数据传输，资源子网负责数据处理与资源共享。"
+ },
+ {
+  "id": "cb2_151",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "信息安全的三要素（CIA）是指（  ）",
+  "options": [
+   "真实性、可靠性、可读性",
+   "保密性、完整性、可用性",
+   "快速性、准确性、美观性",
+   "共享性、传递性、时效性"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】保密性防止泄露，完整性防止篡改，可用性保证授权用户能正常使用。"
+ },
+ {
+  "id": "cb2_152",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "保证信息不被未授权者获取，体现的是信息的（  ）",
+  "options": [
+   "保密性",
+   "完整性",
+   "可用性",
+   "共享性"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】保密性确保信息只被授权者访问，防止信息泄露。"
+ },
+ {
+  "id": "cb2_153",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "保证信息不被篡改、保持原样，体现的是信息的（  ）",
+  "options": [
+   "完整性",
+   "保密性",
+   "可用性",
+   "传递性"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】完整性保证信息在存储传输中未被非法修改。"
+ },
+ {
+  "id": "cb2_154",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "授权用户在需要时能正常访问信息，体现的是信息的（  ）",
+  "options": [
+   "保密性",
+   "可用性",
+   "完整性",
+   "价值性"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】可用性保证系统和数据能被授权用户正常使用。"
+ },
+ {
+  "id": "cb2_155",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "计算机病毒本质上是一种（  ）",
+  "options": [
+   "生物病毒",
+   "硬件故障",
+   "人为编制的恶意程序",
+   "自然现象"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】计算机病毒是人为编制的、能自我复制并破坏系统的恶意程序。"
+ },
+ {
+  "id": "cb2_156",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "计算机病毒最主要的特征是（  ）",
+  "options": [
+   "美观性",
+   "共享性",
+   "时效性",
+   "传染性（能自我复制）"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】病毒能自我复制并传播，传染性是其最本质的特征。"
+ },
+ {
+  "id": "cb2_157",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列哪一项不是计算机病毒的典型特征（  ）",
+  "options": [
+   "传染性",
+   "潜伏性",
+   "自动修复系统漏洞",
+   "破坏性"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】病毒具有传染性、潜伏性、破坏性、隐蔽性等，不会自动修复漏洞。"
+ },
+ {
+  "id": "cb2_158",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "计算机病毒常见的传播途径是（  ）",
+  "options": [
+   "通过显示器辐射",
+   "通过键盘敲击",
+   "通过电源波动",
+   "通过 U 盘、网络下载和邮件附件"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】病毒常借助移动存储、网络下载、邮件附件等途径传播。"
+ },
+ {
+  "id": "cb2_159",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "专门用于查杀计算机病毒的软件是（  ）",
+  "options": [
+   "杀毒软件",
+   "浏览器",
+   "编译程序",
+   "数据库管理系统"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】杀毒软件可检测并清除病毒，需要定期更新病毒库。"
+ },
+ {
+  "id": "cb2_160",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "为了有效防范新病毒，杀毒软件应当（  ）",
+  "options": [
+   "从不更新",
+   "定期更新病毒库",
+   "安装一次即可永久有效",
+   "随意关闭防护"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】新病毒不断出现，只有更新病毒库才能识别并查杀。"
+ },
+ {
+  "id": "cb2_161",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "“特洛伊木马”的主要特点是（  ）",
+  "options": [
+   "自我复制感染其他文件",
+   "伪装成正常程序，暗中窃取信息或控制计算机",
+   "专门破坏硬件",
+   "只能感染 U 盘"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】木马伪装诱骗用户运行，秘密执行恶意功能，通常不自我复制。"
+ },
+ {
+  "id": "cb2_162",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "木马与病毒的主要区别之一是（  ）",
+  "options": [
+   "木马一定是硬件",
+   "病毒不会危害系统",
+   "木马无法被查杀",
+   "木马通常不自我复制，靠伪装诱骗安装"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】病毒能自我复制感染，木马靠伪装诱导安装、一般不主动复制。"
+ },
+ {
+  "id": "cb2_163",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "“蠕虫”的主要特点是（  ）",
+  "options": [
+   "能通过网络自我传播并消耗系统资源",
+   "只感染 Word 文档",
+   "只能在单机运行",
+   "完全不联网"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】蠕虫可独立通过网络自我复制传播，常造成网络拥塞。"
+ },
+ {
+  "id": "cb2_164",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "HTTPS与HTTP相比，主要增加了（  ）",
+  "options": [
+   "加密传输",
+   "提高分辨率",
+   "增大带宽",
+   "减少延迟"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】HTTPS在HTTP基础上加入SSL/TLS加密，保证传输安全；默认端口443。"
+ },
+ {
+  "id": "cb2_165",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "防火墙通常部署在（  ）",
+  "options": [
+   "CPU 与内存之间",
+   "键盘与主机之间",
+   "内部网络与外部网络之间",
+   "显示器与显卡之间"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】防火墙位于内网与外网的边界，控制内外网之间的访问。"
+ },
+ {
+  "id": "cb2_166",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列行为中，属于信息泄露的是（  ）",
+  "options": [
+   "定期备份数据",
+   "随意丢弃含个人信息的快递单",
+   "设置强密码",
+   "安装杀毒软件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】快递单含姓名电话地址，随意丢弃可能被他人获取造成信息泄露。"
+ },
+ {
+  "id": "cb2_167",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "加密前的原始数据称为（  ）",
+  "options": [
+   "密文",
+   "密钥",
+   "口令",
+   "明文"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】明文经过加密变成密文，解密后还原为明文。"
+ },
+ {
+  "id": "cb2_168",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "加密后不可直接读懂的数据称为（  ）",
+  "options": [
+   "明文",
+   "密文",
+   "密钥",
+   "密码"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】明文加密后成为密文，只有解密后才能恢复可读。"
+ },
+ {
+  "id": "cb2_169",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "在加密过程中控制加密和解密的关键信息称为（  ）",
+  "options": [
+   "文件名",
+   "扩展名",
+   "网址",
+   "密钥"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】密钥是加解密算法的关键参数，必须妥善保管。"
+ },
+ {
+  "id": "cb2_170",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "对称加密的特点是（  ）",
+  "options": [
+   "使用公钥和私钥两把密钥",
+   "完全不需要密钥",
+   "加密和解密使用同一把密钥",
+   "只能加密不能解密"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】对称加密速度快，但密钥的分发和管理较困难。"
+ },
+ {
+  "id": "cb2_171",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "非对称加密使用（  ）",
+  "options": [
+   "同一把密钥",
+   "公钥和私钥组成的一对密钥",
+   "没有密钥",
+   "只用一组密码"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】公钥公开、私钥保密，解决了对称加密中密钥分发的难题。"
+ },
+ {
+  "id": "cb2_172",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "关于公钥和私钥，下列说法正确的是（  ）",
+  "options": [
+   "公钥可以公开，私钥必须保密",
+   "两者都可以公开",
+   "两者都必须保密",
+   "公钥必须保密，私钥可以公开"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】公钥用于加密或验签可公开，私钥用于解密或签名必须保密。"
+ },
+ {
+  "id": "cb2_173",
+  "category": "choice",
+  "subcategory": "计算机组成",
+  "stem": "二进制数 1011 转换为十进制数是（  ）",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】1011₂ = 1×8+0×4+1×2+1×1 = 11。"
+ },
+ {
+  "id": "cb2_174",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列密码中相对最安全的是（  ）",
+  "options": [
+   "123456",
+   "Xy7#kP2@q",
+   "password",
+   "20080101"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】强密码应足够长，并包含大小写字母、数字和符号，避免纯数字与常见单词。"
+ },
+ {
+  "id": "cb2_175",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "为账户设置密码，下列做法正确的是（  ）",
+  "options": [
+   "所有账户都用同一个密码",
+   "用生日作为密码",
+   "不同账户使用不同密码并定期更换",
+   "把密码告诉他人"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】一码多用和简单密码风险高，应区分账户并定期更换。"
+ },
+ {
+  "id": "cb2_176",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "身份认证的主要目的是（  ）",
+  "options": [
+   "加快系统运行速度",
+   "查杀病毒",
+   "美化操作界面",
+   "确认用户的真实身份"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】身份认证通过口令、指纹等验证用户身份，是访问控制的基础。"
+ },
+ {
+  "id": "cb2_177",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列属于身份认证方式的是（  ）",
+  "options": [
+   "调节显示器亮度",
+   "设置字体",
+   "指纹识别",
+   "调节音量"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】指纹、口令、验证码、人脸识别等都可以用于身份认证。"
+ },
+ {
+  "id": "cb2_178",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "双因素认证是指（  ）",
+  "options": [
+   "连续输入两次相同密码",
+   "使用两个浏览器",
+   "安装两个杀毒软件",
+   "结合两种不同的凭据来验证身份"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】例如“密码 + 短信验证码”，安全性高于单一密码。"
+ },
+ {
+  "id": "cb2_179",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "“钓鱼网站”通常是指（  ）",
+  "options": [
+   "伪装成正规网站以骗取账号和密码的网站",
+   "专门查杀病毒的网站",
+   "政府官方网站",
+   "大型搜索引擎"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】钓鱼网站仿冒真实站点诱导用户输入敏感信息，应注意核对网址。"
+ },
+ {
+  "id": "cb2_180",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "收到“中奖”短信并要求先汇款，正确的做法是（  ）",
+  "options": [
+   "立即按要求汇款",
+   "提高警惕，不轻信、不汇款",
+   "提供银行卡密码",
+   "转发给所有好友"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】这是常见诈骗，切勿轻信、转账或泄露个人信息。"
+ },
+ {
+  "id": "cb2_181",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "保护个人隐私，下列做法正确的是（  ）",
+  "options": [
+   "随意晒出身份证照片",
+   "不在网上随意公开家庭住址和电话",
+   "公开自己的详细行程",
+   "把住址告诉陌生网友"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】随意公开个人信息容易被滥用，应增强隐私保护意识。"
+ },
+ {
+  "id": "cb2_182",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "数据备份的主要作用是（  ）",
+  "options": [
+   "加快系统运行",
+   "查杀病毒",
+   "防止突然断电",
+   "在数据丢失后可以恢复"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】定期备份能在误删、病毒破坏或故障后恢复重要数据。"
+ },
+ {
+  "id": "cb2_183",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "给操作系统安装“补丁”的主要目的是（  ）",
+  "options": [
+   "修复已知的安全漏洞",
+   "增大系统体积",
+   "更换界面风格",
+   "删除无用文件"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】补丁用于修复漏洞、减少被攻击的风险。"
+ },
+ {
+  "id": "cb2_184",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "黑客（Hacker）通常是指（  ）",
+  "options": [
+   "计算机维修工人",
+   "软件销售人员",
+   "利用技术手段非法入侵或攻击计算机系统的人",
+   "网页设计人员"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】恶意黑客未经授权入侵系统，危害信息安全。"
+ },
+ {
+  "id": "cb2_185",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "拒绝服务攻击（DoS）的目的是（  ）",
+  "options": [
+   "窃取密码本",
+   "美化网页",
+   "使目标系统无法为正常用户提供服务",
+   "提高网速"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】DoS 通过大量请求耗尽目标资源，使合法用户无法获得服务。"
+ },
+ {
+  "id": "cb2_186",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "防范 U 盘病毒，正确的做法是（  ）",
+  "options": [
+   "先查杀病毒再打开，并禁用自动播放",
+   "插入后直接双击打开",
+   "关闭杀毒软件再使用",
+   "把 U 盘借给所有人使用"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】U 盘是病毒传播的重要途径，应先查杀并关闭自动运行功能。"
+ },
+ {
+  "id": "cb2_187",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "打开陌生邮件附件前，应当（  ）",
+  "options": [
+   "直接双击打开",
+   "转发给别人先看",
+   "先关闭杀毒软件",
+   "先确认来源并用杀毒软件扫描"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】邮件附件常携带病毒，需谨慎确认来源并扫描后再打开。"
+ },
+ {
+  "id": "cb2_188",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "从网上下载软件时，较安全的做法是（  ）",
+  "options": [
+   "从不明网站随意下载",
+   "从官方或可信站点下载并进行查杀",
+   "关闭杀毒软件后再下载",
+   "下载后不检查直接运行"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】选择正规来源并配合杀毒扫描，可显著降低感染风险。"
+ },
+ {
+  "id": "cb2_189",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "信息安全中的“访问控制”是指（  ）",
+  "options": [
+   "控制室内温度",
+   "限制网络带宽",
+   "管理字体显示",
+   "限制用户只能访问其被授权的资源"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】访问控制确保只有授权用户在授权范围内访问资源。"
+ },
+ {
+  "id": "cb2_190",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "使用公共 Wi-Fi 时，下列做法较安全的是（  ）",
+  "options": [
+   "随意登录网上银行",
+   "输入密码后选择保存",
+   "避免进行网银等敏感操作",
+   "向周围人共享文件"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】公共网络安全性低，敏感操作应尽量避开或使用加密通道。"
+ },
+ {
+  "id": "cb2_191",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列密码中，安全性相对最高的是（  ）",
+  "options": [
+   "123456",
+   "abc123",
+   "P@ssw0rd2026!",
+   "生日数字"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】强密码应包含大小写字母、数字和特殊符号且长度足够，P@ssw0rd2026!最符合。"
+ },
+ {
+  "id": "cb2_192",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列行为中可能导致账号被盗的是（  ）",
+  "options": [
+   "点击来历不明的链接并输入密码",
+   "从官方网站登录",
+   "开启双因素认证",
+   "定期修改密码"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】钓鱼链接常骗取账号密码，是常见的盗号手段。"
+ },
+ {
+  "id": "cb2_193",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "计算机感染病毒后可能出现的现象是（  ）",
+  "options": [
+   "系统运行异常缓慢、文件被破坏",
+   "显示器亮度自动变高",
+   "键盘温度升高",
+   "鼠标变重"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】病毒常导致运行变慢、频繁弹窗、文件损坏等异常。"
+ },
+ {
+  "id": "cb2_194",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "防火墙能否查杀所有计算机病毒（  ）",
+  "options": [
+   "能，功能十分全面",
+   "不能，它主要控制网络访问",
+   "只能查杀木马",
+   "可以完全替代杀毒软件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】防火墙与杀毒软件功能不同，需配合使用。"
+ },
+ {
+  "id": "cb2_195",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "设置密码时，下列做法不安全的是（  ）",
+  "options": [
+   "使用大小写字母数字符号组合",
+   "保证足够长度",
+   "使用 abc123 这类简单密码",
+   "定期更换密码"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】简单连续的字符容易被破解，应使用足够复杂的强密码。"
+ },
+ {
+  "id": "cb2_196",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在Windows文件管理中，选中多个连续文件可按住（  ）键。",
+  "options": [
+   "Ctrl",
+   "Shift",
+   "Alt",
+   "Tab"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Shift用于选择连续多个文件；Ctrl用于选择不连续的多个文件。"
+ },
+ {
+  "id": "cb2_197",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "为防止信息被窃取，传输敏感数据时应（  ）",
+  "options": [
+   "用明文直接发送",
+   "用普通明信片传递",
+   "使用加密通道（如 HTTPS）",
+   "随意群发给多人"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】加密通道能防止数据在传输中被窃听或篡改。"
+ },
+ {
+  "id": "cb2_198",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "“社会工程学”攻击通常是指（  ）",
+  "options": [
+   "编写复杂的程序",
+   "直接破坏硬件",
+   "格式化硬盘",
+   "通过欺骗手段诱导用户泄露信息"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】社会工程学利用人的信任或疏忽骗取信息，如冒充客服。"
+ },
+ {
+  "id": "cb2_199",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列关于信息安全的说法正确的是（  ）",
+  "options": [
+   "需要技术、管理和法律共同保障",
+   "装了杀毒软件就绝对安全",
+   "安全与用户行为无关",
+   "加密能解决所有问题"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】信息安全是系统工程，需要技术、制度、法律和用户意识相结合。"
+ },
+ {
+  "id": "cb2_200",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "发现计算机感染病毒后，首先应采取的措施是（  ）",
+  "options": [
+   "继续正常使用",
+   "断开网络并用杀毒软件查杀",
+   "立即格式化所有硬盘",
+   "重装所有软件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】先断网防止扩散，再查杀修复，必要时备份数据后重装系统。"
+ },
+ {
+  "id": "cb2_201",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "操作系统属于（  ）",
+  "options": [
+   "应用软件",
+   "系统软件",
+   "工具软件",
+   "游戏软件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】操作系统管理软硬件资源，是系统软件的核心。"
+ },
+ {
+  "id": "cb2_202",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列属于操作系统的是（  ）",
+  "options": [
+   "Word",
+   "Excel",
+   "Photoshop",
+   "Windows"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Windows 是操作系统；Word、Excel、Photoshop 是应用软件。"
+ },
+ {
+  "id": "cb2_203",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列哪一项不是操作系统（  ）",
+  "options": [
+   "WPS",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】WPS 是办公软件；Linux、macOS、Android 都是操作系统。"
+ },
+ {
+  "id": "cb2_204",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在Windows中，用于查看计算机硬件配置的命令或工具是（  ）",
+  "options": [
+   "设备管理器",
+   "画图",
+   "记事本",
+   "计算器"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】设备管理器可查看和管理硬件设备及其驱动；其余为应用工具。"
+ },
+ {
+  "id": "cb2_205",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "电子商务系统中，用户在网上支付主要依赖的信息安全技术是（  ）",
+  "options": [
+   "加密与认证",
+   "图形绘制",
+   "语音合成",
+   "数据压缩"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】网上支付依赖加密（如SSL/TLS）保证传输安全，并用数字证书/认证确认身份。"
+ },
+ {
+  "id": "cb2_206",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "智能手机常用的操作系统是（  ）",
+  "options": [
+   "Android（安卓）",
+   "Windows",
+   "DOS",
+   "Unix"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】安卓和 iOS 是主流的手机操作系统。"
+ },
+ {
+  "id": "cb2_207",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "文件扩展名的主要作用是（  ）",
+  "options": [
+   "增大文件体积",
+   "加密文件内容",
+   "加快下载速度",
+   "标识文件类型并关联打开程序"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】扩展名如 .docx、.jpg 帮助系统识别文件类型并选择相应程序打开。"
+ },
+ {
+  "id": "cb2_208",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列文件扩展名中，表示纯文本文件的是（  ）",
+  "options": [
+   ".jpg",
+   ".txt",
+   ".mp3",
+   ".exe"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】.txt 是纯文本文件；.jpg 是图像，.mp3 是音频，.exe 是可执行文件。"
+ },
+ {
+  "id": "cb2_209",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列文件扩展名中，表示图像文件的是（  ）",
+  "options": [
+   ".docx",
+   ".xlsx",
+   ".mp4",
+   ".jpg"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】.jpg、.png 是图像格式；.docx 是文档，.xlsx 是表格，.mp4 是视频。"
+ },
+ {
+  "id": "cb2_210",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "扩展名为 .xlsx 的文件通常用哪个软件打开（  ）",
+  "options": [
+   "Word",
+   "PowerPoint",
+   "Excel",
+   "记事本"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】.xlsx 是 Excel 工作簿格式，通常用 Excel 打开。"
+ },
+ {
+  "id": "cb2_211",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "扩展名为 .docx 的文件通常是（  ）",
+  "options": [
+   "电子表格",
+   "Word 文档",
+   "演示文稿",
+   "图像文件"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】.docx 是 Word 文字处理文档的默认格式。"
+ },
+ {
+  "id": "cb2_212",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "扩展名为 .pptx 的文件通常是（  ）",
+  "options": [
+   "演示文稿（PowerPoint）",
+   "声音文件",
+   "文本文档",
+   "压缩文件"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】.pptx 是 PowerPoint 演示文稿的默认格式。"
+ },
+ {
+  "id": "cb2_213",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列文件扩展名中，表示音频文件的是（  ）",
+  "options": [
+   ".mp3",
+   ".jpg",
+   ".docx",
+   ".xlsx"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】.mp3 是音频格式；.jpg 是图像，.docx 是文档，.xlsx 是表格。"
+ },
+ {
+  "id": "cb2_214",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Windows 中，临时存放复制或剪切内容的区域是（  ）",
+  "options": [
+   "回收站",
+   "剪贴板",
+   "收藏夹",
+   "缓存区"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】剪贴板暂存复制或剪切的数据，供粘贴时使用。"
+ },
+ {
+  "id": "cb2_215",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Windows 中，普通删除的文件通常先放入（  ）",
+  "options": [
+   "剪贴板",
+   "我的文档",
+   "回收站",
+   "桌面"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】普通删除先进入回收站，必要时可还原；按 Shift+Delete 则是彻底删除。"
+ },
+ {
+  "id": "cb2_216",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "快捷键 Ctrl+C 的作用是（  ）",
+  "options": [
+   "粘贴",
+   "剪切",
+   "撤销",
+   "复制"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Ctrl+C 是复制，Ctrl+V 是粘贴，Ctrl+X 是剪切，Ctrl+Z 是撤销。"
+ },
+ {
+  "id": "cb2_217",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "快捷键 Ctrl+V 的作用是（  ）",
+  "options": [
+   "复制",
+   "保存",
+   "粘贴",
+   "全选"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】Ctrl+V 把剪贴板中的内容粘贴到当前位置。"
+ },
+ {
+  "id": "cb2_218",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "快捷键 Ctrl+Z 的作用是（  ）",
+  "options": [
+   "保存文件",
+   "打印文件",
+   "关闭窗口",
+   "撤销上一步操作"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Ctrl+Z 撤销上一步操作，Ctrl+Y 通常可重做。"
+ },
+ {
+  "id": "cb2_219",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "快捷键 Ctrl+S 的作用是（  ）",
+  "options": [
+   "保存文件",
+   "搜索文件",
+   "剪切内容",
+   "关闭窗口"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】Ctrl+S 用于保存当前正在编辑的文件。"
+ },
+ {
+  "id": "cb2_220",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在文件管理中，文件夹通常采用的结构是（  ）",
+  "options": [
+   "线性结构",
+   "树形（层次）结构",
+   "网状结构",
+   "环形结构"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】文件夹可以层层嵌套，形成树形目录结构，便于分类管理。"
+ },
+ {
+  "id": "cb2_221",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "文件路径中，从根目录开始完整描述位置的路径称为（  ）",
+  "options": [
+   "相对路径",
+   "绝对路径",
+   "短路径",
+   "网络路径"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】绝对路径从根目录写起；相对路径相对于当前目录。"
+ },
+ {
+  "id": "cb2_222",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列文件名中，在 Windows 中合法的是（  ）",
+  "options": [
+   "a/b.txt",
+   "c:d.doc",
+   "e?f.txt",
+   "我的作业_01.docx"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Windows 文件名不能包含 \\ / : * ? \" < > | 等字符。"
+ },
+ {
+  "id": "cb2_223",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列字符中，不能出现在 Windows 文件名中的是（  ）",
+  "options": [
+   "?",
+   "空格",
+   "下划线",
+   "汉字"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】文件名中不能包含 \\ / : * ? \" < > | 等字符，空格、下划线、汉字可以使用。"
+ },
+ {
+  "id": "cb2_224",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "文件的“只读”属性表示（  ）",
+  "options": [
+   "文件被隐藏",
+   "文件已加密",
+   "只能读取，不能随意修改保存",
+   "文件被压缩"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】只读属性可防止文件被误改；是否显示则由隐藏属性控制。"
+ },
+ {
+  "id": "cb2_225",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Windows 中，用于浏览和管理文件、文件夹的工具是（  ）",
+  "options": [
+   "任务管理器",
+   "计算器",
+   "文件资源管理器",
+   "画图程序"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】文件资源管理器用于浏览、组织和管理文件。"
+ },
+ {
+  "id": "cb2_226",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "任务管理器不能完成的操作是（  ）",
+  "options": [
+   "编辑 Word 文档",
+   "查看正在运行的程序",
+   "结束无响应的进程",
+   "查看系统性能"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】任务管理器用于管理进程和查看性能，不能编辑文档。"
+ },
+ {
+  "id": "cb2_227",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "安装软件时，下列做法正确的是（  ）",
+  "options": [
+   "随意运行来历不明的安装包",
+   "关闭杀毒软件后再安装",
+   "只从弹窗广告下载",
+   "从官方渠道获取并按提示安装"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】选择官方渠道并配合安全扫描，能降低安装恶意软件的风险。"
+ },
+ {
+  "id": "cb2_228",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "卸载软件的正确方式是（  ）",
+  "options": [
+   "只删除桌面快捷方式",
+   "通过系统“设置/控制面板”的卸载功能或软件自带卸载程序",
+   "直接删除软件文件夹即可",
+   "重启电脑会自动卸载"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】正规卸载能清理关联文件和系统设置，避免残留。"
+ },
+ {
+  "id": "cb2_229",
+  "category": "choice",
+  "subcategory": "信息安全",
+  "stem": "下列行为中，符合信息社会责任的是（  ）",
+  "options": [
+   "转发未经核实的谣言",
+   "盗版软件随意安装使用",
+   "引用他人作品注明出处",
+   "窃取他人账号密码"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】引用注明出处是尊重知识产权的表现，符合信息社会责任。"
+ },
+ {
+  "id": "cb2_230",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "开源软件的特点是（  ）",
+  "options": [
+   "必须付费才能使用",
+   "绝对不能修改",
+   "源代码公开，可自由使用和修改",
+   "只能在特定电脑上使用"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】开源软件的源代码开放，如 Linux、Firefox，允许使用与改进。"
+ },
+ {
+  "id": "cb2_231",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列软件中属于文字处理软件的是（  ）",
+  "options": [
+   "Excel",
+   "Word",
+   "PowerPoint",
+   "画图程序"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】Word 用于文字处理；Excel 处理表格，PowerPoint 制作演示文稿。"
+ },
+ {
+  "id": "cb2_232",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Word 中，设置字体、字号通常在（  ）",
+  "options": [
+   "“开始”选项卡的字体组",
+   "“视图”选项卡",
+   "“审阅”选项卡",
+   "“插入”选项卡"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】字体、字号等基本格式设置在“开始”选项卡的字体组中。"
+ },
+ {
+  "id": "cb2_233",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Word 中，设置段落对齐方式应使用（  ）",
+  "options": [
+   "“开始”选项卡的段落组",
+   "“插入”选项卡",
+   "“设计”选项卡",
+   "“引用”选项卡"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】对齐方式、缩进和行距在“开始”选项卡的段落组中设置。"
+ },
+ {
+  "id": "cb2_234",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Excel 中，存放数据的基本单位是（  ）",
+  "options": [
+   "工作表",
+   "单元格",
+   "工作簿",
+   "文本框"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】单元格是 Excel 存储数据的基本单位，由所在的行和列确定位置。"
+ },
+ {
+  "id": "cb2_235",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "Excel 中单元格地址“A1”表示（  ）",
+  "options": [
+   "第 1 列第 A 行",
+   "一个名为 A1 的文件",
+   "第 A 列第 1 行的单元格",
+   "一个固定公式"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】单元格地址由列标和行号组成，A1 即 A 列第 1 行。"
+ },
+ {
+  "id": "cb2_236",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "Excel 中用于求和的函数是（  ）",
+  "options": [
+   "COUNT",
+   "AVERAGE",
+   "MAX",
+   "SUM"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】SUM 求和，AVERAGE 求平均值，COUNT 计数，MAX 求最大值。"
+ },
+ {
+  "id": "cb2_237",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "Excel 中用于求平均值的函数是（  ）",
+  "options": [
+   "SUM",
+   "COUNT",
+   "AVERAGE",
+   "MIN"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】AVERAGE 计算一组数值的平均值。"
+ },
+ {
+  "id": "cb2_238",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Excel 中输入公式时应以什么符号开头（  ）",
+  "options": [
+   "#",
+   "$",
+   "@",
+   "="
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】Excel 公式以等号开头，例如 =SUM(A1:A10)。"
+ },
+ {
+  "id": "cb2_239",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 PowerPoint 中，用于编辑单张幻灯片内容的区域是（  ）",
+  "options": [
+   "幻灯片编辑区",
+   "备注页",
+   "幻灯片母版",
+   "大纲视图"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】幻灯片编辑区用于设计和编辑当前这张幻灯片的内容。"
+ },
+ {
+  "id": "cb2_240",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 PowerPoint 中设置幻灯片切换效果使用（  ）",
+  "options": [
+   "“插入”选项卡",
+   "“切换”选项卡",
+   "“设计”选项卡",
+   "“审阅”选项卡"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】切换效果在“切换”选项卡设置；对象动画在“动画”选项卡设置。"
+ },
+ {
+  "id": "cb2_241",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列软件中属于演示文稿软件的是（  ）",
+  "options": [
+   "Word",
+   "PowerPoint",
+   "Excel",
+   "记事本"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】PowerPoint（WPS 演示）用于制作演示文稿。"
+ },
+ {
+  "id": "cb2_242",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "在 Windows 中查找文件，常用的方法是（  ）",
+  "options": [
+   "打开任务管理器",
+   "使用画图程序",
+   "使用计算器",
+   "使用资源管理器的搜索框"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】资源管理器搜索框可以按文件名、类型等条件查找文件。"
+ },
+ {
+  "id": "cb2_243",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "计算机中驱动程序的作用是（  ）",
+  "options": [
+   "让操作系统能够控制硬件设备",
+   "查杀病毒",
+   "播放音乐",
+   "编辑文档"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】驱动程序是硬件与操作系统之间的接口，缺少驱动设备可能无法工作。"
+ },
+ {
+  "id": "cb2_244",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列文件系统常用于 Windows 的是（  ）",
+  "options": [
+   "ext4",
+   "APFS",
+   "NTFS",
+   "HFS+"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】NTFS 是 Windows 常用文件系统；ext4 多用于 Linux，APFS 用于 macOS。"
+ },
+ {
+  "id": "cb2_245",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "文件压缩的主要目的是（  ）",
+  "options": [
+   "加密文件内容",
+   "删除文件",
+   "减小文件体积，便于存储和传输",
+   "改变文件类型"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】压缩可减小文件占用的空间，常见格式有 ZIP、RAR。"
+ },
+ {
+  "id": "cb2_246",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列属于压缩文件格式的是（  ）",
+  "options": [
+   ".zip",
+   ".docx",
+   ".jpg",
+   ".mp3"
+  ],
+  "answer": 0,
+  "explanation": "【答案】A\n【解析】.zip、.rar 是常见压缩格式；.docx、.jpg、.mp3 分别是文档、图像、音频。"
+ },
+ {
+  "id": "cb2_247",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "多任务操作系统中的“多任务”是指（  ）",
+  "options": [
+   "只能运行一个程序",
+   "只能打开一个窗口",
+   "只能有一个用户",
+   "可以同时运行多个程序"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】多任务允许多个程序并发运行，例如边听音乐边编辑文档。"
+ },
+ {
+  "id": "cb2_248",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "下列行为中不利于保护文件安全的是（  ）",
+  "options": [
+   "定期备份重要文件",
+   "从不备份重要文件",
+   "设置强密码",
+   "及时更新系统"
+  ],
+  "answer": 1,
+  "explanation": "【答案】B\n【解析】不备份会使文件在丢失或损坏后无法恢复，风险很高。"
+ },
+ {
+  "id": "cb2_249",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "云盘的主要功能是（  ）",
+  "options": [
+   "查杀病毒",
+   "编辑图片",
+   "播放视频",
+   "在网络上存储文件"
+  ],
+  "answer": 3,
+  "explanation": "【答案】D\n【解析】云盘把文件存放在网络服务器上，可跨设备访问和共享。"
+ },
+ {
+  "id": "cb2_250",
+  "category": "choice",
+  "subcategory": "软件与操作系统",
+  "stem": "关于软件安装，下列说法正确的是（  ）",
+  "options": [
+   "任何弹窗的“允许”都点击",
+   "不看权限提示直接安装",
+   "安装前应先了解软件来源和权限需求",
+   "安装后从不更新"
+  ],
+  "answer": 2,
+  "explanation": "【答案】C\n【解析】安装前应确认来源可靠、权限合理，并及时更新以保障系统安全。"
+ }
+]

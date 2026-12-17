@@ -272,8 +272,8 @@ function catOf(q){
  const sc=q.subcategory||'';
  if(sc==='综合分析题')return 'analysis';
  if(sc==='WPS表格'||sc==='Access数据库')return 'office';
- if((q.id||'').startsWith('cp_'))return 'choice_python';
- if((q.id||'').startsWith('cb_'))return 'choice_basic';
+ if(/^cp2?_/.test(q.id||''))return 'choice_python';
+ if(/^cb2?_/.test(q.id||''))return 'choice_basic';
  return 'choice';
 }
 function catName(c){const x=CATS.find(a=>a[0]===c);return x?x[1]:c}

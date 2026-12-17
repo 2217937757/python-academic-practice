@@ -243,41 +243,11 @@ textarea.editor.lg{font-size:17px}
 .load-error b{display:block;font-size:1rem;margin-bottom:8px}
 .load-error p{color:var(--muted);font-size:.82rem;margin-bottom:14px;line-height:1.7}
 .load-error button{padding:11px 24px;border-radius:11px;border:none;background:var(--primary);color:#fff;font-weight:700}
-/* 安装引导增强 */
-.inapp-banner{display:none;position:fixed;top:0;left:0;right:0;z-index:70;
- background:linear-gradient(120deg,#b91c1c,#dc2626);color:#fff;padding:12px 14px;
- font-size:.86rem;line-height:1.6;box-shadow:0 6px 20px rgba(185,28,28,.4)}
-.inapp-banner.show{display:block}
-.inapp-banner b{display:block;font-size:.95rem;margin-bottom:4px}
-.inapp-banner .ib-close{position:absolute;top:8px;right:12px;background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:8px;padding:3px 10px;font-size:.75rem}
-.guide-step{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
-.guide-step:last-child{border-bottom:none}
-.guide-step .gs-num{flex:0 0 26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--primary);color:#fff;font-weight:800;font-size:.82rem}
-.guide-step .gs-txt{flex:1;font-size:.86rem;line-height:1.6}
-.guide-step .gs-txt b{color:var(--primary)}
-.copy-url{display:flex;gap:8px;margin-top:12px}
-.copy-url input{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);font-size:.78rem;color:var(--muted)}
-.copy-url button{padding:10px 14px;border-radius:9px;border:none;background:var(--primary);color:#fff;font-weight:700;white-space:nowrap;font-size:.82rem}
-.guide-warn{background:#fef3c7;border:1px solid #fbbf24;border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.6;color:#92400e;margin-bottom:10px}
-[data-theme="dark"] .guide-warn{background:#3a2f14;color:#fde68a}
-/* 安装引导 */
+
 .install-guide{background:var(--bg);border-radius:11px;padding:12px 14px;margin-bottom:10px;font-size:.84rem;line-height:1.8}
 .install-guide b{color:var(--primary)}
 .install-guide .step{display:block;padding-left:4px}
 .install-nav{background:#0d9488;color:#fff;border-color:#0d9488}
-/* PWA */
-.install-bar{display:none;position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:40;
- background:linear-gradient(120deg,#0f766e,#0d9488);color:#fff;border-radius:14px;padding:11px 14px;
- align-items:center;gap:10px;box-shadow:0 8px 24px rgba(15,118,110,.4)}
-.install-bar.show{display:flex}
-.install-bar b{flex:1;font-size:.86rem}
-.install-bar button{padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.18);color:#fff;font-size:.8rem}
-.install-bar button.install{background:#fff;color:#0f766e;border-color:#fff;font-weight:700}
-.offline-tip{display:none;position:fixed;top:0;left:0;right:0;z-index:60;background:#dc2626;color:#fff;text-align:center;padding:6px;font-size:.8rem}
-.offline-tip.show{display:block}
-.data-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.data-row button{flex:1;min-width:110px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:.82rem}
-@media(min-width:861px){.install-bar{left:auto;right:20px;bottom:20px;width:400px}}
 /* 增强 */
 .enh-btn{padding:9px 11px;font-size:.8rem}
 .enh-btn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
@@ -319,11 +289,6 @@ textarea.editor.lg{font-size:17px}
 </head>
 <body>
 
-<div class="inapp-banner" id="inappBanner">
- <button class="ib-close" id="inappClose">✕</button>
- <b>⚠️ 请在浏览器中打开以安装 App</b>
- 当前在微信/QQ 内置浏览器中，无法安装到桌面。点击右上角「···」→「在浏览器中打开」。
-</div>
 <div class="offline-tip" id="offlineTip">⚠️ 当前离线，数据保存在本机，题库可正常使用</div>
 
 <header class="topbar">
@@ -352,7 +317,6 @@ textarea.editor.lg{font-size:17px}
     <button class="chip-btn enh-btn" id="historyBtn">📈 考试记录</button>
     <button class="chip-btn enh-btn" id="kbBtn">📚 知识库</button>
     <button class="chip-btn enh-btn" id="dataBtn">💾 数据</button>
-    <button class="chip-btn install-nav" id="installNavBtn">📱 安装</button>
   </div>
   <div class="exam-bar hidden" id="examBar">
     <span class="eb-t" id="examTimer">00:00</span>
@@ -374,12 +338,6 @@ textarea.editor.lg{font-size:17px}
     <div class="body" id="solutionBody"></div>
   </details>
 </main>
-
-<div class="install-bar" id="installBar">
- <b>📱 添加到主屏幕</b>
- <button id="installBtn" class="install">安装</button>
- <button id="installClose">关闭</button>
-</div>
 
 <div class="bottombar">
   <button id="prevBtn" title="上一题">← 上题</button>
@@ -415,14 +373,6 @@ textarea.editor.lg{font-size:17px}
  <h2>📈 考试记录</h2><p class="sub">最近 20 次模拟考试成绩与趋势（保存在本机浏览器）</p>
  <div class="trend" id="scoreTrend"></div><div class="enh-list" id="historyList"></div>
  <button class="cancel" id="historyClear">清空考试记录</button><button class="cancel" id="historyClose">关闭</button>
-</div></div>
-<!-- 安装引导 -->
-<div class="mask" id="installGuide"><div class="panel">
- <h2>📱 安装到桌面</h2>
- <p class="sub">安装后可全屏使用、离线刷题，和普通 App 一样</p>
- <div class="install-guide" id="installGuideBody"></div>
- <button class="go" id="installTryBtn" style="display:none">立即安装</button>
- <button class="cancel" id="installGuideClose">知道了</button>
 </div></div>
 
 <!-- 数据管理 -->
@@ -531,16 +481,36 @@ function 显示加载错误(msg){
  el.innerHTML=`<div class="load-error"><b>⚠️ 题库加载失败</b><p>${esc(msg||'网络不稳定或题库文件暂时无法访问')}<br>请检查网络后重试；如果已装成 App，可稍后再试（题库会自动缓存）。</p><button onclick="location.reload()">🔄 重新加载</button></div>`;
 }
 async function fetchWithTimeout(url,ms){
+ // APK 内：直接从 assets 读取，避免 file:// 下 fetch 被 CORS 拦截
+ if(nativeStore&&nativeStore.loadAsset){
+   const txt=nativeStore.loadAsset(url);
+   if(txt)return JSON.parse(txt);
+ }
  const ctl=new AbortController();
  const t=setTimeout(()=>ctl.abort(),ms);
  try{const r=await fetch(url,{signal:ctl.signal,cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}
  finally{clearTimeout(t)}
 }
+// 原生持久化桥接：APK 内使用应用私有存储，避免浏览器缓存清空导致数据丢失
+const nativeStore = (window.XuetongNative && window.XuetongNative.isNative) ? window.XuetongNative : null;
+function 原生读(key){
+ if(nativeStore){try{return nativeStore.load(key)}catch(e){return null}}
+ return localStorage.getItem(key);
+}
+function 原生写(key,val){
+ if(nativeStore){try{nativeStore.save(key,val);return}catch(e){}}
+ localStorage.setItem(key,val);
+}
+function 原生删(key){
+ if(nativeStore){try{nativeStore.remove(key);return}catch(e){}}
+ localStorage.removeItem(key);
+}
+
 async function init(){
  renderCats();
  // 先恢复本地进度，让顶部统计立即有值
- try{const s=JSON.parse(localStorage.getItem('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[]);连对次数=s.streak||{}}catch(e){}
- try{if(localStorage.getItem('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}catch(e){}
+ try{const s=JSON.parse(原生读('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[]);连对次数=s.streak||{}}catch(e){}
+ try{if(原生读('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}catch(e){}
  $('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
  // 加载题库：主源超时/失败则回退备用源
  let d=null;
@@ -555,11 +525,16 @@ async function init(){
  const st=document.querySelector('.load-status');
  if(st)st.innerHTML=`题库已加载 ${题库.length} 题，正在准备知识库…`;
  // 知识库异步加载，不阻塞题目显示
- fetch('data/knowledge.json').then(r=>r.ok?r.json():null).then(kd=>{if(kd&&kd.知识点)知识库=kd.知识点}).catch(()=>{});
+ try{
+  let kd;
+  if(nativeStore&&nativeStore.loadAsset){const t=nativeStore.loadAsset('data/knowledge.json');if(t)kd=JSON.parse(t)}
+  else{kd=await fetch('data/knowledge.json').then(r=>r.ok?r.json():null)}
+  if(kd&&kd.知识点)知识库=kd.知识点;
+ }catch(e){}
  renderCats();filter();if(列表.length)show(0);
 }
 function save(){
- try{localStorage.setItem('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题],streak:连对次数}))}catch(e){}
+ try{原生写('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题],streak:连对次数}))}catch(e){}
  $('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
 }
 function renderCats(){
@@ -824,9 +799,9 @@ function examSubmit(auto){
  });
  save();
   try{
-    const hist=JSON.parse(localStorage.getItem('xt_history')||'[]');
+    const hist=JSON.parse(原生读('xt_history')||'[]');
     hist.unshift({date:Date.now(),score:score,right:right,total:total,used:used,scope:$('cfgScope').value});
-    localStorage.setItem('xt_history',JSON.stringify(hist.slice(0,20)));
+    原生写('xt_history',JSON.stringify(hist.slice(0,20)));
   }catch(e){}
   let html='';
   考试.题目.forEach((q,i)=>{
@@ -862,7 +837,7 @@ function 开始错题重练(){
 }
 function 结束重练(){重练模式=false;当前分类='all';renderCats();filter();if(列表.length)show(0)}
 function renderHistory(){
- let hist=[];try{hist=JSON.parse(localStorage.getItem('xt_history')||'[]')}catch(e){}
+ let hist=[];try{hist=JSON.parse(原生读('xt_history')||'[]')}catch(e){}
  if(!hist.length){$('scoreTrend').innerHTML='';$('historyList').innerHTML='<div class="enh-empty">还没有考试记录，先去模拟考试吧</div>';return}
  $('scoreTrend').innerHTML=hist.slice(0,10).reverse().map(x=>`<div class="bar" style="height:${Math.max(4,x.score)}%" title="${x.score}分"><span>${x.score}</span></div>`).join('');
  $('historyList').innerHTML=hist.map(x=>{
@@ -937,7 +912,7 @@ $('wrongStart').onclick=开始错题重练;
 $('historyBtn').onclick=()=>{renderHistory();$('historyPanel').classList.add('show')};
 $('historyClose').onclick=()=>$('historyPanel').classList.remove('show');
 $('historyPanel').onclick=e=>{if(e.target===$('historyPanel'))$('historyPanel').classList.remove('show')};
-$('historyClear').onclick=()=>{if(confirm('确定清空所有考试记录吗？')){localStorage.removeItem('xt_history');renderHistory()}};
+$('historyClear').onclick=()=>{if(confirm('确定清空所有考试记录吗？')){原生删('xt_history');renderHistory()}};
 $('kbBtn').onclick=()=>{renderKB('');$('kbPanel').classList.add('show')};
 $('kbClose').onclick=()=>$('kbPanel').classList.remove('show');
 $('kbPanel').onclick=e=>{if(e.target===$('kbPanel'))$('kbPanel').classList.remove('show')};
@@ -964,73 +939,6 @@ $('examQuit').onclick=()=>{if(confirm('退出将放弃本次考试成绩，确�
 $('examGridBtn').onclick=()=>$('drawer').classList.add('show');
 $('examAgain').onclick=()=>{$('examResult').classList.remove('show');$('examSetup').classList.add('show')};
 $('sWrong').parentElement.style.cursor='pointer';$('sWrong').parentElement.onclick=打开错题设置;
-function 是独立模式(){return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true}
-function 刷新安装入口(){const b=$('installNavBtn');if(b)b.style.display=是独立模式()?'none':'';检测内置浏览器()}
-function 检测内置浏览器(){
- const ua=navigator.userAgent.toLowerCase();
- const inapp=/micromessenger|qq\/|weibo|douyin|toutiao|alipay|baiduboxapp/.test(ua);
- if(是独立模式()){$('inappBanner').classList.remove('show');return}
- if(inapp){$('inappBanner').classList.add('show')}
- else{$('inappBanner').classList.remove('show')}
-}
-function 环境信息(){
- const ua=navigator.userAgent;
- return {
-  ios:/iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),
-  wechat:/micromessenger/i.test(ua),
-  qq:/QQ\//i.test(ua),
-  safari:/Safari/i.test(ua)&&!/Chrome|CriOS|Edg/i.test(ua),
-  chrome:/Chrome|CriOS|Edg/i.test(ua),
-  inapp:/micromessenger|qq\/|weibo|douyin|toutiao|alipay|baiduboxapp/i.test(ua)
- };
-}
-function step(num,html){return `<div class="guide-step"><div class="gs-num">${num}</div><div class="gs-txt">${html}</div></div>`}
-function 显示安装引导(){
- const e=环境信息();
- let body='';
- if(e.inapp){
-   body='<div class="guide-warn">⚠️ 你正在'+(e.wechat?'微信':e.qq?'QQ':'内置浏览器')+'中打开，这里<b>无法安装 App</b>。请按下面步骤到系统浏览器中打开：</div>'+
-        step(1,'点击屏幕<b>右上角的「···」</b>（三个点）菜单')+
-        step(2,'选择 <b>「在浏览器中打开」</b> / 「Open in Browser」')+
-        step(3,'在浏览器中再次点击页面上的 <b>「📱 安装」</b> 按钮，按提示添加')+
-        '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>'+
-        '<p style="font-size:.76rem;color:var(--muted);margin-top:8px">如果打不开，可复制上面的网址，粘贴到系统浏览器地址栏访问。</p>';
- }else if(e.ios){
-   body=deferredPrompt
-     ? step(1,'点击下面的 <b>「立即安装」</b> 按钮')+step(2,'在弹出的确认框点「添加」即可')
-     : '<div class="guide-warn">🍎 iPhone 需要用 <b>Safari 浏览器</b>安装。如果你用的是 Chrome / Edge，请先复制到 Safari 打开。</div>'+
-       step(1,'点击 Safari <b>底部中间的「分享」按钮</b>（方框带向上箭头 ⬆️）')+
-       step(2,'在弹出菜单里向下滑，找到并点击 <b>「添加到主屏幕」</b>')+
-       step(3,'右上角点 <b>「添加」</b>，桌面就会出现 App 图标')+
-       '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>';
- }else{
-   body=deferredPrompt
-     ? step(1,'点击下面的 <b>「立即安装」</b> 按钮')+step(2,'确认后桌面就会出现 App 图标')
-     : step(1,'点击浏览器<b>右上角的「⋮」菜单</b>（三个竖点）')+
-       step(2,'选择 <b>「安装应用」</b> 或 <b>「添加到主屏幕」</b>')+
-       step(3,'确认后桌面就会出现 App 图标')+
-       '<div class="copy-url"><input id="copyUrlInput" readonly value="'+location.href.split('?')[0]+'"><button id="copyUrlBtn">复制网址</button></div>';
- }
- $('installGuideBody').innerHTML=body;
- $('installTryBtn').style.display=(deferredPrompt&&!e.inapp)?'':'none';
- const cb=$('copyUrlBtn');
- if(cb)cb.onclick=async()=>{
-   const inp=$('copyUrlInput');
-   try{await navigator.clipboard.writeText(inp.value);cb.textContent='已复制 ✓'}
-   catch(x){inp.select();document.execCommand('copy');cb.textContent='已复制 ✓'}
- };
- $('installGuide').classList.add('show');
-}
-async function 执行安装(){
- if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installGuide').classList.remove('show');$('installBar').classList.remove('show')}
-}
-$('inappClose').onclick=()=>$('inappBanner').classList.remove('show');
-$('installNavBtn').onclick=显示安装引导;
-$('installBtn').onclick=显示安装引导;
-$('installTryBtn').onclick=执行安装;
-$('installClose').onclick=()=>{$('installBar').classList.remove('show')};
-$('installGuideClose').onclick=()=>$('installGuide').classList.remove('show');
-$('installGuide').onclick=e=>{if(e.target===$('installGuide'))$('installGuide').classList.remove('show')};
 $('dataBtn').onclick=()=>{刷新数据面板();$('dataPanel').classList.add('show')};
 $('dataClose').onclick=()=>$('dataPanel').classList.remove('show');
 $('dataPanel').onclick=e=>{if(e.target===$('dataPanel'))$('dataPanel').classList.remove('show')};
@@ -1041,21 +949,16 @@ $('themeBtn').onclick=()=>{
  const dark=document.documentElement.dataset.theme==='dark';
  document.documentElement.dataset.theme=dark?'light':'dark';
  $('themeBtn').textContent=dark?'🌙':'☀️';
- try{localStorage.setItem('xt_theme',dark?'light':'dark')}catch(e){}
+ try{原生写('xt_theme',dark?'light':'dark')}catch(e){}
 };
 /* ===== PWA ===== */
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
-let deferredPrompt=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;
-  if(!是独立模式())setTimeout(()=>$('installBar').classList.add('show'),1500)});
-window.addEventListener('appinstalled',()=>{$('installBar').classList.remove('show');刷新安装入口()});
-刷新安装入口();
 function updateOnline(){ $('offlineTip').classList.toggle('show',!navigator.onLine) }
 window.addEventListener('online',updateOnline);window.addEventListener('offline',updateOnline);updateOnline();
 
 /* ===== 数据持久化管理 ===== */
 function 刷新数据面板(){
- let hist=[];try{hist=JSON.parse(localStorage.getItem('xt_history')||'[]')}catch(e){}
+ let hist=[];try{hist=JSON.parse(原生读('xt_history')||'[]')}catch(e){}
  $('dataProgress').textContent=`已答对 ${答对.size} 题`;
  $('dataHistory').textContent=`${hist.length} 次考试记录`;
  $('dataWrong').textContent=`${错题.size} 道错题，${Object.keys(连对次数).length} 道正在连对`;
@@ -1063,8 +966,8 @@ function 刷新数据面板(){
 function 导出数据(){
  const payload={app:'xuetong',version:1,exported:Date.now(),
    progress:{done:[...答对],wrong:[...错题],streak:连对次数},
-   history:JSON.parse(localStorage.getItem('xt_history')||'[]'),
-   theme:localStorage.getItem('xt_theme')||'light'};
+   history:JSON.parse(原生读('xt_history')||'[]'),
+   theme:原生读('xt_theme')||'light'};
  const b=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
  const a=document.createElement('a');a.href=URL.createObjectURL(b);
  a.download=`学测通关_数据备份_${new Date().toISOString().slice(0,10)}.json`;a.click();
@@ -1077,8 +980,8 @@ function 导入数据(file){
      const d=JSON.parse(ev.target.result);
      if(!d.progress)throw 0;
      答对=new Set(d.progress.done||[]);错题=new Set(d.progress.wrong||[]);连对次数=d.progress.streak||{};
-     if(d.history)localStorage.setItem('xt_history',JSON.stringify(d.history));
-     if(d.theme){localStorage.setItem('xt_theme',d.theme);if(d.theme==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}
+     if(d.history)原生写('xt_history',JSON.stringify(d.history));
+     if(d.theme){原生写('xt_theme',d.theme);if(d.theme==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}
      save();renderCats();filter();if(列表.length)show(0);刷新数据面板();
      alert('数据导入成功！');
    }catch(e){alert('导入失败：文件格式不正确')}

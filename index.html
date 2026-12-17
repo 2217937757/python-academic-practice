@@ -182,11 +182,11 @@ textarea.editor.lg{font-size:17px}
 /* 全屏代码编辑 */
 .full-editor{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;flex-direction:column}
 .full-editor.show{display:flex}
-.fe-bar{display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-top,0px));background:var(--card);border-bottom:1px solid var(--line)}
+.fe-bar{display:flex;align-items:center;gap:10px;padding:calc(10px + var(--safe-top,0px)) calc(14px + var(--safe-side,0px)) 10px;background:var(--card);border-bottom:1px solid var(--line)}
 .fe-bar b{flex:1;font-size:.95rem}
 .fe-bar button{padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
 .fe-bar button.save{background:var(--primary);color:#fff;border-color:var(--primary)}
-.full-editor textarea{flex:1;width:100%;border:none;border-radius:0;padding:16px;background:var(--code-bg);color:var(--code-fg);font-family:'JetBrains Mono',Consolas,monospace;font-size:15px;line-height:1.7;resize:none;tab-size:4}
+.full-editor textarea{flex:1;width:100%;border:none;border-radius:0;padding:16px 16px calc(16px + var(--safe-bottom,0px));background:var(--code-bg);color:var(--code-fg);font-family:'JetBrains Mono',Consolas,monospace;font-size:15px;line-height:1.7;resize:none;tab-size:4}
 
 /* 桌面优化 */
 /* ===== 模拟考试 ===== */

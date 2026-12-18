@@ -1,0 +1,1249 @@
+{
+  "题库": [
+    {
+      "id": "f1",
+      "type": "fill",
+      "raw": "money = int(____(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+      "answers": [
+        [
+          "input"
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "输入单价5\n总价: 10",
+      "explanation": "【答案】input()\n【思路】input() 负责接收键盘输入，返回字符串；int() 把它转成整数后才能参与乘法运算。这里缺的正是输入函数名。\n【考点】input() 与 int() 连用；input() 返回字符串\n【易错】若写 raw_input 是 Python2 写法，Skulpt 下会报错"
+    },
+    {
+      "id": "f2",
+      "type": "fill",
+      "raw": "r = int(input(\"请输入边长:\"))\ns = r ____ r\nprint(\"面积:\", s)",
+      "answers": [
+        [
+          "*"
+        ]
+      ],
+      "mockInputs": "4",
+      "expectedOutput": "请输入边长:4\n面积: 16",
+      "explanation": "【答案】*\n【思路】正方形面积 = 边长 × 边长，乘法运算符是 *。\n【考点】算术运算符 *；面积计算"
+    },
+    {
+      "id": "f3",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入一个三位整数:\"))\na = ____ // 100\nb = n // 10 ____ 10\nc = n % ____\nprint(\"各位数字之和:\", a + b + c)",
+      "answers": [
+        [
+          "n"
+        ],
+        [
+          "%"
+        ],
+        [
+          "10"
+        ]
+      ],
+      "mockInputs": "123",
+      "expectedOutput": "请输入一个三位整数:123\n各位数字之和: 6",
+      "explanation": "【答案】n、% 、10\n【思路】三位数拆分：百位用 n//100；十位先整除 10 再取余 10，即 n//10%10；个位用 n%10。\n【考点】整除 // 与取余 % 的组合应用\n【易错】十位不能只写 n//10（会得到前两位）"
+    },
+    {
+      "id": "f4",
+      "type": "fill",
+      "raw": "a = int(input(\"a:\"))\nb = int(input(\"b:\"))\nprint(\"整除结果:\", a ____ b)",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "17,5",
+      "expectedOutput": "a:17\nb:5\n整除结果: 3",
+      "explanation": "【答案】//\n【思路】// 是整除运算符，17//5 结果是 3；若用 / 会得到 3.4。\n【考点】整除 // 与除法 / 的区别"
+    },
+    {
+      "id": "f5",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入一个两位整数:\"))\nprint(\"十位:\", n ____ 10)\nprint(\"个位:\", n % 10)",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "37",
+      "expectedOutput": "请输入一个两位整数:37\n十位: 3\n个位: 7",
+      "explanation": "【答案】//\n【思路】十位数字 = n//10（如 37//10=3）；个位数字 = n%10。\n【考点】整除与取余拆分数位"
+    },
+    {
+      "id": "f6",
+      "type": "fill",
+      "raw": "a = ____(input(\"请输入整数:\"))\nprint(\"2倍:\", a * 2)",
+      "answers": [
+        [
+          "int"
+        ]
+      ],
+      "mockInputs": "6",
+      "expectedOutput": "请输入整数:6\n2倍: 12",
+      "explanation": "【答案】int\n【思路】input() 获取的数据默认是字符串，字符串不能直接乘整数得到数值结果，必须用 int() 转换。\n【考点】数据类型转换 int()\n【易错】写成 float 也能跑但结果带 .0，与标准输出不符"
+    },
+    {
+      "id": "f7",
+      "type": "fill",
+      "raw": "name = input(\"请输入姓名:\")\nprint(\"你好，\" ____ name)",
+      "answers": [
+        [
+          "+"
+        ]
+      ],
+      "mockInputs": "小明",
+      "expectedOutput": "请输入姓名:小明\n你好，小明",
+      "explanation": "【答案】+\n【思路】字符串与字符串连接用 +；“你好，”与 name 拼接成完整句子。\n【考点】字符串拼接 +\n【易错】若 name 未转 int，直接 + 数字会类型错误"
+    },
+    {
+      "id": "f8",
+      "type": "fill",
+      "raw": "a = 3\nb = 5\nt = a\na = b\nb = ____\nprint(\"交换后:\", a, b)",
+      "answers": [
+        [
+          "t"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "交换后: 5 3",
+      "explanation": "【答案】t\n【思路】交换两个变量需要临时变量：t=a 保存原值，a=b，最后 b=t 完成交换。\n【考点】变量交换的经典三步法"
+    },
+    {
+      "id": "f9",
+      "type": "fill",
+      "raw": "x = int(input(\"x=\"))\nif x < 0:\n    x = ____x\nprint(\"绝对值:\", x)",
+      "answers": [
+        [
+          "-"
+        ]
+      ],
+      "mockInputs": "-7",
+      "expectedOutput": "x=-7\n绝对值: 7",
+      "explanation": "【答案】-\n【思路】当 x<0 时取其相反数：-x 把负数变成正数，实现绝对值。\n【考点】分支结构 + 一元负号\n【易错】写成 abs(x) 也能过，但本题考点是 -x"
+    },
+    {
+      "id": "f10",
+      "type": "fill",
+      "raw": "price = int(input(\"单价:\"))\nnum = int(input(\"数量:\"))\nprint(\"总价:\", price ____ num)",
+      "answers": [
+        [
+          "*"
+        ]
+      ],
+      "mockInputs": "2,4",
+      "expectedOutput": "单价:2\n数量:4\n总价: 8",
+      "explanation": "【答案】*\n【思路】总价 = 单价 × 数量，用乘法运算符 *。\n【考点】算术运算在实际问题中的应用"
+    },
+    {
+      "id": "f11",
+      "type": "fill",
+      "raw": "a = int(input(\"语文:\"))\nb = int(input(\"数学:\"))\nc = int(input(\"英语:\"))\nprint(\"平均分:\", (a + b + c) ____ 3)",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "80,90,100",
+      "expectedOutput": "语文:80\n数学:90\n英语:100\n平均分: 90",
+      "explanation": "【答案】//\n【思路】三科总分 (a+b+c) 除以 3，用 // 得到整数平均分；用 / 会得到浮点数。\n【考点】整除 // 求平均值"
+    },
+    {
+      "id": "f12",
+      "type": "fill",
+      "raw": "for i in range(3):\n    print(i, end=____)",
+      "answers": [
+        [
+          "\"\""
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "012",
+      "explanation": "【答案】\"\"（空字符串）\n【思路】print() 默认输出后换行；指定 end=\"\" 后不换行，所以 0、1、2 连成 012。\n【考点】print(..., end=\"\") 输出格式控制\n【易错】end 后必须接字符串，写 end=0 会报错"
+    },
+    {
+      "id": "f13",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入整数:\"))\nif n % 2 ____ 0:\n    print(\"偶数\")\nelse:\n    print(\"奇数\")",
+      "answers": [
+        [
+          "=="
+        ]
+      ],
+      "mockInputs": "8",
+      "expectedOutput": "请输入整数:8\n偶数",
+      "explanation": "【答案】==\n【思路】判断“相等”用 ==；单个 = 是赋值，写在 if 条件里会语法错误。\n【考点】关系运算符 == 与赋值 = 的区别\n【易错】这是学测最高频的易错点"
+    },
+    {
+      "id": "f14",
+      "type": "fill",
+      "raw": "a = int(input(\"a:\"))\nb = int(input(\"b:\"))\nif a ____ b:\n    print(\"最大值:\", a)\nelse:\n    print(\"最大值:\", b)",
+      "answers": [
+        [
+          ">"
+        ]
+      ],
+      "mockInputs": "7,3",
+      "expectedOutput": "a:7\nb:3\n最大值: 7",
+      "explanation": "【答案】>\n【思路】比较 a 与 b，若 a>b 输出 a，否则输出 b，即求最大值。\n【考点】双分支 if-else 与关系运算符"
+    },
+    {
+      "id": "f15",
+      "type": "fill",
+      "raw": "s = int(input(\"成绩:\"))\nif s >= 90:\n    print(\"A\")\n____ s >= 60:\n    print(\"B\")\nelse:\n    print(\"C\")",
+      "answers": [
+        [
+          "elif"
+        ]
+      ],
+      "mockInputs": "75",
+      "expectedOutput": "成绩:75\nB",
+      "explanation": "【答案】elif\n【思路】三分支结构：if / elif / else。第二个条件必须用 elif，不能写 else if。\n【考点】多分支结构 elif\n【易错】elif 后也要写冒号和缩进"
+    },
+    {
+      "id": "f16",
+      "type": "fill",
+      "raw": "ph = ____(input(\"请输入雨水的PH值:\"))\nif ph < 4.7:\n    print(\"重度酸雨\")\n____ ph <= 5.6:\n    print(\"轻度酸雨\")\nelse:\n    print(\"非酸雨\")",
+      "answers": [
+        [
+          "float"
+        ],
+        [
+          "elif"
+        ]
+      ],
+      "mockInputs": "5.0",
+      "expectedOutput": "请输入雨水的PH值:5.0\n轻度酸雨",
+      "explanation": "【答案】float、elif\n【思路】PH 值含小数，必须用 float(input()) 转浮点型；三分支第二个条件用 elif。\n【考点】float() 转换 + 多分支\n【易错】用 int() 会把 5.0 变成 5，判酸雨等级出错"
+    },
+    {
+      "id": "f17",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入中国码:\"))\nif n == 36 ____ n == 37:\n    print(\"推荐国际码:S\")\nelif n in [38, 39]:\n    print(\"推荐国际码:M\")\nelse:\n    print(\"暂无推荐\")",
+      "answers": [
+        [
+          "or"
+        ]
+      ],
+      "mockInputs": "37",
+      "expectedOutput": "请输入中国码:37\n推荐国际码:S",
+      "explanation": "【答案】or\n【思路】中国码 36 或 37 都推荐 S 码，两个条件任一成立即可，用 or 连接。\n【考点】逻辑或 or\n【易错】若写 and，永远不可能同时等于 36 和 37"
+    },
+    {
+      "id": "f18",
+      "type": "fill",
+      "raw": "t = int(input(\"请输入骑行时间(分钟):\"))\nc = input(\"请输入是否超出停车范围(是/否):\")\nif t % 30 == ____:\n    m = t // 30 * 2\nelse:\n    m = (t // 30 + ____) * 2\nif c == \"是\":\n    m = m + ____\nprint(\"本次骑行应付款为:\", m, \"元。\")",
+      "answers": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "20"
+        ]
+      ],
+      "mockInputs": "31,是",
+      "expectedOutput": "请输入骑行时间(分钟):31\n请输入是否超出停车范围(是/否):是\n本次骑行应付款为: 24 元。",
+      "explanation": "【答案】0、1、20\n【思路】t%30==0 表示刚好整倍数，按 t//30 计费；否则不足 30 分钟按 30 分钟算，即 (t//30+1)；超出停车范围再加调度费 20。\n【考点】取余判断 + 向上取整 + 分支嵌套\n【易错】31 分钟：t//30=1，进一为 2，2×2=4，加 20 共 24 元"
+    },
+    {
+      "id": "f19",
+      "type": "fill",
+      "raw": "y = int(input(\"请输入年份:\"))\nif y % 400 == 0 ____ (y % 4 == 0 and y % 100 != 0):\n    print(\"闰年\")\nelse:\n    print(\"平年\")",
+      "answers": [
+        [
+          "or"
+        ]
+      ],
+      "mockInputs": "2024",
+      "expectedOutput": "请输入年份:2024\n闰年",
+      "explanation": "【答案】or\n【思路】闰年规则：能被 400 整除，或者（能被 4 整除且不能被 100 整除）。外层两情况用 or，内层用 and。\n【考点】复合逻辑条件 and / or\n【易错】括号不能省，否则运算优先级会出错"
+    },
+    {
+      "id": "f20",
+      "type": "fill",
+      "raw": "a = int(input(\"a:\"))\nif a > 0 ____ a < 10:\n    print(\"1到9之间的数\")",
+      "answers": [
+        [
+          "and"
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "a:5\n1到9之间的数",
+      "explanation": "【答案】and\n【思路】要求同时满足 a>0 与 a<10，两个条件都成立用 and。\n【考点】逻辑与 and\n【易错】写成 or 时任意数都会满足条件"
+    },
+    {
+      "id": "m1",
+      "type": "modify",
+      "raw": "money= int(print(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+      "correctCode": "money= int(input(\"输入单价\"))\nprint(\"总价:\", money * 2)",
+      "mockInputs": "5",
+      "expectedOutput": "输入单价5\n总价: 10",
+      "explanation": "【答案】把 print 改为 input\n【思路】print() 是输出函数，没有返回值，int(print(...)) 会出错。要接收输入必须用 input()。\n【考点】输入函数 input() 与输出函数 print() 的区别\n【易错】错误提示 TypeError/int() 参数无效就是这个问题"
+    },
+    {
+      "id": "m2",
+      "type": "modify",
+      "raw": "x = int(input(\"请输入\"))\nif x = 5:\n    print(\"five\")",
+      "correctCode": "x = int(input(\"请输入\"))\nif x == 5:\n    print(\"five\")",
+      "mockInputs": "5",
+      "expectedOutput": "请输入5\nfive",
+      "explanation": "【答案】把 = 改为 ==\n【思路】if 后面的条件判断相等必须用 ==；单个 = 是赋值语句，不能作为条件。\n【考点】== 与 = 的区别\n【易错】错误提示 SyntaxError: invalid syntax"
+    },
+    {
+      "id": "m3",
+      "type": "modify",
+      "raw": "score = int(input(\"请输入分数:\"))\nif score >= 60:\nprint(\"及格\")\nelse:\n    print(\"不及格\")",
+      "correctCode": "score = int(input(\"请输入分数:\"))\nif score >= 60:\n    print(\"及格\")\nelse:\n    print(\"不及格\")",
+      "mockInputs": "75",
+      "expectedOutput": "请输入分数:75\n及格",
+      "explanation": "【答案】print(\"及格\") 前加 4 个空格缩进\n【思路】if 条件成立时要执行的语句必须缩进（通常 4 个空格），否则 Python 不知道哪些语句属于 if。\n【考点】缩进规则\n【易错】错误提示 IndentationError: expected an indented block"
+    },
+    {
+      "id": "m4",
+      "type": "modify",
+      "raw": "x＝int(input(\"请输入\"))\nprint(\"x=\", x)",
+      "correctCode": "x=int(input(\"请输入\"))\nprint(\"x=\", x)",
+      "mockInputs": "5",
+      "expectedOutput": "请输入5\nx= 5",
+      "explanation": "【答案】把全角 ＝ 改为半角 =\n【思路】中文全角符号“＝”Python 不认识，必须使用英文半角 =。\n【考点】中英文符号区别\n【易错】错误提示 SyntaxError / invalid character"
+    },
+    {
+      "id": "f21",
+      "type": "fill",
+      "raw": "s = 0\nfor i in range(1, ____):\n    s += i\nprint(\"1到100的和:\", s)",
+      "answers": [
+        [
+          "101"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "1到100的和: 5050",
+      "explanation": "【答案】101\n【思路】range(1, 101) 生成 1~100 共 100 个数（不含 101），正好求 1 到 100 的和 5050。\n【考点】range(start, stop) 左闭右开\n【易错】写成 100 会少加 100，得到 4950"
+    },
+    {
+      "id": "f22",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入一个整数:\"))\ncnt = 0\nwhile n > 0:\n    n = n // 10\n    ____ 1\nprint(\"位数:\", cnt)",
+      "answers": [
+        [
+          "cnt +=",
+          "cnt = cnt +"
+        ]
+      ],
+      "mockInputs": "1234",
+      "expectedOutput": "请输入一个整数:1234\n位数: 4",
+      "explanation": "【答案】cnt +=（或 cnt = cnt +）\n【思路】每执行一次 n=n//10 就去掉末位，位数计数 cnt 要加 1。\n【考点】while 循环 + 计数器\n【易错】cnt 初值必须是 0"
+    },
+    {
+      "id": "f23",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入项数:\"))\ns = 0\nfor i in range(1, n + 1):\n    s = s ____ i * 2\nprint(\"和:\", s)",
+      "answers": [
+        [
+          "+"
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "请输入项数:5\n和: 30",
+      "explanation": "【答案】+\n【思路】求 1~n 每个数的 2 倍之和，累加语句 s = s + i*2。\n【考点】for 循环累加求和"
+    },
+    {
+      "id": "f24",
+      "type": "fill",
+      "raw": "for n in range(100, 1000):\n    a = n // 100\n    b = n // 10 % 10\n    c = n % 10\n    if a**3 + b**3 + c**3 ____ n:\n        print(n, end=\" \")",
+      "answers": [
+        [
+          "=="
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "153 370 371 407",
+      "explanation": "【答案】==\n【思路】水仙花数：三位数各位数字的立方和等于该数本身。满足条件才输出。\n【考点】枚举法 + 数位拆分 + 条件判断\n【易错】**3 表示立方，不能写成 *3"
+    },
+    {
+      "id": "f25",
+      "type": "fill",
+      "raw": "for n in range(2, 101):\n    s = 0\n    for i in range(1, n):\n        if n % i == 0:\n            s = s + i\n    if s ____ n:\n        print(n)",
+      "answers": [
+        [
+          "=="
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "6\n28",
+      "explanation": "【答案】==\n【思路】完数：真因子（不含自身）之和等于该数本身，如 6=1+2+3，28=1+2+4+7+14。\n【考点】枚举法求完数\n【易错】range(1,n) 不含 n，正好排除自身"
+    },
+    {
+      "id": "f26",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入整数:\"))\nflag = True\nfor i in range(2, int(n ** 0.5) + 1):\n    if n % i == ____:\n        flag = False\n        break\nif flag:\n    print(\"素数\")\nelse:\n    print(\"不是素数\")",
+      "answers": [
+        [
+          "0"
+        ]
+      ],
+      "mockInputs": "17",
+      "expectedOutput": "请输入整数:17\n素数",
+      "explanation": "【答案】0\n【思路】若 n 能被 i 整除，则余数为 0，说明 n 不是素数，flag 置 False 并 break。\n【考点】素数判定 + 标志变量 flag\n【易错】循环上界 int(n**0.5)+1 是优化，可少循环很多次"
+    },
+    {
+      "id": "f27",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入整数:\"))\ncnt = 0\nwhile n > 0:\n    if n % 10 == 3:\n        cnt += 1\n    n = n ____ 10\nprint(\"数字3的个数:\", cnt)",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "303173",
+      "expectedOutput": "请输入整数:303173\n数字3的个数: 3",
+      "explanation": "【答案】//\n【思路】取末位用 n%10；去掉末位用 n//10。循环直到 n 为 0，统计数字 3 出现次数。\n【考点】逐位判断 + 整除去位\n【易错】写成 / 会得到浮点，导致死循环或错误"
+    },
+    {
+      "id": "c2",
+      "type": "comprehensive",
+      "raw": "rate = 5\nmoney = 1000\nfor year in range(1, ____):\n    money = money * (100 + rate) ____ 100\nprint(\"5年后的存款总额为:\", ____, \"元\")",
+      "fillAnswers": [
+        [
+          "6"
+        ],
+        [
+          "//"
+        ],
+        [
+          "money"
+        ]
+      ],
+      "correctCode": "rate = 5\nmoney = 1000\nfor year in range(1, 6):\n    money = money * (100 + rate) // 100\nprint(\"5年后的存款总额为:\", money, \"元\")",
+      "mockInputs": "",
+      "expectedOutput": "5年后的存款总额为: 1274 元",
+      "explanation": "【答案】6、//、money\n【思路】range(1,6) 循环 5 次对应 5 年；money*(100+rate)//100 保持整数（年利率 5%）；最后输出 money。\n【考点】for 循环 + 整除 + 变量输出\n【易错】写成 range(1,5) 只算 4 年"
+    },
+    {
+      "id": "f29",
+      "type": "fill",
+      "raw": "s = 0\ni = 1\nwhile i ____ 10:\n    s += i\n    i += 1\nprint(\"1到10的和:\", s)",
+      "answers": [
+        [
+          "<="
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "1到10的和: 55",
+      "explanation": "【答案】<=\n【思路】while i<=10 让 i 从 1 累加到 10，得到 55；若写 <10 只加到 9。\n【考点】while 循环条件\n【易错】循环体内必须有 i+=1，否则死循环"
+    },
+    {
+      "id": "f30",
+      "type": "fill",
+      "raw": "for i in range(1, 10):\n    if i == 5:\n        ____\n    print(i, end=\" \")",
+      "answers": [
+        [
+          "break"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "1 2 3 4",
+      "explanation": "【答案】break\n【思路】当 i==5 时执行 break 直接结束整个循环，所以只输出 1 2 3 4。\n【考点】break 终止循环\n【易错】若写 continue，则只跳过 5，仍输出 6~9"
+    },
+    {
+      "id": "f31",
+      "type": "fill",
+      "raw": "s = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        ____\n    s += i\nprint(\"奇数和:\", s)",
+      "answers": [
+        [
+          "continue"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "奇数和: 9",
+      "explanation": "【答案】continue\n【思路】当 i 是偶数时 continue 跳过本次循环，不执行后面的累加，因此只累加奇数 1+3+5=9。\n【考点】continue 跳过本次循环\n【易错】continue 与 break 的区别是重点"
+    },
+    {
+      "id": "f32",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入行数:\"))\nfor i in range(n):\n    print(\"*\" ____ n)",
+      "answers": [
+        [
+          "*"
+        ]
+      ],
+      "mockInputs": "3",
+      "expectedOutput": "请输入行数:3\n***\n***\n***",
+      "explanation": "【答案】*（字符串重复）\n【思路】Python 中字符串乘以整数表示重复，\"*\"*3 得到 \"***\"，正好打印 n 个星号。\n【考点】字符串乘法运算"
+    },
+    {
+      "id": "f33",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入n:\"))\ns = 1\nfor i in range(1, n + 1):\n    s ____ i\nprint(\"阶乘:\", s)",
+      "answers": [
+        [
+          "*="
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "请输入n:5\n阶乘: 120",
+      "explanation": "【答案】*=\n【思路】s *= i 等价于 s = s * i，循环实现 n! = 1×2×…×n。\n【考点】复合赋值运算符 *=\n【易错】s 初值必须是 1（乘法的单位元）"
+    },
+    {
+      "id": "f34",
+      "type": "fill",
+      "raw": "m = int(input(\"m:\"))\nn = int(input(\"n:\"))\nwhile n != 0:\n    t = m ____ n\n    m = n\n    n = t\nprint(\"最大公约数:\", m)",
+      "answers": [
+        [
+          "%"
+        ]
+      ],
+      "mockInputs": "12,18",
+      "expectedOutput": "m:12\nn:18\n最大公约数: 6",
+      "explanation": "【答案】%\n【思路】辗转相除法求最大公约数：t = m % n，然后 m=n、n=t，直到 n 为 0，此时 m 即最大公约数。\n【考点】经典算法：欧几里得算法\n【易错】12 和 18 的最大公约数是 6"
+    },
+    {
+      "id": "m5",
+      "type": "modify",
+      "raw": "scores = [85, 92, 56, 78]\ns = 0\nfor x in scores:\ns = s + x\nprint(\"总分:\", s)",
+      "correctCode": "scores = [85, 92, 56, 78]\ns = 0\nfor x in scores:\n    s = s + x\nprint(\"总分:\", s)",
+      "mockInputs": "",
+      "expectedOutput": "总分: 311",
+      "explanation": "【答案】s = s + x 前加 4 个空格缩进\n【思路】for 循环体必须缩进，否则 IndentationError。\n【考点】for 循环缩进\n【易错】错误提示 IndentationError"
+    },
+    {
+      "id": "f35",
+      "type": "fill",
+      "raw": "s = input(\"请输入一串字符:\")\nprint(\"长度:\", ____(s))",
+      "answers": [
+        [
+          "len"
+        ]
+      ],
+      "mockInputs": "hello",
+      "expectedOutput": "请输入一串字符:hello\n长度: 5",
+      "explanation": "【答案】len\n【思路】len() 函数返回字符串（或列表）的长度。\n【考点】内置函数 len()"
+    },
+    {
+      "id": "f36",
+      "type": "fill",
+      "raw": "s = \"Python\"\nprint(\"首字母:\", s[____])",
+      "answers": [
+        [
+          "0"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "首字母: P",
+      "explanation": "【答案】0\n【思路】Python 索引从 0 开始，s[0] 是第一个字符 P，s[-1] 是最后一个。\n【考点】字符串索引\n【易错】写 1 会取到 y"
+    },
+    {
+      "id": "f37",
+      "type": "fill",
+      "raw": "a = [1, 2]\na.____(3)\nprint(a)",
+      "answers": [
+        [
+          "append"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "[1, 2, 3]",
+      "explanation": "【答案】append\n【思路】列表末尾添加元素用 a.append(3)。\n【考点】列表 append() 方法\n【易错】append 一次只能加一个元素"
+    },
+    {
+      "id": "c3",
+      "type": "comprehensive",
+      "raw": "a = input(\"输入一个字符串:\")\nlist1 = []\nfor i in ____:\n    list1.append(i)\nlist1.reverse()\nopp_a = \"\"\nfor j in ____:\n    opp_a = opp_a ____ j\nprint(____)",
+      "fillAnswers": [
+        [
+          "a"
+        ],
+        [
+          "list1"
+        ],
+        [
+          "+"
+        ],
+        [
+          "opp_a"
+        ]
+      ],
+      "correctCode": "a = input(\"输入一个字符串:\")\nlist1 = []\nfor i in a:\n    list1.append(i)\nlist1.reverse()\nopp_a = \"\"\nfor j in list1:\n    opp_a = opp_a + j\nprint(opp_a)",
+      "mockInputs": "abc",
+      "expectedOutput": "输入一个字符串:abc\ncba",
+      "explanation": "【答案】a、list1、+、opp_a\n【思路】遍历字符串 a 把每个字符放入 list1 → reverse() 反转 → 用 opp_a = opp_a + j 逐个拼接 → 输出 opp_a。\n【考点】列表 + 循环 + 字符串反转\n【易错】这是近年真题原题型"
+    },
+    {
+      "id": "f39",
+      "type": "fill",
+      "raw": "s = \"Python\"\nprint(\"切片:\", s[____])",
+      "answers": [
+        [
+          "1:4"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "切片: yth",
+      "explanation": "【答案】1:4\n【思路】切片 s[1:4] 是左闭右开：取索引 1、2、3 的字符，即 yth。\n【考点】字符串切片 [start:stop]\n【易错】不含 stop 位置的字符"
+    },
+    {
+      "id": "f40",
+      "type": "fill",
+      "raw": "s = input(\"请输入字符串:\")\nch = input(\"请输入字符:\")\nprint(\"出现次数:\", s.____(ch))",
+      "answers": [
+        [
+          "count"
+        ]
+      ],
+      "mockInputs": "banana,a",
+      "expectedOutput": "请输入字符串:banana\n请输入字符:a\n出现次数: 3",
+      "explanation": "【答案】count\n【思路】字符串方法 s.count(ch) 统计字符 ch 出现的次数。\n【考点】字符串 count() 方法\n【易错】banana 中 a 出现 3 次"
+    },
+    {
+      "id": "f41",
+      "type": "fill",
+      "raw": "a = [3, 5, 7, 9]\ns = 0\nfor x in a:\n    s ____ x\nprint(\"列表和:\", s)",
+      "answers": [
+        [
+          "+="
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "列表和: 24",
+      "explanation": "【答案】+=\n【思路】s += x 等价于 s = s + x，累加列表元素得到总和。\n【考点】复合赋值 += 与列表遍历"
+    },
+    {
+      "id": "f42",
+      "type": "fill",
+      "raw": "a = [3, 9, 2, 7]\nprint(\"最大值:\", ____(a))",
+      "answers": [
+        [
+          "max"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "最大值: 9",
+      "explanation": "【答案】max\n【思路】max() 函数返回序列中的最大值。\n【考点】内置函数 max()"
+    },
+    {
+      "id": "f43",
+      "type": "fill",
+      "raw": "a = [3, 1, 2]\na.____()\nprint(a)",
+      "answers": [
+        [
+          "sort"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "[1, 2, 3]",
+      "explanation": "【答案】sort\n【思路】a.sort() 对列表原地升序排序。\n【考点】列表 sort() 方法\n【易错】sort() 没有返回值，不能写 a = a.sort()"
+    },
+    {
+      "id": "f44",
+      "type": "fill",
+      "raw": "s = \"a,b,c\"\nprint(s.____(\",\"))",
+      "answers": [
+        [
+          "split"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "['a', 'b', 'c']",
+      "explanation": "【答案】split\n【思路】s.split(\",\") 按逗号把字符串切割成列表。\n【考点】字符串 split() 方法\n【易错】参数是分隔符字符串"
+    },
+    {
+      "id": "f45",
+      "type": "fill",
+      "raw": "a = [\"a\", \"b\", \"c\"]\nprint(\",\".____(a))",
+      "answers": [
+        [
+          "join"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "a,b,c",
+      "explanation": "【答案】join\n【思路】\",\".join(a) 用逗号把列表元素连接成一个字符串。\n【考点】字符串 join() 方法\n【易错】注意调用者是分隔符字符串，不是列表"
+    },
+    {
+      "id": "f46",
+      "type": "fill",
+      "raw": "a = [1, 2, 3]\nif 2 ____ a:\n    print(\"存在\")",
+      "answers": [
+        [
+          "in"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "存在",
+      "explanation": "【答案】in\n【思路】in 运算符判断元素是否在列表中，返回 True/False。\n【考点】成员运算符 in\n【易错】常与 not 连用表示“不在”"
+    },
+    {
+      "id": "f52",
+      "type": "fill",
+      "raw": "s = \"hello\"\nprint(\"最后一个字符:\", s[____])",
+      "answers": [
+        [
+          "-1"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "最后一个字符: o",
+      "explanation": "【答案】-1\n【思路】Python 支持负索引，-1 表示最后一个字符。\n【考点】负索引"
+    },
+    {
+      "id": "f53",
+      "type": "fill",
+      "raw": "a = [1, 2, 3, 4, 5, 6]\ns = 0\nfor x in a:\n    if x % 2 == 0:\n        s ____ x\nprint(\"偶数和:\", s)",
+      "answers": [
+        [
+          "+="
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "偶数和: 12",
+      "explanation": "【答案】+=\n【思路】遍历列表，若 x%2==0（偶数）则累加到 s。\n【考点】条件累加"
+    },
+    {
+      "id": "f54",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入整数:\"))\nif n % 2 == ____:\n    print(\"奇数\")\nelse:\n    print(\"偶数\")",
+      "answers": [
+        [
+          "1"
+        ]
+      ],
+      "mockInputs": "7",
+      "expectedOutput": "请输入整数:7\n奇数",
+      "explanation": "【答案】1\n【思路】奇数除以 2 余 1，所以 n%2==1 时输出“奇数”。\n【考点】取余判断奇偶\n【易错】也可写 n%2!=0"
+    },
+    {
+      "id": "f55",
+      "type": "fill",
+      "raw": "word = input(\"请输入单词:\")\nprint(word.____())",
+      "answers": [
+        [
+          "upper"
+        ]
+      ],
+      "mockInputs": "abc",
+      "expectedOutput": "请输入单词:abc\nABC",
+      "explanation": "【答案】upper\n【思路】字符串方法 upper() 把所有字母转成大写。\n【考点】字符串 upper() 方法"
+    },
+    {
+      "id": "f56",
+      "type": "fill",
+      "raw": "a = [5, 3, 8, 1]\nprint(\"最小值:\", ____(a))",
+      "answers": [
+        [
+          "min"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "最小值: 1",
+      "explanation": "【答案】min\n【思路】min() 函数返回序列中的最小值。\n【考点】内置函数 min()"
+    },
+    {
+      "id": "f59",
+      "type": "fill",
+      "raw": "a = [10, 20, 30]\nprint(\"元素个数:\", ____(a))",
+      "answers": [
+        [
+          "len"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "元素个数: 3",
+      "explanation": "【答案】len\n【思路】len() 返回列表元素个数。\n【考点】len() 作用于列表"
+    },
+    {
+      "id": "f60",
+      "type": "fill",
+      "raw": "s = \"python\"\nprint(s.____())",
+      "answers": [
+        [
+          "capitalize"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "Python",
+      "explanation": "【答案】capitalize\n【思路】capitalize() 让字符串首字母大写、其余小写。\n【考点】字符串 capitalize() 方法\n【易错】与 upper() 区别：只改首字母"
+    },
+    {
+      "id": "f47",
+      "type": "fill",
+      "raw": "def add(a, b):\n    ____ a + b\nprint(add(3, 4))",
+      "answers": [
+        [
+          "return"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "7",
+      "explanation": "【答案】return\n【思路】函数用 return 把计算结果返回给调用处。\n【考点】自定义函数 return\n【易错】没有 return 时函数返回 None"
+    },
+    {
+      "id": "f48",
+      "type": "fill",
+      "raw": "def f(n):\n    if n <= 2:\n        return 1\n    return f(n-1) ____ f(n-2)\nprint(\"第7项:\", f(7))",
+      "answers": [
+        [
+          "+"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "第7项: 13",
+      "explanation": "【答案】+\n【思路】递归法斐波那契：f(n) = f(n-1) + f(n-2)，边界 n<=2 返回 1。\n【考点】递归算法 + 斐波那契数列\n【易错】递归必须要有边界条件，否则无限递归"
+    },
+    {
+      "id": "f49",
+      "type": "fill",
+      "raw": "def a(x):\n    if x == 1:\n        an = 1\n    elif x == 2:\n        an = 2\n    else:\n        an = a(x-1) + a(____)\n    return an\nn = int(input(\"请输入项数n:\"))\nprint(\"第n项:\", a(n))",
+      "answers": [
+        [
+          "x-2"
+        ]
+      ],
+      "mockInputs": "6",
+      "expectedOutput": "请输入项数n:6\n第n项: 13",
+      "explanation": "【答案】x-2\n【思路】递推数列 1,2,3,5,8,13…：第 x 项 = 第(x-1)项 + 第(x-2)项。\n【考点】递归求数列\n【易错】与 f48 同源，边界是 x==1 和 x==2"
+    },
+    {
+      "id": "f50",
+      "type": "fill",
+      "raw": "def mx(a, b):\n    if a > b:\n        ____ a\n    else:\n        return b\nprint(\"较大值:\", mx(3, 8))",
+      "answers": [
+        [
+          "return"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "较大值: 8",
+      "explanation": "【答案】return\n【思路】if 分支中同样要用 return 返回 a，函数才有返回值。\n【考点】return 在多分支中的使用\n【易错】若漏写，a>b 时返回 None"
+    },
+    {
+      "id": "f51",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入n:\"))\ns = 0\ni = 1\nwhile i ____ n + 1:\n    s += i\n    i += 1\nprint(\"和:\", s)",
+      "answers": [
+        [
+          "<="
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "请输入n:5\n和: 21",
+      "explanation": "【答案】<=\n【思路】while i<=n+1 看似多一次，但本题 i 从 1 到 n+1... 实际 i<=n 更自然；此处 <= 使循环执行 n 次。\n【考点】while 循环边界\n【易错】注意循环次数与累加范围"
+    },
+    {
+      "id": "f57",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入n:\"))\ns = 1\nwhile n > 1:\n    s ____ n\n    n -= 1\nprint(\"阶乘:\", s)",
+      "answers": [
+        [
+          "*="
+        ]
+      ],
+      "mockInputs": "5",
+      "expectedOutput": "请输入n:5\n阶乘: 120",
+      "explanation": "【答案】*=\n【思路】s *= n 等价于 s = s * n，while 循环从 n 乘到 2，实现阶乘。\n【考点】复合赋值 *= + while 循环\n【易错】s 初值为 1"
+    },
+    {
+      "id": "f58",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入一个正整数:\"))\ns = 0\nfor i in range(1, n + 1):\n    s += i\nif s ____ 100:\n    print(\"超过100\")\nelse:\n    print(\"不超过100\")",
+      "answers": [
+        [
+          ">"
+        ]
+      ],
+      "mockInputs": "14",
+      "expectedOutput": "请输入一个正整数:14\n超过100",
+      "explanation": "【答案】>\n【思路】先累加 1~n 的和，再用 if s>100 判断是否超过 100。\n【考点】累加求和 + 分支判断\n【易错】n=14 时和为 105，输出“超过100”"
+    },
+    {
+      "id": "c1",
+      "type": "comprehensive",
+      "raw": "scores = [85, 92, 56, 78]\ncnt = 0\nfor s in scores:\n    if s ____ 60:\n        ____ 1\nprint(\"及格人数:\", cnt)",
+      "fillAnswers": [
+        [
+          ">="
+        ],
+        [
+          "cnt +="
+        ]
+      ],
+      "correctCode": "scores = [85, 92, 56, 78]\ncnt = 0\nfor s in scores:\n    if s >= 60:\n        cnt += 1\nprint(\"及格人数:\", cnt)",
+      "mockInputs": "",
+      "expectedOutput": "及格人数: 3",
+      "explanation": "【答案】>=、cnt +=\n【思路】遍历成绩，若 s>=60 则及格人数 cnt 加 1。\n【考点】列表遍历 + 条件计数\n【易错】60 分算及格，必须用 >= 而非 >"
+    },
+    {
+      "id": "c4",
+      "type": "comprehensive",
+      "raw": "n = int(input(\"请输入行数:\"))\nfor i in range(1, ____):\n    for j in range(1, i + 1):\n        print(\"*\", end=\"\")\n    print()",
+      "fillAnswers": [
+        [
+          "n + 1"
+        ]
+      ],
+      "correctCode": "n = int(input(\"请输入行数:\"))\nfor i in range(1, n + 1):\n    for j in range(1, i + 1):\n        print(\"*\", end=\"\")\n    print()",
+      "mockInputs": "4",
+      "expectedOutput": "请输入行数:4\n*\n**\n***\n****",
+      "explanation": "【答案】n + 1\n【思路】外层 for i in range(1, n+1) 控制行数；内层打印 i 个星号，形成三角形。\n【考点】双重循环打印图形\n【易错】range 不含结束值，所以要 +1"
+    },
+    {
+      "id": "c5",
+      "type": "comprehensive",
+      "raw": "def sum_n(n):\n    s = 0\n    for i in range(1, ____):\n        s += i\n    ____ s\nn = int(input(\"请输入n:\"))\nprint(\"1到n的和:\", sum_n(n))",
+      "fillAnswers": [
+        [
+          "n + 1"
+        ],
+        [
+          "return"
+        ]
+      ],
+      "correctCode": "def sum_n(n):\n    s = 0\n    for i in range(1, n + 1):\n        s += i\n    return s\nn = int(input(\"请输入n:\"))\nprint(\"1到n的和:\", sum_n(n))",
+      "mockInputs": "10",
+      "expectedOutput": "请输入n:10\n1到n的和: 55",
+      "explanation": "【答案】n + 1、return\n【思路】for i in range(1, n+1) 累加 1~n；函数最后 return s 返回结果。\n【考点】函数封装 + for 循环 + return"
+    },
+    {
+      "id": "c6",
+      "type": "comprehensive",
+      "raw": "heads = int(input(\"请输入头数:\"))\nlegs = int(input(\"请输入脚数:\"))\nfor x in range(heads + 1):\n    y = heads - x\n    if x * 4 + y * 2 ____ legs:\n        print(\"兔:\", x, \"鸡:\", y)",
+      "fillAnswers": [
+        [
+          "=="
+        ]
+      ],
+      "correctCode": "heads = int(input(\"请输入头数:\"))\nlegs = int(input(\"请输入脚数:\"))\nfor x in range(heads + 1):\n    y = heads - x\n    if x * 4 + y * 2 == legs:\n        print(\"兔:\", x, \"鸡:\", y)",
+      "mockInputs": "35,94",
+      "expectedOutput": "请输入头数:35\n请输入脚数:94\n兔: 12 鸡: 23",
+      "explanation": "【答案】==\n【思路】鸡兔同笼：枚举兔数 x，则鸡数 y=heads-x，若脚数 x*4+y*2 等于总脚数则找到解。\n【考点】枚举法解应用题\n【易错】遍历 xa 从 0 到 heads"
+    },
+    {
+      "id": "f61",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入一个三位数:\"))\na = n // 100\nb = n // 10 ____ 10\nc = n % 10\nprint(\"反转后:\", c * 100 + b * 10 + a)",
+      "answers": [
+        [
+          "%"
+        ]
+      ],
+      "mockInputs": "123",
+      "expectedOutput": "请输入一个三位数:123\n反转后: 321",
+      "explanation": "【答案】%\n【思路】三位数反转：百位 a=n//100，十位 b=n//10%10，个位 c=n%10，反转数为 c*100+b*10+a。\n【考点】数位拆分与重组"
+    },
+    {
+      "id": "f62",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入整数:\"))\nif n ____ 17 == 0:\n    print(\"能被17整除\")\nelse:\n    print(\"不能被17整除\")",
+      "answers": [
+        [
+          "%"
+        ]
+      ],
+      "mockInputs": "34",
+      "expectedOutput": "请输入整数:34\n能被17整除",
+      "explanation": "【答案】%\n【思路】判断能否被 17 整除：n%17==0 表示余数为 0。\n【考点】取余判断整除"
+    },
+    {
+      "id": "f63",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入月份数:\"))\na, b = 1, 1\nfor i in range(3, n + 1):\n    a, b = b, a + b\nprint(\"兔子总对数:\", ____)",
+      "answers": [
+        [
+          "b"
+        ]
+      ],
+      "mockInputs": "6",
+      "expectedOutput": "请输入月份数:6\n兔子总对数: 8",
+      "explanation": "【答案】b\n【思路】迭代法斐波那契：每轮 a,b = b,a+b 更新，循环结束后 b 就是第 n 项。\n【考点】迭代法 vs 递归法\n【易错】初值 a=b=1 对应前两个月"
+    },
+    {
+      "id": "f64",
+      "type": "fill",
+      "raw": "def hanoi(n, a, b, c):\n    if n == ____:\n        print(a, \"->\", c)\n    else:\n        hanoi(n - 1, a, c, b)\n        print(a, \"->\", c)\n        hanoi(n - 1, b, a, c)\nhanoi(2, \"A\", \"B\", \"C\")",
+      "answers": [
+        [
+          "1"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "A -> B\nA -> C\nB -> C",
+      "explanation": "【答案】1\n【思路】递归边界：n==1 时只剩一个盘子，直接从 a 移到 c。\n【考点】递归终止条件\n【易错】汉诺塔移动次数为 2^n-1"
+    },
+    {
+      "id": "f65",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入n:\"))\ns = 0\ni = 1\nwhile i <= n:\n    s += i\n    ____ += 1\nprint(\"和:\", s)",
+      "answers": [
+        [
+          "i"
+        ]
+      ],
+      "mockInputs": "10",
+      "expectedOutput": "请输入n:10\n和: 55",
+      "explanation": "【答案】i\n【思路】while 循环必须让 i 自增，否则条件永远成立造成死循环。\n【考点】while 循环的循环变量更新"
+    },
+    {
+      "id": "f66",
+      "type": "fill",
+      "raw": "nums = [2, 4, 8, 9, 10, 20, 30, 77, 88, 100]\nx = int(input(\"请输入要查找的数:\"))\nlow, high = 0, len(nums) - 1\nwhile low <= high:\n    mid = (low + high) // 2\n    if nums[mid] == x:\n        print(\"位置:\", ____)\n        break\n    elif nums[mid] < x:\n        low = mid + 1\n    else:\n        high = mid - 1",
+      "answers": [
+        [
+          "mid"
+        ]
+      ],
+      "mockInputs": "20",
+      "expectedOutput": "请输入要查找的数:20\n位置: 5",
+      "explanation": "【答案】mid\n【思路】二分查找中，若 nums[mid]==x 则找到，mid 就是元素位置索引。\n【考点】二分查找算法\n【易错】前提：列表必须有序"
+    },
+    {
+      "id": "f67",
+      "type": "fill",
+      "raw": "city = [\"北京\", \"上海\", \"广州\"]\ncity.____(1, \"南京\")\nprint(city)",
+      "answers": [
+        [
+          "insert"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "['北京', '南京', '上海', '广州']",
+      "explanation": "【答案】insert\n【思路】列表 insert(索引, 元素) 在指定位置插入元素。\n【考点】列表 insert() 方法\n【易错】与 append() 区别：可指定位置"
+    },
+    {
+      "id": "f68",
+      "type": "fill",
+      "raw": "city = [\"北京\", \"上海\", \"广州\"]\ncity.____(1)\nprint(city)",
+      "answers": [
+        [
+          "pop"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "['北京', '广州']",
+      "explanation": "【答案】pop\n【思路】列表 pop(索引) 删除并返回指定位置的元素。\n【考点】列表 pop() 方法\n【易错】pop() 不带参数时删除末尾元素"
+    },
+    {
+      "id": "f69",
+      "type": "fill",
+      "raw": "a = [3, -5, 7, -2, 9]\npos = 0\nneg = 0\nfor x in a:\n    if x > 0:\n        ____ += 1\n    else:\n        neg += 1\nprint(\"正数:\", pos, \"负数:\", neg)",
+      "answers": [
+        [
+          "pos"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "正数: 3 负数: 2",
+      "explanation": "【答案】pos\n【思路】遍历列表，若 x>0 则正数计数器 pos 加 1。\n【考点】条件计数"
+    },
+    {
+      "id": "f70",
+      "type": "fill",
+      "raw": "for i in range(1, 4):\n    print(i, end=____)",
+      "answers": [
+        [
+          "\"\""
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "123",
+      "explanation": "【答案】\"\"\n【思路】end=\"\" 让 print 不换行，输出 123。\n【考点】print 的 end 参数"
+    },
+    {
+      "id": "f71",
+      "type": "fill",
+      "raw": "freq = 44100\nbits = 16\nchannels = 2\nseconds = 5\nsize = freq * bits * channels * seconds ____ 8\nprint(\"声音数据量(Byte):\", size)",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "声音数据量(Byte): 882000",
+      "explanation": "【答案】//\n【思路】声音存储字节数 = 采样频率 × 量化位数 × 声道数 × 时长 ÷ 8（位转字节）。\n【考点】多媒体存储容量计算\n【易错】若求 MB 还要再 ÷1024÷1024"
+    },
+    {
+      "id": "f72",
+      "type": "fill",
+      "raw": "w = 1920\nh = 1080\nbits = 24\nsize = w * h * bits // 8 // 1024 // 1024\nprint(\"图像大小(MB):\", ____)",
+      "answers": [
+        [
+          "size"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "图像大小(MB): 5",
+      "explanation": "【答案】size\n【思路】图像大小已算好存在变量 size 中，直接输出即可。\n【考点】图像存储容量计算公式\n【易错】位图大小 = 宽×高×色彩位数÷8"
+    },
+    {
+      "id": "f73",
+      "type": "fill",
+      "raw": "n = 16\nsize = n * n ____ 8\nprint(\"一个16x16点阵汉字占:\", size, \"字节\")",
+      "answers": [
+        [
+          "//"
+        ]
+      ],
+      "mockInputs": "",
+      "expectedOutput": "一个16x16点阵汉字占: 32 字节",
+      "explanation": "【答案】//\n【思路】点阵汉字有多少个点，每个点占 1 位，除以 8 换算成字节：16×16÷8=32 字节。\n【考点】点阵汉字存储计算\n【易错】不除 8 时单位是 bit"
+    },
+    {
+      "id": "f74",
+      "type": "fill",
+      "raw": "n = int(input(\"请输入十进制数:\"))\nprint(\"二进制:\", ____(n))\nprint(\"八进制:\", oct(n))\nprint(\"十六进制:\", hex(n))",
+      "answers": [
+        [
+          "bin"
+        ]
+      ],
+      "mockInputs": "10",
+      "expectedOutput": "请输入十进制数:10\n二进制: 0b1010\n八进制: 0o12\n十六进制: 0xa",
+      "explanation": "【答案】bin\n【思路】bin(n) 把十进制整数转成二进制字符串（前缀 0b）。\n【考点】进制转换函数 bin/oct/hex\n【易错】oct→八进制，hex→十六进制"
+    },
+    {
+      "id": "f75",
+      "type": "fill",
+      "raw": "s = input(\"请输入二进制数:\")\nprint(\"十进制:\", int(s, ____))",
+      "answers": [
+        [
+          "2"
+        ]
+      ],
+      "mockInputs": "10110",
+      "expectedOutput": "请输入二进制数:10110\n十进制: 22",
+      "explanation": "【答案】2\n【思路】int(s, 2) 把二进制字符串按 2 进制转成十进制。\n【考点】int(x, base) 按指定进制解析\n【易错】int(\"10110\", 2) = 22"
+    },
+    {
+      "id": "c7",
+      "type": "comprehensive",
+      "raw": "data = [(\"小明\", 9, 8, 9), (\"小红\", 8, 9, 8)]\nfor item in data:\n    total = item[1] + item[2] + ____[3]\n    print(item[0], \"总分:\", total)",
+      "fillAnswers": [
+        [
+          "item"
+        ]
+      ],
+      "correctCode": "data = [(\"小明\", 9, 8, 9), (\"小红\", 8, 9, 8)]\nfor item in data:\n    total = item[1] + item[2] + item[3]\n    print(item[0], \"总分:\", total)",
+      "mockInputs": "",
+      "expectedOutput": "小明 总分: 26\n小红 总分: 25",
+      "explanation": "【答案】item\n【思路】for item in data 遍历元组列表，item[3] 取第 4 个元素（第三科成绩）。\n【考点】列表遍历 + 元组索引\n【易错】data 中每个元素是 (姓名,语文,数学,英语)"
+    }
+  ],
+  "知识点": [
+    "【Python 速记】",
+    "1. 数据类型：整型 int、浮点型 float。区别：int 整数，float 小数。",
+    "2. 输入函数：input()，一般在代码前两行，常与 int()、float() 连用。",
+    "3. 输出函数：print()，一般在最后一行。",
+    "4. 区分 = 和 ==：= 赋值，== 等于（比较）。",
+    "5. 注意区分中英文符号：中文符号较宽 ，。；（） 英文符号较窄 ,.;()",
+    "6. 分支格式：if 条件:\n    执行语句1\nelse:\n    执行语句2",
+    "7. 多分支格式：if 条件1:\n    语句1\nelif 条件2:\n    语句2\nelse:\n    语句3",
+    "8. 算数运算符：求余 %、整除 //、除法 /、乘方 **",
+    "9. for 循环：for i in range(1, 6): 表示 i 取 1~5，不含 6。",
+    "10. while 循环：while 条件: 条件成立时反复执行，注意要有让条件变化的语句。",
+    "11. break 结束整个循环；continue 跳过本次循环，进入下一次。",
+    "12. 列表：a = [1, 2, 3]，用 a[0] 取第一个元素，a.append(4) 追加元素。",
+    "13. 字符串：len(s) 求长度，s[0] 取首字符，s[1:4] 取切片（不含第 4 位）。",
+    "14. 自定义函数：def 函数名(参数): 用 return 返回结果。",
+    "15. 常见算法：求和用累加变量 s = s + i；计数用 cnt = cnt + 1。",
+    "【信息系统基础】",
+    "信息系统组成：人、硬件、软件、数据、通信方式。",
+    "信息系统功能：输入、存储、处理、输出、控制。",
+    "信息系统类型：TPS 事务处理系统（银行 ATM、在线订票）、MIS 管理信息系统（企业 ERP）、DSS 决策支持系统（投资分析、供应链优化）、ES 专家系统（法律咨询、农作物病虫害诊断）。",
+    "信息系统生命周期：问题定义 → 可行性研究与计划 → 需求分析 → 概要设计 → 详细设计 → 编码实现 → 测试 → 使用 → 维护。",
+    "需求分析常用方法：自顶向下。",
+    "可行性分析三方面：技术可行性、经济可行性、社会可行性（含法律与操作环境）。",
+    "开发模型：快速原型模型（快速构建可演示版本，便于明确需求，但可能忽略质量）；瀑布模型（分阶段顺序开发，文档详尽，但灵活性较差）。",
+    "系统安全维度：物理安全、运行安全、数据安全、内容安全。",
+    "【计算机组成与软件】",
+    "计算机组成 = 硬件系统 + 软件系统。",
+    "硬件五大部件：输入设备、运算器、控制器、存储器、输出设备（冯·诺依曼结构）。",
+    "CPU 中央处理器 = 运算器 + 控制器。",
+    "存储器：主存（内存）+ 辅存；RAM 断电后数据丢失，ROM 断电后数据保留。",
+    "软件系统 = 系统软件 + 应用软件；系统软件包括操作系统（如 Unix）、语言处理程序、数据库管理系统（如 MySQL）。",
+    "常见应用软件：Audacity 音频编辑、WPS/Office 办公软件。",
+    "【存储单位与计算公式】",
+    "存储单位：1B = 8bit；1KB = 1024B；1MB = 1024KB；1GB = 1024MB；1TB = 1024GB。最小单位是位 bit，基本单位是字节 Byte。",
+    "声音存储大小（Byte）= 采样频率(Hz) × 量化位数 × 声道数 × 时长(秒) ÷ 8。",
+    "例：5 分钟双声道、16 位、44.1kHz 声音 ≈ 5×60×2×16×44100÷8÷1024÷1024 ≈ 340.66MB。",
+    "位图图像大小（Byte）= 水平像素 × 垂直像素 × 色彩量化位数 ÷ 8。",
+    "例：1920×1080、24 位位图 ≈ 1920×1080×24÷8÷1024÷1024 ≈ 5.9MB。",
+    "点阵汉字大小（Byte）= 行数 × 列数 ÷ 8；如 16×16 点阵汉字占 16×16÷8 = 32 字节。若不除以 8，单位是位 bit。",
+    "带宽单位 bit/s（bps），网速单位常为 B/s；1B = 8bit，所以 B/s = bps ÷ 8。",
+    "传输时间 = 文件大小 ÷ 网速。",
+    "文本编码：ASCII 码中英文字符占 1 字节；汉字通常占 2 字节（GBK）；Unicode 固定 16 位。",
+    "进制函数：bin() 二进制、oct() 八进制、int() 十进制、hex() 十六进制；int(s, 2) 把二进制字符串转成十进制。",
+    "按权展开求和法：把各数位数字与其权值相乘后求和，如 (10110)₂ = 1×16+0×8+1×4+1×2+0×1 = 22。",
+    "【网络与通信】",
+    "网络按覆盖范围：LAN 局域网、MAN 城域网、WAN 广域网。",
+    "无线局域网 WLAN / Wi-Fi；传输介质：光纤（远距离、高速）、双绞线（短距离）。",
+    "网络设备：交换机用于同一网络内设备互联；路由器连接不同网络，负责路径选择。",
+    "TCP/IP 是互联网的基础协议；常见协议：DNS 域名解析、DHCP 自动分配 IP、FTP 文件传输、HTTP / HTTPS 网页访问。",
+    "IPv4 地址 32 位（4 字节），点分十进制表示，每段 0~255；IPv6 地址 128 位（16 字节），十六进制表示，每两个字节用 : 分割。",
+    "IP 地址 = 网络地址 + 主机地址，用子网掩码区分；默认网关是连接外网的出口地址；DNS 完成域名到 IP 的转换。",
+    "IP 分类：A 类 1~126（掩码 255.0.0.0）；B 类 128~191（255.255.0.0）；C 类 192~223（255.255.255.0）。",
+    "私有地址：A 类 10.0.0.0~10.255.255.255；B 类 172.16.0.0~172.31.255.255；C 类 192.168.0.0~192.168.255.255。",
+    "软件体系结构：B/S 浏览器/服务器（如在线办公平台）；C/S 客户机/服务器（如桌面版聊天软件）。",
+    "家用无线路由器通常有 1 个 WAN 口（接外网）和多个 LAN 口（接内网设备）。",
+    "404 表示文件不存在；session 会话用于保存用户（客户端）的状态，数据保存在服务器。",
+    "【物联网与新技术】",
+    "物联网三层体系：感知层、网络层、应用层；相关技术：传感器、RFID。",
+    "RFID 用于智能仓储、产品跟踪；Zigbee 适用于智能家居传感网络；NFC 用于移动支付、门禁卡；超声波传感器用于倒车雷达、液位测量。",
+    "AR 增强现实：在真实场景中叠加虚拟信息；VR 虚拟现实：构建完全沉浸的虚拟环境。",
+    "人工智能：1950 年图灵测试，1956 年正式提出概念；关键技术：神经网络（深度学习算法）、专用芯片（如寒武纪）。",
+    "搜索策略：盲目搜索（无外部信息）、启发式搜索（利用评估函数引导）。",
+    "人工智能应用：智能客服、医学影像分析、个性化推荐、智能家居控制。",
+    "【数据与大数据】",
+    "数据是原始记录；信息是加工后有意义的数据；知识是系统化的信息集合；智慧是运用知识解决实际问题的能力。",
+    "数据获取：直接获取（问卷调查、实地观察、科学实验）；间接获取（网络查询、学术文献检索、公开数据集下载）。",
+    "数据分析方法：对比分析（横向同类比较、纵向时间比较）、平均分析、特征分析（极值、缺失值处理）、关联分析、聚类分析、分类分析。",
+    "大数据 4V 特征：Volume 大量、Variety 多样、Value 低价值密度、Velocity 高速。",
+    "大数据思维：全样本分析、接受近似结果、关注相关性；技术特征：分布式存储与计算（Hadoop、Spark）。",
+    "【算法与流程图】",
+    "计算机解决问题过程：分析问题 → 设计算法 → 编写程序 → 调试运行。",
+    "算法五大特征：有穷性、确切性、输入项、输出项、可行性。",
+    "算法三种基本结构：顺序、分支、循环。",
+    "算法描述方式：自然语言、流程图、伪代码。",
+    "流程图符号：起止框（圆角矩形）、输入/输出（平行四边形）、处理框（矩形）、判断框（菱形）、流程线、连接符。",
+    "常用算法：枚举法（循环+判断）、迭代法（迭代变量、迭代关系表达式、迭代过程控制）、分治策略、二分查找、递归、解析法（数学计算）。",
+    "查找算法：顺序查找、二分查找、分块查找、哈希查找；二分查找要求数据必须有序。",
+    "递归：调用自身的方法，包含递推关系与边界条件；递归三要素：自定义函数、调用自身且参数递减、明确的终止条件。",
+    "编程语言发展：机器语言 → 汇编语言 → 高级语言（Python、Java、C++ 等）。",
+    "【Python 基础语法】",
+    "数据类型：int 整型、float 浮点型、str 字符串、bool 布尔型（True / False）、list 列表、dict 字典。",
+    "类型转换：int()、float()、str()；type() 查看数据类型。",
+    "input() 获取的数据默认是字符串；要做数学计算必须写成 int(input()) 或 float(input())，且通常要赋值给变量。",
+    "变量名规则：以字母或下划线开头，后面可以是字母、数字或下划线；区分大小写；不能用保留字（for、in、continue、break、else、and、not、or 等）。",
+    "变量必须先赋值再有初始值；a, b = b, a 可交换两个变量的值。",
+    "算术运算符：+ - * / // % **；// 整除，% 取余；取余常用于水仙花数、反转三位数、数据拆分、判断整除。",
+    "关系运算符：> >= < <= == !=，结果是 True 或 False；注意 == 是判断相等，= 是赋值。",
+    "逻辑运算符：and（与）、or（或）、not（非）；闰年条件：y%400==0 or (y%4==0 and y%100!=0)。",
+    "分支语句：if 条件: / elif 条件: / else:，注意冒号与缩进。",
+    "循环语句：for 变量 in 序列:（计数循环，次数已知）；while 条件:（条件循环，次数未知）。",
+    "while True 或 while 非 0 数字表示永远成立；while 0 表示条件不成立。",
+    "累加求和常用 s = s + i，同时可兼作计数。",
+    "range(开始, 截止, 步长)：含开始不含截止；开始为 0 可省略，步长为 1 可省略。",
+    "【Python 列表 / 函数 / 模块】",
+    "列表：list1 = ['小明', '小红', '007']；元素可重复、可包含不同数据类型。",
+    "列表索引从左从 0 开始，从右从 -1 开始；list1[0] 是第一个元素，list1[-1] 是最后一个。",
+    "列表操作：append() 末尾追加；insert(索引, 元素) 指定位置插入；del 列表[索引]、remove(元素值)、pop(索引) 删除；列表[索引] = 新值 修改。",
+    "可用 for 变量 in 列表: 逐个处理元素，元素个数决定循环次数。",
+    "break 结束整个循环；continue 跳过本次循环进入下一次；print(内容, end='') 输出后不换行。",
+    "函数分系统函数与自定义函数；定义：def 函数名(形式参数): 函数体 + return 返回值；调用：函数名(实际参数)。",
+    "函数作用：代码复用、模块化、参数传递；函数本质是\"输入参数 → 处理 → 返回返回值\"的黑匣子。",
+    "模块导入三种方式：import 模块名；from 模块名 import 成员；from 模块名 import *。",
+    "常用模块：time 时间、random 随机、math 数学；random.randint(0, 99) 生成 0~99 的随机整数。",
+    "迭代法斐波那契：t1, t2 = 1, 1；每轮更新 t1, t2 = t2, t1 + t2。",
+    "递归法斐波那契：f(n) = f(n-1) + f(n-2)，边界 f(1) = f(2) = 1。",
+    "【办公软件与文件】",
+    "Excel：公式以 = 开头，按书写顺序计算；相对引用 A1、绝对引用 $A$1。",
+    "Excel 分类汇总前需选中数据区域（不含标题行），正确设置分类字段、汇总方式与总项；还可做排序、筛选、图表可视化。",
+    "Word：字号没有选择时，手动填写字号后按 Enter 回车键确认。",
+    "Access：文件扩展名 .mdb 或 .accdb；列称为\"字段\"，行称为\"记录\"；可设置主键。",
+    "Access SQL：select 查询、top 5 前五条、insert into 插入、update 更新、delete 删除。",
+    "Access 操作：创建表、在表设计视图中修改字段、通过\"外部数据\"导入/导出、在\"数据库工具\"中建立表关系、用\"查询设计\"创建查询。",
+    "常见文件格式：文档 .docx、表格 .xlsx、压缩包 .zip/.rar、文本 .txt、Python 程序 .py、数据库 .accdb、音频编辑软件 Audacity。",
+    "计算机病毒是具破坏性的程序代码；防火墙部署于网络边界，用于访问控制与安全隔离。"
+  ]
+}

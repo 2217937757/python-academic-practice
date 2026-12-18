@@ -77,13 +77,30 @@ button{cursor:pointer}
 .env-actions button{padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:.82rem}
 .env-actions button.primary{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:700}
 .env-close{position:absolute;top:calc(10px + var(--safe-top,0px));right:calc(12px + var(--safe-side,0px));border:none;background:transparent;font-size:1.2rem;color:var(--muted)}
+/* 合并筛选栏 */
+.filter-wrap{position:sticky;top:0;z-index:29;display:flex;align-items:center;gap:6px;
+ background:var(--card);border-bottom:1px solid var(--line);padding:0 calc(8px + var(--safe-side,0px))}
+.filter-wrap .cats{flex:1;min-width:0;padding:9px 0;background:transparent;border:none;top:auto;position:static}
+.sort-menu{position:relative;flex:0 0 auto}
+.sort-trigger{padding:7px 11px;border-radius:18px;border:1px solid var(--line);background:var(--bg);
+ color:var(--ink);font-size:.78rem;white-space:nowrap}
+.sort-options{display:none;position:absolute;right:0;top:calc(100% + 6px);z-index:35;
+ background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;
+ box-shadow:0 8px 24px rgba(0,0,0,.18);min-width:140px}
+.sort-options.show{display:block}
+.sort-options button{display:block;width:100%;text-align:left;padding:9px 11px;border:none;
+ border-radius:8px;background:transparent;color:var(--ink);font-size:.82rem}
+.sort-options button.on{background:var(--primary);color:#fff;font-weight:700}
+.chapter-btn{flex:0 0 auto;padding:6px 12px;border-radius:18px;border:1px solid #99d5cf;
+ background:#eafaf8;color:#0f766e;font-size:.78rem;white-space:nowrap}
+.chapter-btn.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
 /* 章节/难度/组卷 */
-.chapter-bar{display:none;gap:7px;overflow-x:auto;padding:9px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);scrollbar-width:none}
+.chapter-bar{display:none!important;gap:7px;overflow-x:auto;padding:9px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);scrollbar-width:none}
 .chapter-bar.show{display:flex}.chapter-bar::-webkit-scrollbar{display:none}
 .chapter-btn{flex:0 0 auto;padding:6px 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:.78rem;white-space:nowrap;cursor:pointer}
 .chapter-btn.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
 .chapter-btn .n{opacity:.6;font-size:.68rem;margin-left:4px}
-.sort-bar{display:none;align-items:center;gap:8px;padding:8px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.sort-bar{display:none!important;align-items:center;gap:8px;padding:8px calc(14px + var(--safe-side,0px));background:var(--card);border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
 .sort-bar.show{display:flex}
 .sort-bar button{padding:5px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);font-size:.76rem}
 .sort-bar button.on{background:var(--primary);color:#fff;border-color:var(--primary)}
@@ -416,9 +433,17 @@ textarea.editor.lg{font-size:17px}
   <div class="sm-foot">题库 2148 题 · 全题型 · 含答案解析<br>数据保存在本机，可导出备份</div>
 </aside>
 
-<nav class="cats" id="cats"></nav>
-<nav class="chapter-bar" id="chapterBar"></nav>
-<div class="sort-bar" id="sortBar"><span>排序：</span><button data-sort="diff" class="on">难度 从简到难</button><button data-sort="chapter">按章节</button><button data-sort="none">默认</button></div>
+<div class="filter-wrap">
+ <nav class="cats" id="cats"></nav>
+ <div class="sort-menu" id="sortMenu">
+  <button class="sort-trigger" id="sortTrigger">从简到难</button>
+  <div class="sort-options" id="sortOptions">
+   <button data-sort="diff" class="on">从简到难</button>
+   <button data-sort="chapter">按章节</button>
+   <button data-sort="none">默认</button>
+  </div>
+ </div>
+</div>
 
 <main class="main">
   <div class="qmeta">
@@ -671,7 +696,7 @@ async function init(){
   else{kd=await fetch('data/knowledge.json').then(r=>r.ok?r.json():null)}
   if(kd&&kd.知识点)知识库=kd.知识点;
  }catch(e){}
- renderCats();renderChapters();filter();$('sortBar').classList.add('show');$('chapterBar').classList.add('show');if(列表.length)show(0);
+ renderCats();renderChapters();filter();if(列表.length)show(0);
 }
 function save(){
  try{原生写('xt_progress',JSON.stringify({done:[...答对],wrong:[...错题],streak:连对次数}))}catch(e){}
@@ -692,8 +717,10 @@ function renderChapters(){
  const chapters=window.__chapters||[];
  if(!chapters.length)return;
  const counts={};题库.forEach(q=>{const c=q.chapter||0;counts[c]=(counts[c]||0)+1});
- $('chapterBar').innerHTML='<button class="chapter-btn'+(当前章节===0?' active':'')+'" data-ch="0">全部<span class="n">'+题库.length+'</span></button>'+chapters.map(c=>'<button class="chapter-btn'+(当前章节===c.id?' active':'')+'" data-ch="'+c.id+'">'+esc(c.name)+'<span class="n">'+(counts[c.id]||0)+'</span></button>').join('');
- $('chapterBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{当前章节=+b.dataset.ch;renderChapters();filter();if(列表.length)show(0)});
+ let chHTML=chapters.map(c=>'<button class="chapter-btn'+(当前章节===c.id?' active':'')+'" data-ch="'+c.id+'">'+esc(c.name)+'<span class="n">'+(counts[c.id]||0)+'</span></button>').join('');
+ const old=$('catChapters');if(old)old.remove();
+ $('cats').insertAdjacentHTML('beforeend','<span id="catChapters" style="display:contents">'+chHTML+'</span>');
+ $('catChapters').querySelectorAll('button').forEach(b=>b.onclick=()=>{当前章节=+b.dataset.ch;renderChapters();filter();if(列表.length)show(0)});
 }
 function filter(){
  const kw=($('searchBox').value||'').trim().toLowerCase();
@@ -1095,12 +1122,12 @@ function startPaper(){
  试卷={题目:buildPaper(),done:{},score:0};
  document.body.classList.add('paper-mode');
  $('paperBtn').style.display='none';
- $('chapterBar').classList.remove('show');$('sortBar').classList.remove('show');
+ 
  列表=试卷.题目;索引=0;show(0);更新试卷进度();
 }
 function exitPaper(){
  试卷=null;document.body.classList.remove('paper-mode');$('paperBtn').style.display='';
- renderCats();renderChapters();filter();$('sortBar').classList.add('show');$('chapterBar').classList.add('show');if(列表.length)show(0);
+ renderCats();renderChapters();filter();if(列表.length)show(0);
 }
 function finishPaper(){
  if(!试卷)return;
@@ -1113,9 +1140,12 @@ function finishPaper(){
 $('paperBtn').onclick=startPaper;
 $('paperFinish').onclick=finishPaper;
 $('paperExit').onclick=()=>{if(confirm('退出将放弃本次试卷，确定吗？'))exitPaper()};
-$('sortBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{
- $('sortBar').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
- 排序方式=b.dataset.sort;filter();if(列表.length)show(0);
+$('sortTrigger').onclick=()=>{$('sortOptions').classList.toggle('show')};
+document.addEventListener('click',e=>{if(!e.target.closest('.sort-menu'))$('sortOptions').classList.remove('show')});
+$('sortOptions').querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ $('sortOptions').querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ 排序方式=b.dataset.sort;$('sortTrigger').textContent=b.textContent.trim();
+ $('sortOptions').classList.remove('show');filter();if(列表.length)show(0);
 });
 
 /* 事件 */

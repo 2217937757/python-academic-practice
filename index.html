@@ -347,24 +347,74 @@ textarea.editor.lg{font-size:17px}
  .brand h1{font-size:.9rem}
  .apk-btn{padding:6px 8px;font-size:.72rem}
 }
+/* ===== UI重构：图标菜单 + 侧滑面板 ===== */
+.menu-btn{width:38px;height:38px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+ border:none;border-radius:11px;background:rgba(255,255,255,.18);color:#fff;font-size:1.15rem;cursor:pointer}
+.menu-btn:active{transform:scale(.94)}
+.top-title{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.top-title b{font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-title span{font-size:.7rem;opacity:.82;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side-overlay{position:fixed;inset:0;z-index:80;background:rgba(8,15,28,.55);display:none}
+.side-overlay.show{display:block}
+.side-menu{position:fixed;top:0;left:0;bottom:0;z-index:81;width:min(86vw,340px);
+ background:var(--card);box-shadow:12px 0 40px rgba(0,0,0,.3);transform:translateX(-105%);
+ transition:transform .24s ease;display:flex;flex-direction:column;overflow-y:auto;
+ padding:calc(16px + var(--safe-top,0px)) 16px calc(20px + var(--safe-bottom,0px))}
+.side-menu.show{transform:translateX(0)}
+.sm-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sm-logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#1e3a8a,#0d9488);
+ display:flex;align-items:center;justify-content:center;font-size:1.6rem;flex:0 0 auto}
+.sm-head h2{margin:0;font-size:1.05rem}.sm-head p{margin:3px 0 0;font-size:.74rem;color:var(--muted)}
+.sm-close{margin-left:auto;border:none;background:var(--bg);color:var(--ink);border-radius:9px;padding:5px 10px;font-size:.9rem}
+.sm-sec{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:14px 4px 7px;font-weight:700}
+.sm-item{display:flex;align-items:center;gap:11px;width:100%;padding:12px 14px;margin-bottom:6px;
+ border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);
+ font-size:.9rem;text-align:left;cursor:pointer;transition:.15s}
+.sm-item:hover{background:var(--card);border-color:var(--primary);transform:translateX(3px)}
+.sm-item .ico{font-size:1.1rem;width:22px;text-align:center}
+.sm-foot{margin-top:auto;padding-top:16px;font-size:.72rem;color:var(--muted);text-align:center;line-height:1.7}
+.exam-mode .menu-btn,.paper-mode .menu-btn{display:none!important}
+/* 美化题目卡片 */
+.card{position:relative}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;
+ background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:24px 24px 0 0;opacity:.65}
+.qmeta .badge{box-shadow:0 2px 8px rgba(37,99,235,.18)}
+@media(min-width:861px){.top-title b{font-size:1.15rem}}
 </style>
 </head>
 <body>
 
 <header class="topbar">
-  <div class="brand">
-    <h1>📘 学测通关 · 江苏信息技术</h1>
-    <p>合格性考试 · 2148 题 · 全题型 · 含解析</p>
-  </div>
+  <button class="menu-btn" id="menuBtn" title="打开菜单">☰</button>
+  <div class="top-title"><b>📘 学测通关</b><span>江苏信息技术 · 合格考</span></div>
   <div class="mini-stats">
     <div><b id="sTotal">0</b><span>总题</span></div>
     <div><b id="sDone">0</b><span>已对</span></div>
     <div><b id="sWrong">0</b><span>错题</span></div>
   </div>
   <button class="env-badge loading" id="envBadge" title="Python 运行环境状态"><span class="env-dot"></span><span id="envBadgeText">环境检测中</span></button>
-  <a class="apk-btn" id="apkBtn" href="https://github.com/2217937757/python-academic-practice/raw/main/%E5%AD%A6%E6%B5%8B%E9%80%9A%E5%85%B3.apk" download="学测通关.apk" title="下载安卓版 App">📲 安卓版</a>
-  <button class="icon-btn" id="themeBtn" title="切换深色模式">🌙</button>
 </header>
+
+<div class="side-overlay" id="sideOverlay"></div>
+<aside class="side-menu" id="sideMenu">
+  <div class="sm-head">
+    <div class="sm-logo">📘</div>
+    <div><h2>学测通关</h2><p>江苏省普通高中学业水平合格性考试 · 信息技术</p></div>
+    <button class="sm-close" id="smClose">✕</button>
+  </div>
+  <div class="sm-sec">练习</div>
+  <button class="sm-item" id="wrongPracticeBtn"><span class="ico">🔁</span>错题重练</button>
+  <button class="sm-item" id="paperBtn"><span class="ico">📝</span>智能组卷 100 分</button>
+  <div class="sm-sec">考试</div>
+  <button class="sm-item" id="examBtn"><span class="ico">⏱️</span>模拟考试</button>
+  <button class="sm-item" id="historyBtn"><span class="ico">📈</span>考试记录</button>
+  <div class="sm-sec">工具</div>
+  <button class="sm-item" id="kbBtn"><span class="ico">📚</span>知识库</button>
+  <button class="sm-item" id="dataBtn"><span class="ico">💾</span>数据管理</button>
+  <button class="sm-item" id="apkBtn"><span class="ico">📲</span>下载安卓版</button>
+  <button class="sm-item" id="themeBtn"><span class="ico">🌙</span>深色模式</button>
+  <div class="sm-foot">题库 2148 题 · 全题型 · 含答案解析<br>数据保存在本机，可导出备份</div>
+</aside>
 
 <nav class="cats" id="cats"></nav>
 <nav class="chapter-bar" id="chapterBar"></nav>
@@ -376,12 +426,6 @@ textarea.editor.lg{font-size:17px}
     <span class="pos" id="pos"></span>
     <button class="chip-btn" id="randomBtn">🎲 随机</button>
     <button class="chip-btn" id="wrongBtn">⭐ 错题</button>
-    <button class="chip-btn" id="examBtn" style="background:#0d9488;color:#fff;border-color:#0d9488">📝 模拟考试</button>
-    <button class="chip-btn enh-btn" id="wrongPracticeBtn">🔁 错题重练</button>
-    <button class="chip-btn enh-btn" id="historyBtn">📈 考试记录</button>
-    <button class="chip-btn enh-btn" id="kbBtn">📚 知识库</button>
-    <button class="chip-btn enh-btn" id="dataBtn">💾 数据</button>
-    <button class="chip-btn" id="paperBtn" style="background:#7c3aed;color:#fff;border-color:#7c3aed">📝 智能组卷100分</button>
   </div>
   <div class="paper-head" id="paperHead">
    <h3>📝 模拟试卷（100分）</h3>
@@ -606,7 +650,7 @@ async function init(){
  renderCats();
  // 先恢复本地进度，让顶部统计立即有值
  try{const s=JSON.parse(原生读('xt_progress')||'{}');答对=new Set(s.done||[]);错题=new Set(s.wrong||[]);连对次数=s.streak||{}}catch(e){}
- try{if(原生读('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}catch(e){}
+ try{if(原生读('xt_theme')==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').innerHTML='<span class="ico">☀️</span>浅色模式'}}catch(e){}
  $('sDone').textContent=答对.size;$('sWrong').textContent=错题.size;
  // 加载题库：主源超时/失败则回退备用源
  let d=null;
@@ -916,6 +960,7 @@ function examTimerTick(){
  if(left<=0)examSubmit(true);
 }
 function examStart(){
+ 关闭菜单();
  const n=Math.max(5,Math.min(200,parseInt($('cfgCount').value)||25));
  const mins=Math.max(1,Math.min(180,parseInt($('cfgMin').value)||30));
  const scope=$('cfgScope').value;
@@ -1046,6 +1091,7 @@ function 更新试卷进度(){
  $('paperProg').style.width=(done/试卷.题目.length*100)+'%';
 }
 function startPaper(){
+ 关闭菜单();
  试卷={题目:buildPaper(),done:{},score:0};
  document.body.classList.add('paper-mode');
  $('paperBtn').style.display='none';
@@ -1190,10 +1236,16 @@ $('envTest').onclick=async()=>{
 };
 // 页面加载后自动检测环境状态
 window.addEventListener('load',()=>setTimeout(()=>{if(skReady())setEnvState('ok');else setEnvState('error','环境未就绪，可点此手动加载')},1200));
+// 侧滑菜单
+function 关闭菜单(){$('sideMenu').classList.remove('show');$('sideOverlay').classList.remove('show')}
+$('menuBtn').onclick=()=>{$('sideMenu').classList.add('show');$('sideOverlay').classList.add('show')};
+$('smClose').onclick=关闭菜单;
+$('sideOverlay').onclick=关闭菜单;
+$('sideMenu').querySelectorAll('.sm-item').forEach(b=>b.addEventListener('click',关闭菜单));
 $('themeBtn').onclick=()=>{
  const dark=document.documentElement.dataset.theme==='dark';
  document.documentElement.dataset.theme=dark?'light':'dark';
- $('themeBtn').textContent=dark?'🌙':'☀️';
+ $('themeBtn').innerHTML='<span class="ico">'+(dark?'🌙':'☀️')+'</span>'+(dark?'深色模式':'浅色模式');
  try{原生写('xt_theme',dark?'light':'dark')}catch(e){}
 };
 /* ===== PWA ===== */
@@ -1224,7 +1276,7 @@ function 导入数据(file){
      if(!d.progress)throw 0;
      答对=new Set(d.progress.done||[]);错题=new Set(d.progress.wrong||[]);连对次数=d.progress.streak||{};
      if(d.history)原生写('xt_history',JSON.stringify(d.history));
-     if(d.theme){原生写('xt_theme',d.theme);if(d.theme==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').textContent='☀️'}}
+     if(d.theme){原生写('xt_theme',d.theme);if(d.theme==='dark'){document.documentElement.dataset.theme='dark';$('themeBtn').innerHTML='<span class="ico">☀️</span>浅色模式'}}
      save();renderCats();filter();if(列表.length)show(0);刷新数据面板();
      alert('数据导入成功！');
    }catch(e){alert('导入失败：文件格式不正确')}

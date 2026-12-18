@@ -12,8 +12,7 @@
 <meta name="description" content="江苏学业水平合格性考试信息技术练习平台：2148题，全题型覆盖，含答案解析。">
 <title>学测通关 · 江苏信息技术练习平台</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📘</text></svg>">
-<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js" onerror="this.onerror=null;this.src='vendor/skulpt.min.js'"></script>
-<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js" onerror="this.onerror=null;this.src='vendor/skulpt-stdlib.js'"></script>
+<!-- Skulpt 由页面脚本按需动态加载（APK走本地Bridge，网页走CDN） -->
 <style>
 :root{
  --bg:#eef2f8; --card:#fff; --ink:#17243d; --muted:#67748c; --line:#dbe4f0;
@@ -877,8 +876,27 @@ function loadScript(src){
   document.head.appendChild(s);
  });
 }
+// 用 JS 文本直接注入（APK 内通过 Bridge 读取 assets，绕过 file:// 的 script 加载限制）
+function evalScript(text){return new Promise((resolve,reject)=>{
+ try{(0,eval)(text);resolve()}catch(e){reject(e)}
+})}
 async function loadPythonEnv(){
  setEnvState('loading','正在加载 Python 运行环境…');
+ // APK 内：优先用原生 Bridge 读取 assets 中的 Skulpt 源码，直接 eval 注入（最可靠）
+ if(nativeStore&&nativeStore.loadAsset){
+  try{
+   if(!skReady()){
+    const core=nativeStore.loadAsset('vendor/skulpt.min.js');
+    if(core)await evalScript(core);
+   }
+   if(skReady()){
+    // stdlib 可选，失败不影响核心运行
+    try{const std=nativeStore.loadAsset('vendor/skulpt-stdlib.js');if(std)await evalScript(std)}catch(e){}
+    setEnvState('ok','Python 运行环境已就绪（本地）');return true;
+   }
+  }catch(e){}
+ }
+ // 网页端：先 CDN 再本地 vendor
  const sources=[
   'https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js',
   'vendor/skulpt.min.js'
@@ -889,12 +907,11 @@ async function loadPythonEnv(){
    if(skReady()){setEnvState('ok','Python 运行环境已就绪');return true}
   }catch(e){}
  }
- // 再尝试 stdlib
  if(skReady()){
   try{await loadScript('vendor/skulpt-stdlib.js')}catch(e){}
   setEnvState('ok','Python 运行环境已就绪（可能缺少部分扩展）');return true;
  }
- setEnvState('error','无法加载 Python 运行环境，请检查网络后点「重新加载」重试');
+ setEnvState('error','无法加载 Python 运行环境，请点顶部徽章选择「重新加载」重试');
  return false;
 }
 function ensureSkulpt(){
@@ -1265,7 +1282,7 @@ $('envTest').onclick=async()=>{
  }catch(e){setEnvState('error','测试失败：'+e.message)}
 };
 // 页面加载后自动检测环境状态
-window.addEventListener('load',()=>setTimeout(()=>{if(skReady())setEnvState('ok');else setEnvState('error','环境未就绪，可点此手动加载')},1200));
+window.addEventListener('load',()=>setTimeout(()=>{if(!skReady())loadPythonEnv()},600));
 // 侧滑菜单
 function 关闭菜单(){$('sideMenu').classList.remove('show');$('sideOverlay').classList.remove('show')}
 $('menuBtn').onclick=()=>{$('sideMenu').classList.add('show');$('sideOverlay').classList.add('show')};
